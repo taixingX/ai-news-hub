@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-11-28 05:24:44
+ * 生成时间: 2026-11-29 04:27:08
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "政策 · 法规",
-            "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-            "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand an",
-            "source": "TechCrunch AI",
+            "tag": "头条 · 大模型",
+            "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+            "summary": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。",
+            "source": "量子位",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+            "url": "https://www.qbitai.com/2026/11/513352.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Is Alice Huang a spy or not?",
-            "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed ex",
-            "source": "TechCrunch AI",
+            "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+            "summary": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证",
+            "source": "量子位",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+            "url": "https://www.qbitai.com/2026/11/513346.html"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "X finally gets parental controls after 20 years",
-            "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and g",
-            "source": "TechCrunch AI",
+            "tag": "独家 · 研究",
+            "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into",
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of ",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "A month with the iPhone Duo has changed how I use my phone",
-            "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily",
-            "source": "TechCrunch AI",
+            "tag": "独家 · 研究",
+            "title": "Our 2027 Innovators Under 35 competition is now open",
+            "summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entr",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
         }
     ],
     "quickNews": [
         {
-            "time": "05:24",
-            "text": "Nvidia hits pause on chip shipments to Southeast Asia",
+            "time": "04:27",
+            "text": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
             "hot": true,
-            "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+            "url": "https://www.qbitai.com/2026/11/513352.html"
         },
         {
-            "time": "05:24",
-            "text": "Is Alice Huang a spy or not?",
+            "time": "04:27",
+            "text": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+            "url": "https://www.qbitai.com/2026/11/513346.html"
         },
         {
-            "time": "05:24",
-            "text": "X finally gets parental controls after 20 years",
+            "time": "04:27",
+            "text": "The Download: Innovators Under 35 nominations are open, and ",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
         },
         {
-            "time": "05:24",
-            "text": "A month with the iPhone Duo has changed how I use my phone",
+            "time": "04:27",
+            "text": "Our 2027 Innovators Under 35 competition is now open",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
         },
         {
-            "time": "05:24",
-            "text": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+            "time": "04:27",
+            "text": "How cutting-edge prosthetics can help probe the human mind",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
         },
         {
-            "time": "05:24",
-            "text": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
+            "time": "04:27",
+            "text": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/11/513194.html"
+            "url": "https://www.qbitai.com/2026/11/513611.html"
         },
         {
-            "time": "05:24",
-            "text": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
+            "time": "04:27",
+            "text": "Anthropic denies that Claude is ‘trained to sabotage work’",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/11/513211.html"
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
-            "time": "05:24",
-            "text": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
+            "time": "04:27",
+            "text": "Iran reportedly used Starlink in military operations against",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/11/513163.html"
+            "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Is Alice Huang a spy or not?",
-                    "source": "TechCrunch AI",
+                    "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
+                    "url": "https://www.qbitai.com/2026/11/513352.html",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia ..."
+                    "desc": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。..."
                 },
                 {
-                    "title": "X finally gets parental controls after 20 years",
-                    "source": "TechCrunch AI",
+                    "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+                    "url": "https://www.qbitai.com/2026/11/513346.html"
                 },
                 {
-                    "title": "A month with the iPhone Duo has changed how I use my phone",
-                    "source": "TechCrunch AI",
-                    "time": "昨天",
+                    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+                    "source": "量子位",
+                    "time": "刚刚",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+                    "url": "https://www.qbitai.com/2026/11/513611.html"
                 },
                 {
-                    "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-                    "source": "量子位",
-                    "time": "昨天",
+                    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+                    "source": "TechCrunch AI",
+                    "time": "7小时前",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/11/513194.html"
+                    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
                 },
                 {
-                    "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-                    "source": "量子位",
-                    "time": "昨天",
+                    "title": "Iran reportedly used Starlink in military operations against U.S.",
+                    "source": "TechCrunch AI",
+                    "time": "5小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/11/513125.html"
+                    "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
                 }
             ]
         },
@@ -206,7 +206,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34944v1"
@@ -217,7 +217,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34943v1"
@@ -228,7 +228,7 @@ var siteData = {
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34942v1"
@@ -239,7 +239,7 @@ var siteData = {
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34941v1"
@@ -250,7 +250,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34940v1"
@@ -261,7 +261,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2611.34939v1"
@@ -274,38 +274,32 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-                    "time": "昨天",
+                    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+                    "time": "3天前",
                     "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+                    "url": "http://arxiv.org/abs/2611.34934v1"
                 },
                 {
                     "rank": 2,
-                    "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-                    "time": "昨天",
+                    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+                    "time": "2天前",
                     "emoji": "💡",
-                    "url": "https://www.qbitai.com/2026/11/513211.html"
+                    "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
                 },
                 {
                     "rank": 3,
-                    "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-                    "time": "昨天",
-                    "emoji": "🎬",
-                    "url": "https://www.qbitai.com/2026/11/513163.html"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 4,
-                    "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-                    "time": "昨天",
-                    "emoji": "🔍",
-                    "url": "https://www.qbitai.com/2026/11/513155.html"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 5,
-                    "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-                    "time": "2天前",
-                    "emoji": "⚖️",
-                    "url": "http://arxiv.org/abs/2611.34934v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 6,
@@ -317,7 +311,15 @@ var siteData = {
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": []
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "200亿美元…史上最贵AI自媒体",
+                    "time": "13小时前",
+                    "emoji": "🔥",
+                    "url": "https://www.qbitai.com/2026/11/513577.html"
+                }
+            ]
         },
         "policy": {
             "title": "政策法规",
@@ -357,75 +359,75 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+501,847",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+481,328",
+                    "stars": "+482,393",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
-                    "name": "freeCodeCamp/freeCodeCamp",
-                    "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+459,686",
-                    "url": "https://github.com/freeCodeCamp/freeCodeCamp"
-                },
-                {
-                    "rank": 4,
-                    "name": "EbookFoundation/free-programming-books",
-                    "desc": ":books: Freely available programming books",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+402,381",
-                    "url": "https://github.com/EbookFoundation/free-programming-books"
-                },
-                {
-                    "rank": 5,
+                    "rank": 2,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,364",
+                    "stars": "+395,410",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 6,
-                    "name": "nilbuild/developer-roadmap",
-                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+372,912",
-                    "url": "https://github.com/nilbuild/developer-roadmap"
+                    "rank": 3,
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
+                    "langClass": "lang-python",
+                    "stars": "+341,463",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
-                    "rank": 7,
+                    "rank": 4,
                     "name": "vinta/awesome-python",
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+337,605",
+                    "stars": "+337,791",
                     "url": "https://github.com/vinta/awesome-python"
                 },
                 {
-                    "rank": 8,
-                    "name": "mattpocock/skills",
-                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+                    "rank": 5,
+                    "name": "obra/superpowers",
+                    "desc": "An agentic skills framework & software development methodology that works.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+334,364",
-                    "url": "https://github.com/mattpocock/skills"
+                    "stars": "+329,247",
+                    "url": "https://github.com/obra/superpowers"
+                },
+                {
+                    "rank": 6,
+                    "name": "deepseek-ai/deepseek-harness",
+                    "desc": "DeepSeek Harness: Everything is a Plugin.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+288,485",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness"
+                },
+                {
+                    "rank": 7,
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+266,811",
+                    "url": "https://github.com/NousResearch/hermes-agent"
+                },
+                {
+                    "rank": 8,
+                    "name": "torvalds/linux",
+                    "desc": "Linux kernel source tree",
+                    "lang": "C",
+                    "langClass": "lang-python",
+                    "stars": "+257,042",
+                    "url": "https://github.com/torvalds/linux"
                 }
             ]
         }
@@ -434,72 +436,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "Nvidia hits pause on chip shipments to Southeast A",
+            "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+            "url": "https://www.qbitai.com/2026/11/513352.html"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Is Alice Huang a spy or not?",
+            "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+            "url": "https://www.qbitai.com/2026/11/513346.html"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "X finally gets parental controls after 20 years",
+            "title": "The Download: Innovators Under 35 nominations are ",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "A month with the iPhone Duo has changed how I use ",
+            "title": "Our 2027 Innovators Under 35 competition is now op",
             "heat": "",
-            "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "Grand Theft Auto VI proves why efficiency isn’t a ",
+            "title": "How cutting-edge prosthetics can help probe the hu",
             "heat": "",
-            "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+            "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
+            "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/11/513194.html"
+            "url": "https://www.qbitai.com/2026/11/513611.html"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
+            "title": "Anthropic denies that Claude is ‘trained to sabota",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/11/513211.html"
+            "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
+            "title": "Iran reportedly used Starlink in military operatio",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/11/513163.html"
+            "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
+            "title": "The Download: AI’s gas power boom and a consciousn",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/11/513155.html"
+            "url": "https://www.technologyreview.com/2026/11/24/1149669/the-download-data-centers-gas-ai-consciousness/"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
+            "title": "Data centers are getting their own natural gas pow",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/11/513125.html"
+            "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/"
         }
     ],
     "aiTools": [
@@ -546,47 +548,27 @@ var siteData = {
     ],
     "hotTags": [
         {
-            "text": "Nvidia",
-            "size": "large"
-        },
-        {
             "text": "Download",
             "size": "large"
         },
         {
             "text": "AI",
+            "size": "large"
+        },
+        {
+            "text": "Innovators",
+            "size": "medium"
+        },
+        {
+            "text": "Under",
+            "size": "medium"
+        },
+        {
+            "text": "Nvidia",
             "size": "medium"
         },
         {
             "text": "The",
-            "size": "medium"
-        },
-        {
-            "text": "Huang",
-            "size": "medium"
-        },
-        {
-            "text": "Innovators",
-            "size": "small"
-        },
-        {
-            "text": "Under",
-            "size": "small"
-        },
-        {
-            "text": "Avi",
-            "size": "small"
-        },
-        {
-            "text": "America",
-            "size": "small"
-        },
-        {
-            "text": "Every",
-            "size": "small"
-        },
-        {
-            "text": "&#",
             "size": "small"
         },
         {
@@ -594,90 +576,86 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "Alice",
+            "text": "Every",
             "size": "small"
         },
         {
-            "text": "Jensen",
+            "text": "Avi",
             "size": "small"
         },
         {
-            "text": "video",
+            "text": "Claude",
+            "size": "small"
+        },
+        {
+            "text": "Anthropic",
+            "size": "small"
+        },
+        {
+            "text": "CEO",
+            "size": "small"
+        },
+        {
+            "text": "Huang",
+            "size": "small"
+        },
+        {
+            "text": "Apple",
+            "size": "small"
+        },
+        {
+            "text": "OpenAI",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U"
-        },
-        {
-            "title": "Is Alice Huang a spy or not?",
+            "title": "人形机器人开发者集合！众擎开放大小脑，10亿产业级生态支持计划也来了",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia "
+            "snippet": "一支团队在真机上验证的成果，可以成为下一支团队继续开发的起点。"
         },
         {
-            "title": "X finally gets parental controls after 20 years",
+            "title": "全国首批首家！商汤大装置获Token工厂智算能力最高评级",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to ma"
+            "snippet": "商汤大装置Token工厂获得中国信通院Token工厂智算能力评估“全栈服务型·领先级”评级认证"
         },
         {
-            "title": "A month with the iPhone Duo has changed how I use my phone",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I "
-        },
-        {
-            "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful"
-        },
-        {
-            "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "企业需要有用的 AI"
-        },
-        {
-            "title": "蚂蚁灵波发布LingBot-Map 2.0，模型自己修正“空间记忆”，把地图画更准",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "11 月 27 日，蚂蚁灵波科技发布流式三维重建模型 LingBot-Map 2.0"
-        },
-        {
-            "title": "20个AI Agents组队，4天狂跑350次实验，超越ClickBench最佳公开成绩",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Quickwit查询总耗时降31%，最高降87%"
-        },
-        {
-            "title": "腾讯混元发布 Hy3D 3.6：高模表面更整洁、结构更清晰、刻画更细腻",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "3D生成的竞争重点正在从“能看”转向“能用”"
-        },
-        {
-            "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": ""
-        },
-        {
-            "title": "The Download: Better bionic hands and AI’s natural-gas boom",
+            "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
             "category": "AI研究",
             "tag": "research",
             "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "The next generation of bionic hands is here—and they can feel",
+            "title": "Our 2027 Innovators Under 35 competition is now open",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is diff"
+            "snippet": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inven"
+        },
+        {
+            "title": "How cutting-edge prosthetics can help probe the human mind",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. "
+        },
+        {
+            "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "马斯克：亟需反内鬼机制"
+        },
+        {
+            "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
+        },
+        {
+            "title": "Iran reportedly used Starlink in military operations against U.S.",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Sounds like SpaceX CEO Elon Musk was not happy when he found out."
         },
         {
             "title": "The Download: AI’s gas power boom and a consciousness reality check",
@@ -690,36 +668,6 @@ var siteData = {
             "category": "AI研究",
             "tag": "research",
             "snippet": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait th"
-        },
-        {
-            "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-        },
-        {
-            "title": "FCC approves SpaceX plan to put AI data centers in space",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, beca"
-        },
-        {
-            "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-        },
-        {
-            "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences."
-        },
-        {
-            "title": "The canceled Tesla Cybertruck is the fastest-selling used truck in America",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The Tesla Cybertruck was the fastest-selling used truck last month, averaging just 39.1 days on the market compared to 6"
         },
         {
             "title": "How data centers are driving a US natural-gas boom",
@@ -786,6 +734,60 @@ var siteData = {
             "category": "AI资讯",
             "tag": "paper",
             "snippet": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improve"
+        },
+        {
+            "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated b"
+        },
+        {
+            "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and M",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away"
+        },
+        {
+            "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scal"
+        },
+        {
+            "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answer"
+        },
+        {
+            "title": "Mixture-of-Loops Transformer",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing the"
+        },
+        {
+            "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privac"
+        },
+        {
+            "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts the"
+        },
+        {
+            "title": "Nvidia hits pause on chip shipments to Southeast Asia",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U"
+        },
+        {
+            "title": "Is Alice Huang a spy or not?",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia "
         }
     ]
 }
