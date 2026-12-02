@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-01 12:51:57
+ * 生成时间: 2026-12-02 19:01:06
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "独家 · 研究",
-            "title": "AI learns from us. How can we learn from AI?",
-            "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their awa",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+            "summary": "“造车不是主要瓶颈了”",
+            "source": "量子位",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+            "url": "https://www.qbitai.com/2026/12/514312.html"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "Raising the stakes for enterprise networks with AI modernization",
-            "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, th",
-            "source": "MIT Tech Review",
-            "time": "刚刚",
+            "tag": "头条 · 大模型",
+            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+            "summary": "技术红利正在向建模之外的制作链条扩散。",
+            "source": "量子位",
+            "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+            "url": "https://www.qbitai.com/2026/12/514272.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-            "summary": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”",
-            "source": "TechCrunch AI",
-            "time": "6小时前",
+            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+            "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+            "source": "量子位",
+            "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+            "url": "https://www.qbitai.com/2026/12/514239.html"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "Eight Sleep offers free replacements after update disables some of its older dev",
-            "summary": "Multiple Eight Sleep users reported this month that their devices have been bricked.",
-            "source": "TechCrunch AI",
-            "time": "5小时前",
+            "tag": "重磅 · 应用",
+            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+            "summary": "用更少的Token，兑现更强的智能。",
+            "source": "量子位",
+            "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+            "url": "https://www.qbitai.com/2026/12/514193.html"
         }
     ],
     "quickNews": [
         {
-            "time": "12:51",
-            "text": "AI learns from us. How can we learn from AI?",
+            "time": "19:01",
+            "text": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
             "hot": true,
-            "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+            "url": "https://www.qbitai.com/2026/12/514312.html"
         },
         {
-            "time": "12:51",
-            "text": "Raising the stakes for enterprise networks with AI moderniza",
+            "time": "19:01",
+            "text": "让怪兽在游戏中跳“闪身步”，总共分几步？",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+            "url": "https://www.qbitai.com/2026/12/514272.html"
         },
         {
-            "time": "12:51",
-            "text": "Africa’s Loftyinc Capital closes $60M fund to back early-sta",
+            "time": "19:01",
+            "text": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+            "url": "https://www.qbitai.com/2026/12/514239.html"
         },
         {
-            "time": "12:51",
-            "text": "Eight Sleep offers free replacements after update disables s",
+            "time": "19:01",
+            "text": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
             "hot": false,
-            "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+            "url": "https://www.qbitai.com/2026/12/514193.html"
         },
         {
-            "time": "12:51",
-            "text": "India leads Soket’s $27M round after VCs balked at its AI mo",
+            "time": "19:01",
+            "text": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+            "url": "https://www.qbitai.com/2026/12/514133.html"
         },
         {
-            "time": "12:51",
-            "text": "AI rollup startup Aries Global lands $500M in non-dilutive f",
+            "time": "19:01",
+            "text": "Building the next cognitive network",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
         },
         {
-            "time": "12:51",
-            "text": "Our 2027 Innovators Under 35 competition is now open",
+            "time": "19:01",
+            "text": "The Download: AI’s impacts on cryptography and medicine",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
+            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
         },
         {
-            "time": "12:51",
-            "text": "How cutting-edge prosthetics can help probe the human mind",
+            "time": "19:01",
+            "text": "Securing the enterprise with AI detection and response",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-                    "source": "TechCrunch AI",
-                    "time": "6小时前",
+                    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+                    "url": "https://www.qbitai.com/2026/12/514312.html",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”..."
+                    "desc": "“造车不是主要瓶颈了”..."
                 },
                 {
-                    "title": "Eight Sleep offers free replacements after update disables some of its older dev",
-                    "source": "TechCrunch AI",
-                    "time": "5小时前",
+                    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+                    "url": "https://www.qbitai.com/2026/12/514272.html"
                 },
                 {
-                    "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-                    "source": "TechCrunch AI",
-                    "time": "4小时前",
+                    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+                    "url": "https://www.qbitai.com/2026/12/514239.html"
                 },
                 {
-                    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General ",
-                    "source": "TechCrunch AI",
-                    "time": "4小时前",
+                    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-                    "category": "domestic",
-                    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/514133.html"
                 },
                 {
-                    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-                    "source": "arXiv",
-                    "time": "18小时前",
+                    "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+                    "source": "TechCrunch AI",
+                    "time": "刚刚",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "http://arxiv.org/abs/2611.41879v1"
+                    "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-                    "desc": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit sub...",
+                    "title": "【arXiv】MARS: Segment Anything via Correspondence Matching",
+                    "desc": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or le...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41910v1"
+                    "url": "http://arxiv.org/abs/2612.02457v1"
                 },
                 {
-                    "title": "【arXiv】Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-                    "desc": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, exi...",
+                    "title": "【arXiv】Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+                    "desc": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evalua...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41909v1"
+                    "url": "http://arxiv.org/abs/2612.02456v1"
                 },
                 {
-                    "title": "【arXiv】RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-                    "desc": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even...",
+                    "title": "【arXiv】GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+                    "desc": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scop...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41908v1"
+                    "url": "http://arxiv.org/abs/2612.02454v1"
                 },
                 {
-                    "title": "【arXiv】DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
-                    "desc": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pos...",
+                    "title": "【arXiv】CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+                    "desc": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present Co...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41907v1"
+                    "url": "http://arxiv.org/abs/2612.02452v1"
                 },
                 {
-                    "title": "【arXiv】When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-                    "desc": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard ...",
+                    "title": "【arXiv】Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+                    "desc": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared gr...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41906v1"
+                    "url": "http://arxiv.org/abs/2612.02451v1"
                 },
                 {
-                    "title": "【arXiv】Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
-                    "desc": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsi...",
+                    "title": "【arXiv】RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+                    "desc": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to in...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "17小时前",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2611.41905v1"
+                    "url": "http://arxiv.org/abs/2612.02450v1"
                 }
             ]
         },
@@ -274,30 +274,38 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-                    "time": "17小时前",
+                    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+                    "time": "昨天",
                     "emoji": "🔥",
-                    "url": "http://arxiv.org/abs/2611.41901v1"
+                    "url": "https://www.qbitai.com/2026/12/514193.html"
                 },
                 {
                     "rank": 2,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Securing the enterprise with AI detection and response",
+                    "time": "昨天",
+                    "emoji": "💡",
+                    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
                 },
                 {
                     "rank": 3,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Trainin",
+                    "time": "昨天",
+                    "emoji": "🎬",
+                    "url": "http://arxiv.org/abs/2612.02447v1"
                 },
                 {
                     "rank": 4,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready",
+                    "time": "6小时前",
+                    "emoji": "🔍",
+                    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
                 },
                 {
                     "rank": 5,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M ventu",
+                    "time": "5小时前",
+                    "emoji": "⚖️",
+                    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
                 },
                 {
                     "rank": 6,
@@ -312,10 +320,17 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding fro",
-                    "time": "4小时前",
+                    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+                    "time": "16小时前",
                     "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+                    "url": "https://www.qbitai.com/2026/12/514369.html"
+                },
+                {
+                    "rank": 2,
+                    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+                    "time": "12小时前",
+                    "emoji": "💰",
+                    "url": "https://www.qbitai.com/2026/12/514400.html"
                 }
             ]
         },
@@ -357,75 +372,75 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+502,364",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+485,546",
+                    "stars": "+487,133",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+459,804",
+                    "stars": "+459,869",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 4,
+                    "rank": 3,
                     "name": "EbookFoundation/free-programming-books",
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+402,833",
+                    "stars": "+403,061",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
-                    "rank": 5,
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,500",
+                    "stars": "+395,577",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 6,
+                    "rank": 5,
                     "name": "nilbuild/developer-roadmap",
                     "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+373,136",
+                    "stars": "+373,215",
                     "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
-                    "rank": 7,
-                    "name": "mattpocock/skills",
-                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+336,811",
-                    "url": "https://github.com/mattpocock/skills"
-                },
-                {
-                    "rank": 8,
+                    "rank": 6,
                     "name": "affaan-m/ECC",
                     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
                     "lang": "JavaScript",
                     "langClass": "lang-javascript",
-                    "stars": "+314,094",
+                    "stars": "+315,177",
                     "url": "https://github.com/affaan-m/ECC"
+                },
+                {
+                    "rank": 7,
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+267,753",
+                    "url": "https://github.com/NousResearch/hermes-agent"
+                },
+                {
+                    "rank": 8,
+                    "name": "torvalds/linux",
+                    "desc": "Linux kernel source tree",
+                    "lang": "C",
+                    "langClass": "lang-python",
+                    "stars": "+257,608",
+                    "url": "https://github.com/torvalds/linux"
                 }
             ]
         }
@@ -434,65 +449,65 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "AI learns from us. How can we learn from AI?",
+            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
             "heat": "120.0万热度",
-            "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/"
+            "url": "https://www.qbitai.com/2026/12/514312.html"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Raising the stakes for enterprise networks with AI",
+            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
             "heat": "110.3万热度",
-            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+            "url": "https://www.qbitai.com/2026/12/514272.html"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Africa’s Loftyinc Capital closes $60M fund to back",
+            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/"
+            "url": "https://www.qbitai.com/2026/12/514239.html"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "Eight Sleep offers free replacements after update ",
+            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
             "heat": "",
-            "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+            "url": "https://www.qbitai.com/2026/12/514193.html"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "India leads Soket’s $27M round after VCs balked at",
+            "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+            "url": "https://www.qbitai.com/2026/12/514133.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "AI rollup startup Aries Global lands $500M in non-",
+            "title": "Building the next cognitive network",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "Our 2027 Innovators Under 35 competition is now op",
+            "title": "The Download: AI’s impacts on cryptography and med",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/"
+            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "How cutting-edge prosthetics can help probe the hu",
+            "title": "Securing the enterprise with AI detection and resp",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/"
+            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "The Download: Innovators Under 35 nominations are ",
+            "title": "Raising the stakes for enterprise networks with AI",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/"
+            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
         },
         {
             "rank": 10,
@@ -550,11 +565,11 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Innovators",
+            "text": "Anthropic",
             "size": "large"
         },
         {
-            "text": "Under",
+            "text": "Multi",
             "size": "medium"
         },
         {
@@ -562,11 +577,11 @@ var siteData = {
             "size": "medium"
         },
         {
-            "text": "Anthropic",
+            "text": "CEO",
             "size": "medium"
         },
         {
-            "text": "OpenAI",
+            "text": "Nvidia",
             "size": "small"
         },
         {
@@ -574,44 +589,86 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "LLM",
+            "text": "Agents",
             "size": "small"
         },
         {
-            "text": "Streaming",
+            "text": "Generation",
             "size": "small"
         },
         {
-            "text": "Multi",
+            "text": "Spatial",
             "size": "small"
         },
         {
-            "text": "Action",
+            "text": "OpenAI",
             "size": "small"
         },
         {
-            "text": "model",
+            "text": "Huang",
             "size": "small"
         },
         {
-            "text": "its",
+            "text": "模型",
             "size": "small"
         },
         {
-            "text": "language",
+            "text": "&#",
             "size": "small"
         },
         {
-            "text": "Loftyinc",
+            "text": "Evidence",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "AI learns from us. How can we learn from AI?",
+            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "“造车不是主要瓶颈了”"
+        },
+        {
+            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "技术红利正在向建模之外的制作链条扩散。"
+        },
+        {
+            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+        },
+        {
+            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "用更少的Token，兑现更强的智能。"
+        },
+        {
+            "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+        },
+        {
+            "title": "Building the next cognitive network",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book prop"
+            "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule"
+        },
+        {
+            "title": "The Download: AI’s impacts on cryptography and medicine",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Securing the enterprise with AI detection and response",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship m"
         },
         {
             "title": "Raising the stakes for enterprise networks with AI modernization",
@@ -620,172 +677,130 @@ var siteData = {
             "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quic"
         },
         {
-            "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”"
-        },
-        {
-            "title": "Eight Sleep offers free replacements after update disables some of its older devices",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Multiple Eight Sleep users reported this month that their devices have been bricked."
-        },
-        {
-            "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027"
-        },
-        {
-            "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue mu"
-        },
-        {
-            "title": "Our 2027 Innovators Under 35 competition is now open",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inven"
-        },
-        {
-            "title": "How cutting-edge prosthetics can help probe the human mind",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. "
-        },
-        {
-            "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
             "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
             "category": "政策法规",
             "tag": "policy",
             "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms desig"
         },
         {
-            "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "Greater Zurich: A frontier lab for physical AI",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mi"
-        },
-        {
-            "title": "Here’s what you need to know about AI’s potential threat to encryption",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you "
-        },
-        {
-            "title": "AI has helped crack the No. 1 problem in math. What now?",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
-        },
-        {
-            "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, pl"
-        },
-        {
-            "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+            "title": "MARS: Segment Anything via Correspondence Matching",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that "
+            "snippet": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can "
         },
         {
-            "title": "Automattic’s troubles continue with more layoffs, sources say",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts "
-        },
-        {
-            "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jail"
-        },
-        {
-            "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive t"
-        },
-        {
-            "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces"
-        },
-        {
-            "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an "
-        },
-        {
-            "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for th"
-        },
-        {
-            "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+            "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccu"
+            "snippet": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and deci"
         },
         {
-            "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help w"
-        },
-        {
-            "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+            "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D w"
+            "snippet": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level count"
         },
         {
-            "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+            "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and exten"
+        },
+        {
+            "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avo"
+        },
+        {
+            "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated in"
+        },
+        {
+            "title": "WASD: Writing Agents Steer Dreams",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundat"
+        },
+        {
+            "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into "
+            "snippet": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet thi"
         },
         {
-            "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+            "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast renderi"
+            "snippet": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image "
         },
         {
-            "title": "The Emergence of Action Spaces in Reinforcement Learning",
+            "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this st"
+            "snippet": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable vi"
         },
         {
-            "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+            "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deform"
+        },
+        {
+            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met"
+        },
+        {
+            "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-o"
+        },
+        {
+            "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Ve",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existin"
+        },
+        {
+            "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversi"
+            "snippet": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines re"
         },
         {
-            "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+            "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. W"
+            "snippet": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+        },
+        {
+            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and clima"
+        },
+        {
+            "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent resear"
+        },
+        {
+            "title": "AWS is making Anthropic Claude available on-premises for the first time",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer'"
+        },
+        {
+            "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to s"
         }
     ]
 }
