@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-02 19:01:06
+ * 生成时间: 2026-12-03 22:43:15
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-            "summary": "“造车不是主要瓶颈了”",
+            "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+            "summary": "人类不在，AI先替老马小播（ber）一会儿～",
             "source": "量子位",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://www.qbitai.com/2026/12/514312.html"
+            "url": "https://www.qbitai.com/2026/12/514522.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-            "summary": "技术红利正在向建模之外的制作链条扩散。",
+            "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+            "summary": "一次性看懂中国人工智能的全貌",
             "source": "量子位",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.qbitai.com/2026/12/514272.html"
+            "url": "https://www.qbitai.com/2026/12/514512.html"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-            "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+            "tag": "独家 · 研究",
+            "title": "啥？连影视飓风也开始做benchmark了？",
+            "summary": "啥？连影视飓风也开始做benchmark了？",
             "source": "量子位",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/514239.html"
+            "url": "https://www.qbitai.com/2026/12/514496.html"
         },
         {
             "tag": "重磅 · 应用",
-            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-            "summary": "用更少的Token，兑现更强的智能。",
+            "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+            "summary": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
             "source": "量子位",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/514193.html"
+            "url": "https://www.qbitai.com/2026/12/514476.html"
         }
     ],
     "quickNews": [
         {
-            "time": "19:01",
-            "text": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+            "time": "22:43",
+            "text": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
             "hot": true,
-            "url": "https://www.qbitai.com/2026/12/514312.html"
+            "url": "https://www.qbitai.com/2026/12/514522.html"
         },
         {
-            "time": "19:01",
-            "text": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+            "time": "22:43",
+            "text": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514272.html"
+            "url": "https://www.qbitai.com/2026/12/514512.html"
         },
         {
-            "time": "19:01",
-            "text": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+            "time": "22:43",
+            "text": "啥？连影视飓风也开始做benchmark了？",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514239.html"
+            "url": "https://www.qbitai.com/2026/12/514496.html"
         },
         {
-            "time": "19:01",
-            "text": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+            "time": "22:43",
+            "text": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514193.html"
+            "url": "https://www.qbitai.com/2026/12/514476.html"
         },
         {
-            "time": "19:01",
-            "text": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+            "time": "22:43",
+            "text": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514133.html"
+            "url": "https://www.qbitai.com/2026/12/514404.html"
         },
         {
-            "time": "19:01",
-            "text": "Building the next cognitive network",
+            "time": "22:43",
+            "text": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+            "url": "https://www.qbitai.com/2026/12/514400.html"
         },
         {
-            "time": "19:01",
-            "text": "The Download: AI’s impacts on cryptography and medicine",
+            "time": "22:43",
+            "text": "How renewables can work together for cheaper power",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+            "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
         },
         {
-            "time": "19:01",
-            "text": "Securing the enterprise with AI detection and response",
+            "time": "22:43",
+            "text": "The Download: Nvidia’s chip smuggling admission and the nois",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+            "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+                    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514312.html",
+                    "url": "https://www.qbitai.com/2026/12/514522.html",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "“造车不是主要瓶颈了”..."
+                    "desc": "人类不在，AI先替老马小播（ber）一会儿～..."
                 },
                 {
-                    "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+                    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514272.html"
+                    "url": "https://www.qbitai.com/2026/12/514512.html"
                 },
                 {
-                    "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+                    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514239.html"
+                    "url": "https://www.qbitai.com/2026/12/514404.html"
                 },
                 {
-                    "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+                    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514133.html"
+                    "category": "domestic",
+                    "url": "https://www.qbitai.com/2026/12/514400.html"
                 },
                 {
-                    "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+                    "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
                     "source": "TechCrunch AI",
                     "time": "刚刚",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
+                    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
                 }
             ]
         },
@@ -201,70 +201,48 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】MARS: Segment Anything via Correspondence Matching",
-                    "desc": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or le...",
+                    "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+                    "desc": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
-                    "source": "arXiv",
-                    "time": "昨天",
+                    "source": "TechCrunch AI",
+                    "time": "刚刚",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02457v1"
+                    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
                 },
                 {
-                    "title": "【arXiv】Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-                    "desc": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evalua...",
+                    "title": "啥？连影视飓风也开始做benchmark了？",
+                    "desc": "啥？连影视飓风也开始做benchmark了？...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
-                    "source": "arXiv",
+                    "source": "量子位",
                     "time": "昨天",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02456v1"
+                    "url": "https://www.qbitai.com/2026/12/514496.html"
                 },
                 {
-                    "title": "【arXiv】GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
-                    "desc": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scop...",
+                    "title": "Rethinking governance for AI at scale",
+                    "desc": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need t...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
-                    "source": "arXiv",
-                    "time": "昨天",
+                    "source": "MIT Tech Review",
+                    "time": "8小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02454v1"
+                    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
                 },
                 {
-                    "title": "【arXiv】CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-                    "desc": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present Co...",
+                    "title": "The Download: A renewables power couple and encryption alarm bells",
+                    "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
-                    "source": "arXiv",
-                    "time": "昨天",
+                    "source": "MIT Tech Review",
+                    "time": "9小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02452v1"
-                },
-                {
-                    "title": "【arXiv】Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
-                    "desc": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared gr...",
-                    "tag": "论文解读",
-                    "tagClass": "tag-purple",
-                    "source": "arXiv",
-                    "time": "昨天",
-                    "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-                    "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02451v1"
-                },
-                {
-                    "title": "【arXiv】RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
-                    "desc": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to in...",
-                    "tag": "学术会议",
-                    "tagClass": "tag-orange",
-                    "source": "arXiv",
-                    "time": "昨天",
-                    "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-                    "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.02450v1"
+                    "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
                 }
             ]
         },
@@ -274,38 +252,34 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+                    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
                     "time": "昨天",
                     "emoji": "🔥",
-                    "url": "https://www.qbitai.com/2026/12/514193.html"
+                    "url": "https://www.qbitai.com/2026/12/514476.html"
                 },
                 {
                     "rank": 2,
-                    "title": "Securing the enterprise with AI detection and response",
-                    "time": "昨天",
+                    "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+                    "time": "4小时前",
                     "emoji": "💡",
-                    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+                    "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/"
                 },
                 {
                     "rank": 3,
-                    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Trainin",
-                    "time": "昨天",
+                    "title": "Securing the enterprise with AI detection and response",
+                    "time": "2天前",
                     "emoji": "🎬",
-                    "url": "http://arxiv.org/abs/2612.02447v1"
+                    "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
                 },
                 {
                     "rank": 4,
-                    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready",
-                    "time": "6小时前",
-                    "emoji": "🔍",
-                    "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 5,
-                    "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M ventu",
-                    "time": "5小时前",
-                    "emoji": "⚖️",
-                    "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 6,
@@ -320,16 +294,9 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-                    "time": "16小时前",
-                    "emoji": "🔥",
-                    "url": "https://www.qbitai.com/2026/12/514369.html"
-                },
-                {
-                    "rank": 2,
                     "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-                    "time": "12小时前",
-                    "emoji": "💰",
+                    "time": "昨天",
+                    "emoji": "🔥",
                     "url": "https://www.qbitai.com/2026/12/514400.html"
                 }
             ]
@@ -372,75 +339,75 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
+                    "name": "public-apis/public-apis",
+                    "desc": "A collective list of free APIs",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+502,821",
+                    "url": "https://github.com/public-apis/public-apis"
+                },
+                {
+                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything with agents, from app behavior down to native binaries.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+487,133",
+                    "stars": "+488,477",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 2,
+                    "rank": 3,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+459,869",
+                    "stars": "+459,905",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 3,
+                    "rank": 4,
                     "name": "EbookFoundation/free-programming-books",
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+403,061",
+                    "stars": "+403,156",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
-                    "rank": 4,
+                    "rank": 5,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,577",
+                    "stars": "+395,622",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 5,
+                    "rank": 6,
                     "name": "nilbuild/developer-roadmap",
                     "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+373,215",
+                    "stars": "+373,282",
                     "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
-                    "rank": 6,
-                    "name": "affaan-m/ECC",
-                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-                    "lang": "JavaScript",
-                    "langClass": "lang-javascript",
-                    "stars": "+315,177",
-                    "url": "https://github.com/affaan-m/ECC"
-                },
-                {
                     "rank": 7,
-                    "name": "NousResearch/hermes-agent",
-                    "desc": "The agent that grows with you",
-                    "lang": "Python",
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
                     "langClass": "lang-python",
-                    "stars": "+267,753",
-                    "url": "https://github.com/NousResearch/hermes-agent"
+                    "stars": "+342,904",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
                     "rank": 8,
-                    "name": "torvalds/linux",
-                    "desc": "Linux kernel source tree",
-                    "lang": "C",
-                    "langClass": "lang-python",
-                    "stars": "+257,608",
-                    "url": "https://github.com/torvalds/linux"
+                    "name": "mattpocock/skills",
+                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+                    "lang": "Shell",
+                    "langClass": "lang-bash",
+                    "stars": "+338,573",
+                    "url": "https://github.com/mattpocock/skills"
                 }
             ]
         }
@@ -449,72 +416,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+            "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
             "heat": "120.0万热度",
-            "url": "https://www.qbitai.com/2026/12/514312.html"
+            "url": "https://www.qbitai.com/2026/12/514522.html"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+            "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
             "heat": "110.3万热度",
-            "url": "https://www.qbitai.com/2026/12/514272.html"
+            "url": "https://www.qbitai.com/2026/12/514512.html"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+            "title": "啥？连影视飓风也开始做benchmark了？",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/514239.html"
+            "url": "https://www.qbitai.com/2026/12/514496.html"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+            "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/514193.html"
+            "url": "https://www.qbitai.com/2026/12/514476.html"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+            "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/514133.html"
+            "url": "https://www.qbitai.com/2026/12/514404.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "Building the next cognitive network",
+            "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
+            "url": "https://www.qbitai.com/2026/12/514400.html"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "The Download: AI’s impacts on cryptography and med",
+            "title": "How renewables can work together for cheaper power",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+            "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "Securing the enterprise with AI detection and resp",
+            "title": "The Download: Nvidia’s chip smuggling admission an",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
+            "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "Raising the stakes for enterprise networks with AI",
+            "title": "Roundtables: What’s Working, What’s Changing, What",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+            "url": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "Anthropic’s bombshell cryptography breakthrough is",
+            "title": "Vibe-coding startups look to advertising for growt",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+            "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/"
         }
     ],
     "aiTools": [
@@ -565,43 +532,27 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Anthropic",
+            "text": "Download",
             "size": "large"
         },
         {
-            "text": "Multi",
-            "size": "medium"
-        },
-        {
-            "text": "Download",
-            "size": "medium"
-        },
-        {
-            "text": "CEO",
-            "size": "medium"
-        },
-        {
             "text": "Nvidia",
-            "size": "small"
+            "size": "medium"
+        },
+        {
+            "text": "Tesla",
+            "size": "medium"
+        },
+        {
+            "text": "Google",
+            "size": "medium"
         },
         {
             "text": "The",
             "size": "small"
         },
         {
-            "text": "Agents",
-            "size": "small"
-        },
-        {
-            "text": "Generation",
-            "size": "small"
-        },
-        {
-            "text": "Spatial",
-            "size": "small"
-        },
-        {
-            "text": "OpenAI",
+            "text": "Jensen",
             "size": "small"
         },
         {
@@ -609,7 +560,7 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "模型",
+            "text": "OS",
             "size": "small"
         },
         {
@@ -617,40 +568,158 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "Evidence",
+            "text": "Thursday",
+            "size": "small"
+        },
+        {
+            "text": "Social",
+            "size": "small"
+        },
+        {
+            "text": "Security",
+            "size": "small"
+        },
+        {
+            "text": "SpaceX",
+            "size": "small"
+        },
+        {
+            "text": "Cognition",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+            "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "“造车不是主要瓶颈了”"
+            "snippet": "人类不在，AI先替老马小播（ber）一会儿～"
         },
         {
-            "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+            "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "技术红利正在向建模之外的制作链条扩散。"
+            "snippet": "一次性看懂中国人工智能的全貌"
         },
         {
-            "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+            "title": "啥？连影视飓风也开始做benchmark了？",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": ""
         },
         {
-            "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+            "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "用更少的Token，兑现更强的智能。"
+            "snippet": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会"
         },
         {
-            "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+            "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+            "snippet": "万亿参数，2200 Token/s"
+        },
+        {
+            "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+        },
+        {
+            "title": "How renewables can work together for cheaper power",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking pea"
+        },
+        {
+            "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and clima"
+        },
+        {
+            "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to he"
+        },
+        {
+            "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number an"
+        },
+        {
+            "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said."
+        },
+        {
+            "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualize"
+        },
+        {
+            "title": "The Download: A renewables power couple and encryption alarm bells",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Rethinking governance for AI at scale",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system"
+        },
+        {
+            "title": "Building for two complementary modes of AI work",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve "
+        },
+        {
+            "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, t"
+        },
+        {
+            "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Pillowfort will be available to users aged 18 and above at launch."
+        },
+        {
+            "title": "YouTube TV’s base plan price is increasing by $7",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99."
+        },
+        {
+            "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers."
+        },
+        {
+            "title": "The most important indicator in AI hasn’t turned red yet",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+        },
+        {
+            "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customer"
         },
         {
             "title": "Building the next cognitive network",
@@ -677,130 +746,28 @@ var siteData = {
             "snippet": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quic"
         },
         {
-            "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms desig"
-        },
-        {
-            "title": "MARS: Segment Anything via Correspondence Matching",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can "
-        },
-        {
-            "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and deci"
-        },
-        {
-            "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level count"
-        },
-        {
-            "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and exten"
-        },
-        {
-            "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avo"
-        },
-        {
-            "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated in"
-        },
-        {
-            "title": "WASD: Writing Agents Steer Dreams",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundat"
-        },
-        {
-            "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet thi"
-        },
-        {
-            "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image "
-        },
-        {
-            "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable vi"
-        },
-        {
-            "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deform"
-        },
-        {
-            "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general met"
-        },
-        {
-            "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-o"
-        },
-        {
-            "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Ve",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existin"
-        },
-        {
-            "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines re"
-        },
-        {
-            "title": "Twitch CEO Dan Clancy is stepping down after nearly four years at the helm",
+            "title": "太初元碁与北航杭研院共建异构智能计算联合实验室",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear."
+            "snippet": "异构智能计算联合实验室在浙江杭州正式揭牌"
         },
         {
-            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and clima"
-        },
-        {
-            "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent resear"
-        },
-        {
-            "title": "AWS is making Anthropic Claude available on-premises for the first time",
+            "title": "上海创智学院：一群学生，从零训出千亿级开源基模",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer'"
+            "snippet": "跻身300B量级第一梯队"
         },
         {
-            "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to s"
+            "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "AI数据行业的游戏规则变了"
+        },
+        {
+            "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "魏牌迈向全动力布局"
         }
     ]
 }
