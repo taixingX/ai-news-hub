@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-05 05:03:46
+ * 生成时间: 2026-12-06 04:44:06
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-            "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
-            "source": "量子位",
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+            "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the ",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://www.qbitai.com/2026/12/514926.html"
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-            "summary": "许华哲创业最新交卷",
-            "source": "量子位",
+            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its t",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.qbitai.com/2026/12/514914.html"
-        },
-        {
-            "tag": "重磅 · 应用",
-            "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-            "summary": "让认知与“感知行动”高效协作",
-            "source": "量子位",
-            "time": "昨天",
-            "views": "70.6K",
-            "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/514888.html"
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-            "summary": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-            "source": "量子位",
+            "title": "Yo is back to remind us of a time when the internet was fun",
+            "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, wid",
+            "source": "TechCrunch AI",
+            "time": "昨天",
+            "views": "70.6K",
+            "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+        },
+        {
+            "tag": "政策 · 法规",
+            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/514860.html"
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
         }
     ],
     "quickNews": [
         {
-            "time": "05:03",
-            "text": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问",
+            "time": "04:44",
+            "text": "In new SEC filing, Nvidia faults its own bosses as Huang pro",
             "hot": true,
-            "url": "https://www.qbitai.com/2026/12/514926.html"
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         },
         {
-            "time": "05:03",
-            "text": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+            "time": "04:44",
+            "text": "OpenAI’s annualized revenue reportedly hovers at $50B",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514914.html"
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         },
         {
-            "time": "05:03",
-            "text": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+            "time": "04:44",
+            "text": "Yo is back to remind us of a time when the internet was fun",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514888.html"
+            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
         },
         {
-            "time": "05:03",
-            "text": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+            "time": "04:44",
+            "text": "TSMC adds $100B to Arizona factory because everyone is thirs",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514860.html"
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
         },
         {
-            "time": "05:03",
-            "text": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+            "time": "04:44",
+            "text": "The Download: Air-breathing satellites and AI’s drug industr",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/514845.html"
+            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
         },
         {
-            "time": "05:03",
-            "text": "Rethinking governance for AI at scale",
+            "time": "04:44",
+            "text": "Here’s how AI is hijacking the drug industry from the inside",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
         },
         {
-            "time": "05:03",
-            "text": "Building for two complementary modes of AI work",
+            "time": "04:44",
+            "text": "Air-breathing engines are in a race for the lowest Earth orb",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+            "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
         },
         {
-            "time": "05:03",
-            "text": "The Download: A renewables power couple and encryption alarm",
+            "time": "04:44",
+            "text": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+            "url": "https://www.qbitai.com/2026/12/515599.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
-                    "source": "量子位",
+                    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514926.html",
+                    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图..."
+                    "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"..."
                 },
                 {
-                    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
-                    "source": "量子位",
+                    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514914.html"
+                    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
                 },
                 {
-                    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
-                    "source": "量子位",
+                    "title": "Yo is back to remind us of a time when the internet was fun",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514860.html"
+                    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
                 },
                 {
-                    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+                    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
                     "source": "量子位",
-                    "time": "昨天",
+                    "time": "刚刚",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/514845.html"
+                    "url": "https://www.qbitai.com/2026/12/515599.html"
                 },
                 {
-                    "title": "India gives global startup investors a clearer tax playbook after Tiger Global s",
-                    "source": "TechCrunch AI",
-                    "time": "8小时前",
+                    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+                    "source": "量子位",
+                    "time": "刚刚",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
-                    "category": "domestic",
-                    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/515585.html"
                 }
             ]
         },
@@ -206,7 +206,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06322v1"
@@ -217,7 +217,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06321v1"
@@ -228,7 +228,7 @@ var siteData = {
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06320v1"
@@ -239,7 +239,7 @@ var siteData = {
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06319v1"
@@ -250,7 +250,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06318v1"
@@ -261,7 +261,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.06316v1"
@@ -274,31 +274,29 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-                    "time": "昨天",
-                    "emoji": "🔥",
-                    "url": "https://www.qbitai.com/2026/12/514888.html"
-                },
-                {
-                    "rank": 2,
                     "title": "Agentic Geometric Perception",
-                    "time": "昨天",
-                    "emoji": "💡",
+                    "time": "2天前",
+                    "emoji": "🔥",
                     "url": "http://arxiv.org/abs/2612.06322v1"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-                    "time": "昨天",
-                    "emoji": "🎬",
+                    "time": "2天前",
+                    "emoji": "💡",
                     "url": "http://arxiv.org/abs/2612.06302v1"
                 },
                 {
+                    "rank": 3,
+                    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+                    "time": "12小时前",
+                    "emoji": "🎬",
+                    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+                },
+                {
                     "rank": 4,
-                    "title": "The biggest obstacle to runaway AI is paying for compute",
-                    "time": "16小时前",
-                    "emoji": "🔍",
-                    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 5,
@@ -315,29 +313,7 @@ var siteData = {
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": [
-                {
-                    "rank": 1,
-                    "title": "India gives global startup investors a clearer tax playbook after Tige",
-                    "time": "8小时前",
-                    "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/"
-                },
-                {
-                    "rank": 2,
-                    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-                    "time": "22小时前",
-                    "emoji": "💰",
-                    "url": "https://www.qbitai.com/2026/12/514970.html"
-                },
-                {
-                    "rank": 3,
-                    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
-                    "time": "22小时前",
-                    "emoji": "🏭",
-                    "url": "https://www.qbitai.com/2026/12/514932.html"
-                }
-            ]
+            "items": []
         },
         "policy": {
             "title": "政策法规",
@@ -381,16 +357,16 @@ var siteData = {
                     "desc": "A collective list of free APIs",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+502,990",
+                    "stars": "+503,154",
                     "url": "https://github.com/public-apis/public-apis"
                 },
                 {
                     "rank": 2,
                     "name": "morluto/rea",
-                    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM",
+                    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+489,725",
+                    "stars": "+490,641",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
@@ -399,7 +375,7 @@ var siteData = {
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+459,925",
+                    "stars": "+459,962",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
@@ -408,17 +384,17 @@ var siteData = {
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,660",
+                    "stars": "+395,709",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
                     "rank": 5,
-                    "name": "nilbuild/developer-roadmap",
-                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+373,317",
-                    "url": "https://github.com/nilbuild/developer-roadmap"
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
+                    "langClass": "lang-python",
+                    "stars": "+343,545",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
                     "rank": 6,
@@ -426,26 +402,26 @@ var siteData = {
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+339,703",
+                    "stars": "+340,617",
                     "url": "https://github.com/mattpocock/skills"
                 },
                 {
                     "rank": 7,
-                    "name": "NousResearch/hermes-agent",
-                    "desc": "The agent that grows with you",
+                    "name": "vinta/awesome-python",
+                    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+268,398",
-                    "url": "https://github.com/NousResearch/hermes-agent"
+                    "stars": "+338,207",
+                    "url": "https://github.com/vinta/awesome-python"
                 },
                 {
                     "rank": 8,
-                    "name": "torvalds/linux",
-                    "desc": "Linux kernel source tree",
-                    "lang": "C",
-                    "langClass": "lang-python",
-                    "stars": "+257,138",
-                    "url": "https://github.com/torvalds/linux"
+                    "name": "deepseek-ai/deepseek-harness",
+                    "desc": "DeepSeek Harness: Everything is a Plugin.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+291,325",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness"
                 }
             ]
         }
@@ -454,72 +430,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Age",
+            "title": "In new SEC filing, Nvidia faults its own bosses as",
             "heat": "120.0万热度",
-            "url": "https://www.qbitai.com/2026/12/514926.html"
+            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+            "title": "OpenAI’s annualized revenue reportedly hovers at $",
             "heat": "110.3万热度",
-            "url": "https://www.qbitai.com/2026/12/514914.html"
+            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+            "title": "Yo is back to remind us of a time when the interne",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/514888.html"
+            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+            "title": "TSMC adds $100B to Arizona factory because everyon",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/514860.html"
+            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+            "title": "The Download: Air-breathing satellites and AI’s dr",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/514845.html"
+            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "Rethinking governance for AI at scale",
+            "title": "Here’s how AI is hijacking the drug industry from ",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "Building for two complementary modes of AI work",
+            "title": "Air-breathing engines are in a race for the lowest",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+            "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "The Download: A renewables power couple and encryp",
+            "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
+            "url": "https://www.qbitai.com/2026/12/515599.html"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "Agentic Geometric Perception",
+            "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.06322v1"
+            "url": "https://www.qbitai.com/2026/12/515585.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "Linear? Representation? Hypothesis?",
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks fr",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.06321v1"
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         }
     ],
     "aiTools": [
@@ -570,35 +546,51 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "AI",
+            "text": "Diffusion",
             "size": "large"
         },
         {
-            "text": "Diffusion",
+            "text": "AI",
             "size": "medium"
         },
         {
-            "text": "The",
+            "text": "Nvidia",
+            "size": "medium"
+        },
+        {
+            "text": "Huang",
             "size": "medium"
         },
         {
             "text": "Earth",
-            "size": "medium"
+            "size": "small"
         },
         {
             "text": "Models",
             "size": "small"
         },
         {
-            "text": "Nvidia",
-            "size": "small"
-        },
-        {
-            "text": "Huang",
-            "size": "small"
-        },
-        {
             "text": "models",
+            "size": "small"
+        },
+        {
+            "text": "The",
+            "size": "small"
+        },
+        {
+            "text": "Anthropic",
+            "size": "small"
+        },
+        {
+            "text": "OpenAI",
+            "size": "small"
+        },
+        {
+            "text": "Air",
+            "size": "small"
+        },
+        {
+            "text": "Jensen",
             "size": "small"
         },
         {
@@ -608,54 +600,98 @@ var siteData = {
         {
             "text": "End",
             "size": "small"
-        },
-        {
-            "text": "Training",
-            "size": "small"
-        },
-        {
-            "text": "OpenAI",
-            "size": "small"
-        },
-        {
-            "text": "Jensen",
-            "size": "small"
-        },
-        {
-            "text": "Air",
-            "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图"
+            "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
         },
         {
-            "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "许华哲创业最新交卷"
+            "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode"
         },
         {
-            "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "让认知与“感知行动”高效协作"
-        },
-        {
-            "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+            "title": "Yo is back to remind us of a time when the internet was fun",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": ""
+            "snippet": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
         },
         {
-            "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
+        },
+        {
+            "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Here’s how AI is hijacking the drug industry from the inside",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and"
+        },
+        {
+            "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphe"
+        },
+        {
+            "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "奇点真的存在"
+            "snippet": "Agent框架也有苦涩的教训"
+        },
+        {
+            "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "皮衣换成了夹克，没变的是面临的危机。"
+        },
+        {
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+        },
+        {
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec"
+        },
+        {
+            "title": "Building the next cognitive network",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule"
+        },
+        {
+            "title": "How renewables can work together for cheaper power",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking pea"
+        },
+        {
+            "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and clima"
         },
         {
             "title": "Rethinking governance for AI at scale",
@@ -746,66 +782,6 @@ var siteData = {
             "category": "政策法规",
             "tag": "policy",
             "snippet": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from poli"
-        },
-        {
-            "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse de"
-        },
-        {
-            "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense feat"
-        },
-        {
-            "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusi"
-        },
-        {
-            "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-        },
-        {
-            "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India."
-        },
-        {
-            "title": "Yo is back to remind us of a time when the internet was fun",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
-        },
-        {
-            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
-        },
-        {
-            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode"
-        },
-        {
-            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
-        },
-        {
-            "title": "Building the next cognitive network",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule"
         }
     ]
 }
