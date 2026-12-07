@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-06 04:44:06
+ * 生成时间: 2026-12-07 05:01:51
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "头条 · 大模型",
-            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-            "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the ",
+            "tag": "独家 · 研究",
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immedi",
+            "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off a",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-            "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its t",
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "Yo is back to remind us of a time when the internet was fun",
-            "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, wid",
+            "tag": "政策 · 法规",
+            "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact p",
+            "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great op",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+            "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
         },
         {
-            "tag": "政策 · 法规",
-            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-            "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+            "tag": "头条 · 大模型",
+            "title": "Jensen Huang does not recall",
+            "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his cl",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
         }
     ],
     "quickNews": [
         {
-            "time": "04:44",
-            "text": "In new SEC filing, Nvidia faults its own bosses as Huang pro",
+            "time": "05:01",
+            "text": "OpenAI and Anthropic say newfound cryptography vulnerabiliti",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
-            "time": "04:44",
-            "text": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "time": "05:01",
+            "text": "YouTube says it’s cutting off ‘fully AI’ tracks from subscri",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         },
         {
-            "time": "04:44",
-            "text": "Yo is back to remind us of a time when the internet was fun",
+            "time": "05:01",
+            "text": "XGIMI Elfin Flip 4K projector review: Impressive  picture qu",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+            "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
         },
         {
-            "time": "04:44",
-            "text": "TSMC adds $100B to Arizona factory because everyone is thirs",
+            "time": "05:01",
+            "text": "Jensen Huang does not recall",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
         },
         {
-            "time": "04:44",
-            "text": "The Download: Air-breathing satellites and AI’s drug industr",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-        },
-        {
-            "time": "04:44",
-            "text": "Here’s how AI is hijacking the drug industry from the inside",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-        },
-        {
-            "time": "04:44",
-            "text": "Air-breathing engines are in a race for the lowest Earth orb",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-        },
-        {
-            "time": "04:44",
+            "time": "05:01",
             "text": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
             "hot": false,
             "url": "https://www.qbitai.com/2026/12/515599.html"
+        },
+        {
+            "time": "05:01",
+            "text": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+            "hot": false,
+            "url": "https://www.qbitai.com/2026/12/515585.html"
+        },
+        {
+            "time": "05:01",
+            "text": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+            "hot": false,
+            "url": "https://www.qbitai.com/2026/12/515577.html"
+        },
+        {
+            "time": "05:01",
+            "text": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+            "hot": false,
+            "url": "https://www.qbitai.com/2026/12/515552.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+                    "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+                    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"..."
+                    "desc": "YouTube stopped short of removing or fully demonetizing AI-generated music...."
                 },
                 {
-                    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+                    "title": "Jensen Huang does not recall",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-                },
-                {
-                    "title": "Yo is back to remind us of a time when the internet was fun",
-                    "source": "TechCrunch AI",
-                    "time": "昨天",
-                    "views": "60.14K",
-                    "comments": "220",
-                    "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
-                    "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+                    "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
                 },
                 {
                     "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
                     "source": "量子位",
-                    "time": "刚刚",
-                    "views": "50.21K",
-                    "comments": "180",
-                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
+                    "time": "昨天",
+                    "views": "60.14K",
+                    "comments": "220",
+                    "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
                     "url": "https://www.qbitai.com/2026/12/515599.html"
                 },
                 {
                     "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
                     "source": "量子位",
-                    "time": "刚刚",
+                    "time": "昨天",
+                    "views": "50.21K",
+                    "comments": "180",
+                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/515585.html"
+                },
+                {
+                    "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/515585.html"
+                    "url": "https://www.qbitai.com/2026/12/515577.html"
                 }
             ]
         },
@@ -201,70 +201,48 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】Agentic Geometric Perception",
-                    "desc": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies r...",
+                    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat",
+                    "desc": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies....",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
-                    "source": "arXiv",
-                    "time": "2天前",
+                    "source": "TechCrunch AI",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06322v1"
+                    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
                 },
                 {
-                    "title": "【arXiv】Linear? Representation? Hypothesis?",
-                    "desc": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yieldi...",
+                    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+                    "desc": "1999年，Agent就得有记忆了...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
-                    "source": "arXiv",
-                    "time": "2天前",
+                    "source": "量子位",
+                    "time": "昨天",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06321v1"
+                    "url": "https://www.qbitai.com/2026/12/515519.html"
                 },
                 {
-                    "title": "【arXiv】EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-                    "desc": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions,...",
+                    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+                    "desc": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
-                    "source": "arXiv",
+                    "source": "MIT Tech Review",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06320v1"
+                    "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
                 },
                 {
-                    "title": "【arXiv】Learning to Learn Experiential Knowledge",
-                    "desc": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: conver...",
+                    "title": "Here’s how AI is hijacking the drug industry from the inside",
+                    "desc": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the cap...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
-                    "source": "arXiv",
+                    "source": "MIT Tech Review",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06319v1"
-                },
-                {
-                    "title": "【arXiv】LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-                    "desc": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have ...",
-                    "tag": "论文解读",
-                    "tagClass": "tag-purple",
-                    "source": "arXiv",
-                    "time": "2天前",
-                    "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-                    "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06318v1"
-                },
-                {
-                    "title": "【arXiv】LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-                    "desc": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obst...",
-                    "tag": "学术会议",
-                    "tagClass": "tag-orange",
-                    "source": "arXiv",
-                    "time": "2天前",
-                    "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-                    "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.06316v1"
+                    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
                 }
             ]
         },
@@ -274,24 +252,22 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Agentic Geometric Perception",
-                    "time": "2天前",
+                    "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+                    "time": "1小时前",
                     "emoji": "🔥",
-                    "url": "http://arxiv.org/abs/2612.06322v1"
+                    "url": "https://www.qbitai.com/2026/12/515661.html"
                 },
                 {
                     "rank": 2,
-                    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
-                    "time": "2天前",
+                    "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallibl",
+                    "time": "12小时前",
                     "emoji": "💡",
-                    "url": "http://arxiv.org/abs/2612.06302v1"
+                    "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
                 },
                 {
                     "rank": 3,
-                    "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-                    "time": "12小时前",
-                    "emoji": "🎬",
-                    "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 4,
@@ -353,30 +329,30 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+503,154",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+490,641",
+                    "stars": "+491,629",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+459,962",
+                    "stars": "+459,997",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+                },
+                {
+                    "rank": 3,
+                    "name": "EbookFoundation/free-programming-books",
+                    "desc": ":books: Freely available programming books",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+403,374",
+                    "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
                     "rank": 4,
@@ -384,7 +360,7 @@ var siteData = {
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,709",
+                    "stars": "+395,749",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
@@ -393,7 +369,7 @@ var siteData = {
                     "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
                     "lang": "Unknown",
                     "langClass": "lang-python",
-                    "stars": "+343,545",
+                    "stars": "+343,887",
                     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
@@ -402,26 +378,26 @@ var siteData = {
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+340,617",
+                    "stars": "+341,411",
                     "url": "https://github.com/mattpocock/skills"
                 },
                 {
                     "rank": 7,
-                    "name": "vinta/awesome-python",
-                    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+338,207",
-                    "url": "https://github.com/vinta/awesome-python"
+                    "name": "affaan-m/ECC",
+                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+                    "lang": "JavaScript",
+                    "langClass": "lang-javascript",
+                    "stars": "+317,807",
+                    "url": "https://github.com/affaan-m/ECC"
                 },
                 {
                     "rank": 8,
-                    "name": "deepseek-ai/deepseek-harness",
-                    "desc": "DeepSeek Harness: Everything is a Plugin.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+291,325",
-                    "url": "https://github.com/deepseek-ai/deepseek-harness"
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+268,813",
+                    "url": "https://github.com/NousResearch/hermes-agent"
                 }
             ]
         }
@@ -430,72 +406,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "In new SEC filing, Nvidia faults its own bosses as",
+            "title": "OpenAI and Anthropic say newfound cryptography vul",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+            "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "OpenAI’s annualized revenue reportedly hovers at $",
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks fr",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Yo is back to remind us of a time when the interne",
+            "title": "XGIMI Elfin Flip 4K projector review: Impressive  ",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/"
+            "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "TSMC adds $100B to Arizona factory because everyon",
+            "title": "Jensen Huang does not recall",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
         },
         {
             "rank": 5,
-            "top3": false,
-            "title": "The Download: Air-breathing satellites and AI’s dr",
-            "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
-        },
-        {
-            "rank": 6,
-            "top3": false,
-            "title": "Here’s how AI is hijacking the drug industry from ",
-            "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
-        },
-        {
-            "rank": 7,
-            "top3": false,
-            "title": "Air-breathing engines are in a race for the lowest",
-            "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
-        },
-        {
-            "rank": 8,
             "top3": false,
             "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
             "heat": "",
             "url": "https://www.qbitai.com/2026/12/515599.html"
         },
         {
-            "rank": 9,
+            "rank": 6,
             "top3": false,
             "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
             "heat": "",
             "url": "https://www.qbitai.com/2026/12/515585.html"
         },
         {
+            "rank": 7,
+            "top3": false,
+            "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/515577.html"
+        },
+        {
+            "rank": 8,
+            "top3": false,
+            "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/515552.html"
+        },
+        {
+            "rank": 9,
+            "top3": false,
+            "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/515539.html"
+        },
+        {
             "rank": 10,
             "top3": false,
-            "title": "YouTube says it’s cutting off ‘fully AI’ tracks fr",
+            "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+            "url": "https://www.qbitai.com/2026/12/515519.html"
         }
     ],
     "aiTools": [
@@ -546,35 +522,23 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Diffusion",
-            "size": "large"
-        },
-        {
             "text": "AI",
-            "size": "medium"
+            "size": "large"
         },
         {
             "text": "Nvidia",
             "size": "medium"
         },
         {
-            "text": "Huang",
+            "text": "CEO",
             "size": "medium"
         },
         {
-            "text": "Earth",
-            "size": "small"
+            "text": "Jensen",
+            "size": "medium"
         },
         {
-            "text": "Models",
-            "size": "small"
-        },
-        {
-            "text": "models",
-            "size": "small"
-        },
-        {
-            "text": "The",
+            "text": "Huang",
             "size": "small"
         },
         {
@@ -582,7 +546,7 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "OpenAI",
+            "text": "The",
             "size": "small"
         },
         {
@@ -590,60 +554,54 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "Jensen",
+            "text": "OpenAI",
             "size": "small"
         },
         {
-            "text": "Transformers",
+            "text": "YouTube",
             "size": "small"
         },
         {
-            "text": "End",
+            "text": "Elfin",
+            "size": "small"
+        },
+        {
+            "text": "Flip",
+            "size": "small"
+        },
+        {
+            "text": "Anything",
+            "size": "small"
+        },
+        {
+            "text": "Building",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec"
         },
         {
-            "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode"
+            "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
         },
         {
-            "title": "Yo is back to remind us of a time when the internet was fun",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more."
-        },
-        {
-            "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+            "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory."
+            "snippet": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just "
         },
         {
-            "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "Here’s how AI is hijacking the drug industry from the inside",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and"
-        },
-        {
-            "title": "Air-breathing engines are in a race for the lowest Earth orbits",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphe"
+            "title": "Jensen Huang does not recall",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio"
         },
         {
             "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
@@ -658,16 +616,52 @@ var siteData = {
             "snippet": "皮衣换成了夹克，没变的是面临的危机。"
         },
         {
-            "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+            "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+            "snippet": ""
         },
         {
-            "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+            "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "循环放进编码器，真的更有用吗？"
+        },
+        {
+            "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Anthropic公开历代Claude训练底牌"
+        },
+        {
+            "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec"
+            "snippet": "1999年，Agent就得有记忆了"
+        },
+        {
+            "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "两条技术路线，寻找四维空间的反例"
+        },
+        {
+            "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+        },
+        {
+            "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Anything is recommending that its app-building customers migrate to rival Replit."
+        },
+        {
+            "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "This was probably inevitable."
         },
         {
             "title": "Building the next cognitive network",
@@ -712,76 +706,58 @@ var siteData = {
             "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "Agentic Geometric Perception",
+            "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Here’s how AI is hijacking the drug industry from the inside",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and"
+        },
+        {
+            "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphe"
+        },
+        {
+            "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results"
+            "snippet": "大规模回环DiT视频生成模型即将发布"
         },
         {
-            "title": "Linear? Representation? Hypothesis?",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and"
+            "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "千禧年七大难题在ShoaI开启全网直播"
         },
         {
-            "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accura"
+            "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "12 月 3 日，2026 通明湖论坛在北京经济技术开发区正式启幕"
         },
         {
-            "title": "Learning to Learn Experiential Knowledge",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential "
+            "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats t"
         },
         {
-            "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, f"
+            "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
         },
         {
-            "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and in"
-        },
-        {
-            "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, mo"
-        },
-        {
-            "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-b"
-        },
-        {
-            "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simula"
-        },
-        {
-            "title": "Sphere Encoders for One-Step Text-to-Image Generation",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as "
-        },
-        {
-            "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial co"
-        },
-        {
-            "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from poli"
+            "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is p"
         }
     ]
 }
