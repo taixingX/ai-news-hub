@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-08 08:56:34
+ * 生成时间: 2026-12-09 08:25:33
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,40 +10,40 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "Instinct and DoorDash team up for agent-led deliveries",
-            "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bri",
-            "source": "TechCrunch AI",
-            "time": "9小时前",
+            "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+            "summary": "守护从终端到边缘的核心数据资产",
+            "source": "量子位",
+            "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+            "url": "https://www.qbitai.com/2026/12/515980.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
-            "summary": "MiniMax M4还在发力",
+            "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+            "summary": "87美元搓出复杂3D大作",
             "source": "量子位",
-            "time": "8小时前",
+            "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.qbitai.com/2026/12/515883.html"
+            "url": "https://www.qbitai.com/2026/12/515954.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-            "summary": "做出“影像云平台+大模型”长期运营新模式",
+            "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+            "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
             "source": "量子位",
-            "time": "7小时前",
+            "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/515891.html"
+            "url": "https://www.qbitai.com/2026/12/515936.html"
         },
         {
             "tag": "头条 · 大模型",
             "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
             "summary": "45秒直出、70个全模态参考",
             "source": "量子位",
-            "time": "6小时前",
+            "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
             "url": "https://www.qbitai.com/2026/12/515917.html"
@@ -51,52 +51,52 @@ var siteData = {
     ],
     "quickNews": [
         {
-            "time": "08:56",
-            "text": "Instinct and DoorDash team up for agent-led deliveries",
+            "time": "08:25",
+            "text": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+            "url": "https://www.qbitai.com/2026/12/515980.html"
         },
         {
-            "time": "08:56",
-            "text": "KV Cache成本狂降99.4%！MiniMax源神启动",
+            "time": "08:25",
+            "text": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/515883.html"
+            "url": "https://www.qbitai.com/2026/12/515954.html"
         },
         {
-            "time": "08:56",
-            "text": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+            "time": "08:25",
+            "text": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/515891.html"
+            "url": "https://www.qbitai.com/2026/12/515936.html"
         },
         {
-            "time": "08:56",
+            "time": "08:25",
             "text": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
             "hot": false,
             "url": "https://www.qbitai.com/2026/12/515917.html"
         },
         {
-            "time": "08:56",
+            "time": "08:25",
             "text": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
             "hot": false,
             "url": "https://www.qbitai.com/2026/12/515914.html"
         },
         {
-            "time": "08:56",
-            "text": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+            "time": "08:25",
+            "text": "AI’s cryptography scare exposed a communication problem that",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/515904.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
         },
         {
-            "time": "08:56",
-            "text": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+            "time": "08:25",
+            "text": "The Download: OpenAI’s chief scientist has an AI slowdown pl",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/515899.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
         },
         {
-            "time": "08:56",
-            "text": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+            "time": "08:25",
+            "text": "OpenAI’s chief scientist: “We must establish a stopping poin",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/515936.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
         }
     ],
     "sections": {
@@ -127,42 +127,42 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Instinct and DoorDash team up for agent-led deliveries",
-                    "source": "TechCrunch AI",
-                    "time": "9小时前",
+                    "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+                    "url": "https://www.qbitai.com/2026/12/515980.html",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of au..."
+                    "desc": "守护从终端到边缘的核心数据资产..."
                 },
                 {
-                    "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+                    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
                     "source": "量子位",
-                    "time": "8小时前",
+                    "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/515883.html"
+                    "url": "https://www.qbitai.com/2026/12/515954.html"
                 },
                 {
-                    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+                    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
                     "source": "量子位",
-                    "time": "7小时前",
+                    "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/515891.html"
+                    "url": "https://www.qbitai.com/2026/12/515936.html"
                 },
                 {
                     "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
                     "source": "量子位",
-                    "time": "6小时前",
+                    "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
@@ -170,14 +170,14 @@ var siteData = {
                     "url": "https://www.qbitai.com/2026/12/515917.html"
                 },
                 {
-                    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-                    "source": "量子位",
-                    "time": "6小时前",
+                    "title": "Microsoft calls for AI laws, warning that agents are slipping out of human contr",
+                    "source": "TechCrunch AI",
+                    "time": "9小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
-                    "category": "domestic",
-                    "url": "https://www.qbitai.com/2026/12/515904.html"
+                    "category": "gpt",
+                    "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, ",
-                    "desc": "AI use is among the fastest-growing categories of technology expenditure, and providers have increasingly imposed token budgets and usage limits on us...",
+                    "title": "【arXiv】Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Mod",
+                    "desc": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Vide...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11559v1"
+                    "url": "http://arxiv.org/abs/2612.13701v1"
                 },
                 {
-                    "title": "【arXiv】Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructur",
-                    "desc": "AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within individual frames and require sy...",
+                    "title": "【arXiv】WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+                    "desc": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., ja...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11557v1"
+                    "url": "http://arxiv.org/abs/2612.13700v1"
                 },
                 {
-                    "title": "【arXiv】Keeping Safety Monitors When the Model Changes",
-                    "desc": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift awa...",
+                    "title": "【arXiv】TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+                    "desc": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a par...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11554v1"
+                    "url": "http://arxiv.org/abs/2612.13699v1"
                 },
                 {
-                    "title": "【arXiv】TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLL",
-                    "desc": "We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained temporal reasoning. Interpretability...",
+                    "title": "【arXiv】GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+                    "desc": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camer...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11552v1"
+                    "url": "http://arxiv.org/abs/2612.13697v1"
                 },
                 {
-                    "title": "【arXiv】Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Vio",
-                    "desc": "From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences while competing for limited reso...",
+                    "title": "【arXiv】AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+                    "desc": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the inte...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11549v1"
+                    "url": "http://arxiv.org/abs/2612.13684v1"
                 },
                 {
-                    "title": "【arXiv】AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
-                    "desc": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explo...",
+                    "title": "【arXiv】Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+                    "desc": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely undersp...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "15小时前",
+                    "time": "13小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.11547v1"
+                    "url": "http://arxiv.org/abs/2612.13678v1"
                 }
             ]
         },
@@ -275,33 +275,37 @@ var siteData = {
                 {
                     "rank": 1,
                     "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-                    "time": "6小时前",
+                    "time": "昨天",
                     "emoji": "🔥",
                     "url": "https://www.qbitai.com/2026/12/515914.html"
                 },
                 {
                     "rank": 2,
-                    "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite I",
-                    "time": "15小时前",
+                    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing gro",
+                    "time": "14小时前",
                     "emoji": "💡",
-                    "url": "http://arxiv.org/abs/2612.11516v1"
+                    "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
                 },
                 {
                     "rank": 3,
-                    "title": "Wing and DoorDash ramp up as drone delivery goes mainstream",
-                    "time": "14小时前",
+                    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+                    "time": "13小时前",
                     "emoji": "🎬",
-                    "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+                    "url": "http://arxiv.org/abs/2612.13699v1"
                 },
                 {
                     "rank": 4,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Proce",
+                    "time": "13小时前",
+                    "emoji": "🔍",
+                    "url": "http://arxiv.org/abs/2612.13673v1"
                 },
                 {
                     "rank": 5,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+                    "time": "11小时前",
+                    "emoji": "⚖️",
+                    "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
                 },
                 {
                     "rank": 6,
@@ -313,22 +317,7 @@ var siteData = {
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": [
-                {
-                    "rank": 1,
-                    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-                    "time": "6小时前",
-                    "emoji": "🔥",
-                    "url": "https://www.qbitai.com/2026/12/515904.html"
-                },
-                {
-                    "rank": 2,
-                    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and ",
-                    "time": "14小时前",
-                    "emoji": "💰",
-                    "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
-                }
-            ]
+            "items": []
         },
         "policy": {
             "title": "政策法规",
@@ -372,7 +361,7 @@ var siteData = {
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+492,968",
+                    "stars": "+494,060",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
@@ -381,7 +370,7 @@ var siteData = {
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,047",
+                    "stars": "+460,100",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
@@ -390,7 +379,7 @@ var siteData = {
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+403,450",
+                    "stars": "+403,524",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
@@ -399,44 +388,44 @@ var siteData = {
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,840",
+                    "stars": "+395,895",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
                     "rank": 5,
+                    "name": "nilbuild/developer-roadmap",
+                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+373,590",
+                    "url": "https://github.com/nilbuild/developer-roadmap"
+                },
+                {
+                    "rank": 6,
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
+                    "langClass": "lang-python",
+                    "stars": "+344,528",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+                },
+                {
+                    "rank": 7,
                     "name": "mattpocock/skills",
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+342,376",
+                    "stars": "+343,176",
                     "url": "https://github.com/mattpocock/skills"
                 },
                 {
-                    "rank": 6,
-                    "name": "obra/superpowers",
-                    "desc": "An agentic skills framework & software development methodology that works.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+334,665",
-                    "url": "https://github.com/obra/superpowers"
-                },
-                {
-                    "rank": 7,
-                    "name": "affaan-m/ECC",
-                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-                    "lang": "JavaScript",
-                    "langClass": "lang-javascript",
-                    "stars": "+318,842",
-                    "url": "https://github.com/affaan-m/ECC"
-                },
-                {
                     "rank": 8,
-                    "name": "practical-tutorials/project-based-learning",
-                    "desc": "Curated list of project-based tutorials",
+                    "name": "vinta/awesome-python",
+                    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+291,183",
-                    "url": "https://github.com/practical-tutorials/project-based-learning"
+                    "stars": "+338,945",
+                    "url": "https://github.com/vinta/awesome-python"
                 }
             ]
         }
@@ -445,23 +434,23 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "Instinct and DoorDash team up for agent-led delive",
+            "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"
+            "url": "https://www.qbitai.com/2026/12/515980.html"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+            "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
             "heat": "110.3万热度",
-            "url": "https://www.qbitai.com/2026/12/515883.html"
+            "url": "https://www.qbitai.com/2026/12/515954.html"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+            "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/515891.html"
+            "url": "https://www.qbitai.com/2026/12/515936.html"
         },
         {
             "rank": 4,
@@ -480,37 +469,37 @@ var siteData = {
         {
             "rank": 6,
             "top3": false,
-            "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+            "title": "AI’s cryptography scare exposed a communication pr",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/515904.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+            "title": "The Download: OpenAI’s chief scientist has an AI s",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/515899.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+            "title": "OpenAI’s chief scientist: “We must establish a sto",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/515936.html"
+            "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "How renewables can work together for cheaper power",
+            "title": "Microsoft calls for AI laws, warning that agents a",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
+            "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "Rethinking governance for AI at scale",
+            "title": "Robotics startup Mecka raises $126M at $1.4B valua",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+            "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
         }
     ],
     "aiTools": [
@@ -565,11 +554,7 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Image",
-            "size": "medium"
-        },
-        {
-            "text": "OpenAI",
+            "text": "Video",
             "size": "medium"
         },
         {
@@ -577,64 +562,68 @@ var siteData = {
             "size": "medium"
         },
         {
-            "text": "DoorDash",
-            "size": "small"
+            "text": "OpenAI",
+            "size": "medium"
         },
         {
             "text": "Air",
             "size": "small"
         },
         {
-            "text": "Video",
+            "text": "Anthropic",
             "size": "small"
         },
         {
-            "text": "Self",
+            "text": "Reasoning",
             "size": "small"
         },
         {
-            "text": "MLLMs",
+            "text": "Generation",
             "size": "small"
         },
         {
-            "text": "Models",
+            "text": "Agents",
             "size": "small"
         },
         {
-            "text": "Nvidia",
+            "text": "AmphionLive",
             "size": "small"
         },
         {
-            "text": "This",
-            "size": "small"
-        },
-        {
-            "text": "Instinct",
+            "text": "data",
             "size": "small"
         },
         {
             "text": "&#",
             "size": "small"
+        },
+        {
+            "text": "world",
+            "size": "small"
+        },
+        {
+            "text": "Microsoft",
+            "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "Instinct and DoorDash team up for agent-led deliveries",
+            "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of au"
+            "snippet": "守护从终端到边缘的核心数据资产"
         },
         {
-            "title": "KV Cache成本狂降99.4%！MiniMax源神启动",
+            "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "MiniMax M4还在发力"
+            "snippet": "87美元搓出复杂3D大作"
         },
         {
-            "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+            "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "做出“影像云平台+大模型”长期运营新模式"
+            "snippet": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
         },
         {
             "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
@@ -649,46 +638,46 @@ var siteData = {
             "snippet": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
         },
         {
-            "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作"
-        },
-        {
-            "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长"
-        },
-        {
-            "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
-        },
-        {
-            "title": "How renewables can work together for cheaper power",
+            "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking pea"
+            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
         },
         {
-            "title": "Rethinking governance for AI at scale",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system"
-        },
-        {
-            "title": "Building for two complementary modes of AI work",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve "
-        },
-        {
-            "title": "The Download: A renewables power couple and encryption alarm bells",
+            "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
             "category": "AI研究",
             "tag": "research",
             "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the t"
+        },
+        {
+            "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to comm"
+        },
+        {
+            "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear."
+        },
+        {
+            "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer."
+        },
+        {
+            "title": "千问创作上线HappyWan，首次生成限时免费",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "千问创作首发上线阿里新一代视频生成大模型HappyWan"
         },
         {
             "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -709,94 +698,94 @@ var siteData = {
             "snippet": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphe"
         },
         {
-            "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "87美元搓出复杂3D大作"
-        },
-        {
-            "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM"
-        },
-        {
-            "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "20万用户验证、覆盖29省招录库"
-        },
-        {
-            "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+            "title": "Why nostalgia and retro tech went mainstream this year",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the t"
+            "snippet": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore"
         },
         {
-            "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+            "title": "倒计时1天！明天一起MEET2027！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "就在明天，不见不散！"
+        },
+        {
+            "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "MEET2027智能未来大会"
+        },
+        {
+            "title": "The Download: The retro tech revival and AI’s communication problem",
             "category": "AI研究",
             "tag": "research",
             "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+            "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into thei"
+            "snippet": "把中国智算实战经验带向全球"
         },
         {
-            "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+            "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile"
+            "snippet": "站到人与AI第一次交换意图的入口"
         },
         {
-            "title": "Reddit tightens teens’ access to chat, mature content, and more",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The social platform is disabling teens' access to public profiles and followers and will now only allow teens to initiat"
-        },
-        {
-            "title": "AI Usage Limits and Token Anxiety: The Effects of Resource Visibility on Model Selection, Prompting,",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "AI use is among the fastest-growing categories of technology expenditure, and providers have increasingly imposed token "
-        },
-        {
-            "title": "Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zer",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "AI-generated videos are becoming increasingly realistic, yet most detection methods focus on spatial artifacts within in"
-        },
-        {
-            "title": "Keeping Safety Monitors When the Model Changes",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, p"
-        },
-        {
-            "title": "TEMPURA: TEMPoral Understanding via Rerouting of Activations to Deeper Layers in Video MLLMs",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "We study how temporal information is represented and flows through Video-MLLMs to explain their poor fine-grained tempor"
-        },
-        {
-            "title": "Decentralized Planning-Coordination Refinement via Exploration of Temporary Constraint Violations",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "From factory scheduling to robot fleets, many AI systems rely on autonomous agents that pursue individual preferences wh"
-        },
-        {
-            "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+            "title": "Energy Systems for the Future",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimiza"
+            "snippet": ""
         },
         {
-            "title": "Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy",
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real "
+        },
+        {
+            "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to hel"
+        },
+        {
+            "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+        },
+        {
+            "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing v"
+        },
+        {
+            "title": "Noise Schedule Tuning for Flow Matching",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Dynamic three-dimensional (3D) reconstruction from colonoscopy video can support mucosal coverage assessment, retrospect"
+            "snippet": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from th"
+        },
+        {
+            "title": "Safe Deployment-Time Learning from Untrusted Users",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL"
+        },
+        {
+            "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is"
+        },
+        {
+            "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to "
         }
     ]
 }
