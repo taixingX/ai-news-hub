@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-10 11:56:53
+ * 生成时间: 2026-12-11 12:41:35
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "独家 · 研究",
-            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-            "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+            "summary": "激辩Agent时代",
+            "source": "量子位",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+            "url": "https://www.qbitai.com/2026/12/516410.html"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "Energy Systems for the Future",
-            "summary": "Energy Systems for the Future",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+            "summary": "奖金和新股票也暂停了",
+            "source": "量子位",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+            "url": "https://www.qbitai.com/2026/12/516403.html"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "The Download: The retro tech revival and AI’s communication problem",
-            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of ",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+            "summary": "触觉训练数据暴涨近10倍",
+            "source": "量子位",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+            "url": "https://www.qbitai.com/2026/12/516393.html"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "The EV transition is coming. What happens to gas stations?",
-            "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered",
-            "source": "MIT Tech Review",
-            "time": "刚刚",
+            "tag": "头条 · 大模型",
+            "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+            "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+            "source": "量子位",
+            "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+            "url": "https://www.qbitai.com/2026/12/516330.html"
         }
     ],
     "quickNews": [
         {
-            "time": "11:56",
-            "text": "The creator of Pokémon Go has built an AI model that mirrors",
+            "time": "12:41",
+            "text": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
             "hot": true,
-            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+            "url": "https://www.qbitai.com/2026/12/516410.html"
         },
         {
-            "time": "11:56",
-            "text": "Energy Systems for the Future",
+            "time": "12:41",
+            "text": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+            "url": "https://www.qbitai.com/2026/12/516403.html"
         },
         {
-            "time": "11:56",
-            "text": "The Download: The retro tech revival and AI’s communication ",
+            "time": "12:41",
+            "text": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+            "url": "https://www.qbitai.com/2026/12/516393.html"
         },
         {
-            "time": "11:56",
-            "text": "The EV transition is coming. What happens to gas stations?",
+            "time": "12:41",
+            "text": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+            "url": "https://www.qbitai.com/2026/12/516330.html"
         },
         {
-            "time": "11:56",
-            "text": "Nothing plans to be more than a challenger in AI wearables, ",
+            "time": "12:41",
+            "text": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+            "url": "https://www.qbitai.com/2026/12/516326.html"
         },
         {
-            "time": "11:56",
-            "text": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-            "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516244.html"
-        },
-        {
-            "time": "11:56",
+            "time": "12:41",
             "text": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
             "hot": false,
             "url": "https://www.qbitai.com/2026/12/516318.html"
         },
         {
-            "time": "11:56",
+            "time": "12:41",
             "text": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
             "hot": false,
             "url": "https://www.qbitai.com/2026/12/516312.html"
+        },
+        {
+            "time": "12:41",
+            "text": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+            "hot": false,
+            "url": "https://www.qbitai.com/2026/12/516244.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-                    "source": "TechCrunch AI",
-                    "time": "9小时前",
+                    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+                    "url": "https://www.qbitai.com/2026/12/516410.html",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster...."
+                    "desc": "激辩Agent时代..."
                 },
                 {
-                    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+                    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
                     "source": "量子位",
-                    "time": "7小时前",
+                    "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516244.html"
+                    "url": "https://www.qbitai.com/2026/12/516403.html"
                 },
                 {
-                    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+                    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
                     "source": "量子位",
-                    "time": "5小时前",
+                    "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516318.html"
-                },
-                {
-                    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-                    "source": "量子位",
-                    "time": "5小时前",
-                    "views": "50.21K",
-                    "comments": "180",
-                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516312.html"
+                    "url": "https://www.qbitai.com/2026/12/516393.html"
                 },
                 {
                     "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
                     "source": "量子位",
-                    "time": "4小时前",
+                    "time": "昨天",
+                    "views": "50.21K",
+                    "comments": "180",
+                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/516330.html"
+                },
+                {
+                    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516330.html"
+                    "url": "https://www.qbitai.com/2026/12/516318.html"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-                    "desc": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently g...",
+                    "title": "【arXiv】MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+                    "desc": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimod...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15491v1"
+                    "url": "http://arxiv.org/abs/2612.17347v1"
                 },
                 {
-                    "title": "【arXiv】StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-                    "desc": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Exis...",
+                    "title": "【arXiv】Code as Pixels: Language Model Programs for Better Image Diffusion",
+                    "desc": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15490v1"
+                    "url": "http://arxiv.org/abs/2612.17346v1"
                 },
                 {
-                    "title": "【arXiv】Learning to Write Contextualized Visual Memories for Personal AI Agents",
-                    "desc": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We ...",
+                    "title": "【arXiv】VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+                    "desc": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15489v1"
+                    "url": "http://arxiv.org/abs/2612.17345v1"
                 },
                 {
-                    "title": "【arXiv】On the science of autonomous research and discovery I",
-                    "desc": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code o...",
+                    "title": "【arXiv】SoPhy: Physically Plausible Video Generation via Self-Distillation",
+                    "desc": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent ap...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15488v1"
+                    "url": "http://arxiv.org/abs/2612.17344v1"
                 },
                 {
-                    "title": "【arXiv】AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-                    "desc": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Si...",
+                    "title": "【arXiv】MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+                    "desc": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its m...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15487v1"
+                    "url": "http://arxiv.org/abs/2612.17342v1"
                 },
                 {
-                    "title": "【arXiv】CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for H",
-                    "desc": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D re...",
+                    "title": "【arXiv】SoundingBoxes: What, When, and Where Sounds Occur in Videos",
+                    "desc": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these que...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "17小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.15486v1"
+                    "url": "http://arxiv.org/abs/2612.17343v1"
                 }
             ]
         },
@@ -275,44 +275,51 @@ var siteData = {
                 {
                     "rank": 1,
                     "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-                    "time": "4小时前",
+                    "time": "昨天",
                     "emoji": "🔥",
                     "url": "https://www.qbitai.com/2026/12/516326.html"
                 },
                 {
                     "rank": 2,
                     "title": "Fraud prevention as a catalyst for growth",
-                    "time": "21小时前",
+                    "time": "昨天",
                     "emoji": "💡",
                     "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
                 },
                 {
                     "rank": 3,
-                    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agent",
-                    "time": "16小时前",
+                    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+                    "time": "4小时前",
                     "emoji": "🎬",
-                    "url": "http://arxiv.org/abs/2612.15489v1"
+                    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
                 },
                 {
                     "rank": 4,
-                    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
-                    "time": "16小时前",
+                    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+                    "time": "2小时前",
                     "emoji": "🔍",
-                    "url": "http://arxiv.org/abs/2612.15482v1"
+                    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
                 },
                 {
                     "rank": 5,
-                    "title": "World Mechanics launches with $30 million to peer inside the AI that p",
-                    "time": "14小时前",
+                    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Hum",
+                    "time": "17小时前",
                     "emoji": "⚖️",
-                    "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+                    "url": "http://arxiv.org/abs/2612.17326v1"
                 },
                 {
                     "rank": 6,
-                    "title": "Former product chief at X launches trust infrastructure startup called",
-                    "time": "13小时前",
+                    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-rai",
+                    "time": "15小时前",
                     "emoji": "🎵",
-                    "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+                    "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+                },
+                {
+                    "rank": 7,
+                    "title": "It shouldn’t be this easy to launch an online smear campaign",
+                    "time": "13小时前",
+                    "emoji": "📝",
+                    "url": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"
                 }
             ]
         },
@@ -322,17 +329,17 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable",
-                    "time": "16小时前",
+                    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking C",
+                    "time": "17小时前",
                     "emoji": "🔥",
-                    "url": "http://arxiv.org/abs/2612.15491v1"
+                    "url": "http://arxiv.org/abs/2612.17319v1"
                 },
                 {
                     "rank": 2,
-                    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks fro",
-                    "time": "13小时前",
+                    "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+                    "time": "14小时前",
                     "emoji": "💰",
-                    "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+                    "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
                 }
             ]
         },
@@ -374,75 +381,75 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
+                    "name": "public-apis/public-apis",
+                    "desc": "A collective list of free APIs",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+504,278",
+                    "url": "https://github.com/public-apis/public-apis"
+                },
+                {
+                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+495,281",
+                    "stars": "+496,273",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 2,
+                    "rank": 3,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,137",
+                    "stars": "+460,179",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 3,
+                    "rank": 4,
                     "name": "EbookFoundation/free-programming-books",
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+403,571",
+                    "stars": "+403,622",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
-                    "rank": 4,
+                    "rank": 5,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+395,954",
+                    "stars": "+396,000",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 5,
+                    "rank": 6,
                     "name": "nilbuild/developer-roadmap",
                     "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+373,627",
+                    "stars": "+373,672",
                     "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
-                    "rank": 6,
+                    "rank": 7,
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
+                    "langClass": "lang-python",
+                    "stars": "+345,187",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+                },
+                {
+                    "rank": 8,
                     "name": "mattpocock/skills",
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+344,040",
+                    "stars": "+344,776",
                     "url": "https://github.com/mattpocock/skills"
-                },
-                {
-                    "rank": 7,
-                    "name": "obra/superpowers",
-                    "desc": "An agentic skills framework & software development methodology that works.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+335,772",
-                    "url": "https://github.com/obra/superpowers"
-                },
-                {
-                    "rank": 8,
-                    "name": "affaan-m/ECC",
-                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-                    "lang": "JavaScript",
-                    "langClass": "lang-javascript",
-                    "stars": "+320,566",
-                    "url": "https://github.com/affaan-m/ECC"
                 }
             ]
         }
@@ -451,72 +458,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "The creator of Pokémon Go has built an AI model th",
+            "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
             "heat": "120.0万热度",
-            "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+            "url": "https://www.qbitai.com/2026/12/516410.html"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Energy Systems for the Future",
+            "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
             "heat": "110.3万热度",
-            "url": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+            "url": "https://www.qbitai.com/2026/12/516403.html"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "The Download: The retro tech revival and AI’s comm",
+            "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
             "heat": "100.6万热度",
-            "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/"
+            "url": "https://www.qbitai.com/2026/12/516393.html"
         },
         {
             "rank": 4,
-            "top3": false,
-            "title": "The EV transition is coming. What happens to gas s",
-            "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
-        },
-        {
-            "rank": 5,
-            "top3": false,
-            "title": "Nothing plans to be more than a challenger in AI w",
-            "heat": "",
-            "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
-        },
-        {
-            "rank": 6,
-            "top3": false,
-            "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-            "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516244.html"
-        },
-        {
-            "rank": 7,
-            "top3": false,
-            "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-            "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516318.html"
-        },
-        {
-            "rank": 8,
-            "top3": false,
-            "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-            "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516312.html"
-        },
-        {
-            "rank": 9,
             "top3": false,
             "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
             "heat": "",
             "url": "https://www.qbitai.com/2026/12/516330.html"
         },
         {
-            "rank": 10,
+            "rank": 5,
             "top3": false,
             "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
             "heat": "",
             "url": "https://www.qbitai.com/2026/12/516326.html"
+        },
+        {
+            "rank": 6,
+            "top3": false,
+            "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/516318.html"
+        },
+        {
+            "rank": 7,
+            "top3": false,
+            "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/516312.html"
+        },
+        {
+            "rank": 8,
+            "top3": false,
+            "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/516244.html"
+        },
+        {
+            "rank": 9,
+            "top3": false,
+            "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/516225.html"
+        },
+        {
+            "rank": 10,
+            "top3": false,
+            "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+            "heat": "",
+            "url": "https://www.qbitai.com/2026/12/516214.html"
         }
     ],
     "aiTools": [
@@ -567,110 +574,80 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Download",
+            "text": "Video",
             "size": "large"
         },
         {
-            "text": "The",
+            "text": "Agentic",
             "size": "medium"
         },
         {
-            "text": "However",
+            "text": "Download",
             "size": "medium"
-        },
-        {
-            "text": "Energy",
-            "size": "medium"
-        },
-        {
-            "text": "Learning",
-            "size": "small"
-        },
-        {
-            "text": "Research",
-            "size": "small"
-        },
-        {
-            "text": "Personal",
-            "size": "small"
-        },
-        {
-            "text": "Reconstruction",
-            "size": "small"
         },
         {
             "text": "Nvidia",
+            "size": "medium"
+        },
+        {
+            "text": "The",
             "size": "small"
         },
         {
-            "text": "Oura",
+            "text": "its",
             "size": "small"
         },
         {
-            "text": "world",
+            "text": "Spatial",
             "size": "small"
         },
         {
-            "text": "&#",
+            "text": "Multi",
             "size": "small"
         },
         {
-            "text": "Agentic",
+            "text": "However",
             "size": "small"
         },
         {
-            "text": "Go",
+            "text": "Gaussian",
+            "size": "small"
+        },
+        {
+            "text": "Models",
+            "size": "small"
+        },
+        {
+            "text": "Huang",
+            "size": "small"
+        },
+        {
+            "text": "models",
+            "size": "small"
+        },
+        {
+            "text": "X1",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real "
-        },
-        {
-            "title": "Energy Systems for the Future",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": ""
-        },
-        {
-            "title": "The Download: The retro tech revival and AI’s communication problem",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "The EV transition is coming. What happens to gas stations?",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving "
-        },
-        {
-            "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+            "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+            "snippet": "激辩Agent时代"
         },
         {
-            "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+            "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+            "snippet": "奖金和新股票也暂停了"
         },
         {
-            "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+            "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
-        },
-        {
-            "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "一句话，说给全世界听。"
+            "snippet": "触觉训练数据暴涨近10倍"
         },
         {
             "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
@@ -685,52 +662,22 @@ var siteData = {
             "snippet": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
         },
         {
-            "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+            "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "触觉训练数据暴涨近10倍"
+            "snippet": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
         },
         {
-            "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+            "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "奖金和新股票也暂停了"
+            "snippet": "一句话，说给全世界听。"
         },
         {
-            "title": "Why nostalgia and retro tech went mainstream this year",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore"
-        },
-        {
-            "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
-        },
-        {
-            "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "The Download: AI maps the world, and reverse game theory",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,”"
-        },
-        {
-            "title": "Fraud prevention as a catalyst for growth",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financ"
+            "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
         },
         {
             "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
@@ -745,64 +692,124 @@ var siteData = {
             "snippet": "白菜价满血MiniMax H3"
         },
         {
-            "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+            "title": "The EV transition is coming. What happens to gas stations?",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving "
+        },
+        {
+            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI "
+        },
+        {
+            "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,”"
+        },
+        {
+            "title": "Fraud prevention as a catalyst for growth",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financ"
+        },
+        {
+            "title": "The Download: AI maps the world, and reverse game theory",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropp"
+        },
+        {
+            "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+        },
+        {
+            "title": "Four not-quite-breakthroughs that will shape 2027",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we "
+        },
+        {
+            "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, tri"
+        },
+        {
+            "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real "
+        },
+        {
+            "title": "Energy Systems for the Future",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": ""
+        },
+        {
+            "title": "The Download: An AI doomsday forecast and the end of gas stations",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "激辩Agent时代"
+            "snippet": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answeri"
         },
         {
-            "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+            "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contras"
+        },
+        {
+            "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing enviro"
+            "snippet": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containe"
         },
         {
-            "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable thes"
-        },
-        {
-            "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. Howeve"
-        },
-        {
-            "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+            "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "Character image animation aims to animate a character in a still image using the motion from a reference video, and exis"
+            "snippet": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible moti"
         },
         {
-            "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+            "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep lear"
+            "snippet": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggl"
         },
         {
-            "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+            "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. "
+            "snippet": "Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Ex"
         },
         {
-            "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard t"
-        },
-        {
-            "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two te"
-        },
-        {
-            "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+            "title": "Agentic Video Motion Editing with Point Tracks",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly "
+            "snippet": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should k"
+        },
+        {
+            "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction"
         }
     ]
 }
