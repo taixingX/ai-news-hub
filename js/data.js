@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-14 11:25:40
+ * 生成时间: 2026-12-15 17:29:34
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "头条 · 大模型",
-            "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-            "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-            "source": "TechCrunch AI",
+            "tag": "独家 · 研究",
+            "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of ",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "Google may have paused its work with data labeling startup Mercor",
-            "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-            "source": "TechCrunch AI",
+            "tag": "独家 · 研究",
+            "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+            "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understan",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-            "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here ",
+            "title": "Tesla gets green light to sell its assisted driving software across the EU",
+            "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk pos",
             "source": "TechCrunch AI",
-            "time": "昨天",
+            "time": "刚刚",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+            "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-            "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-            "source": "量子位",
-            "time": "昨天",
+            "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+            "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and ",
+            "source": "TechCrunch AI",
+            "time": "刚刚",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/516849.html"
+            "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
         }
     ],
     "quickNews": [
         {
-            "time": "11:25",
-            "text": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hostin",
+            "time": "17:29",
+            "text": "The Download: AI clones of doctors and not-quite-breakthroug",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
         },
         {
-            "time": "11:25",
-            "text": "Google may have paused its work with data labeling startup M",
+            "time": "17:29",
+            "text": "Doctors are getting paid $500 an hour to create AI clones of",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
         },
         {
-            "time": "11:25",
-            "text": "Done obsessing over Spotify Wrapped? Meet the copycats",
+            "time": "17:29",
+            "text": "Tesla gets green light to sell its assisted driving software",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+            "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
         },
         {
-            "time": "11:25",
-            "text": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+            "time": "17:29",
+            "text": "GM’s CEO succession plans are being shaped by AI, autonomy, ",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516849.html"
+            "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
         },
         {
-            "time": "11:25",
-            "text": "OpenAI证明π与e代数独立，只用21页",
+            "time": "17:29",
+            "text": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516837.html"
+            "url": "https://www.qbitai.com/2026/12/517316.html"
         },
         {
-            "time": "11:25",
-            "text": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+            "time": "17:29",
+            "text": "AI taught robots to think. Now they need to learn to move.",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516815.html"
+            "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
         },
         {
-            "time": "11:25",
-            "text": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+            "time": "17:29",
+            "text": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516751.html"
+            "url": "https://www.qbitai.com/2026/12/517350.html"
         },
         {
-            "time": "11:25",
-            "text": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+            "time": "17:29",
+            "text": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/516739.html"
+            "url": "https://www.qbitai.com/2026/12/517336.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+                    "title": "Tesla gets green light to sell its assisted driving software across the EU",
                     "source": "TechCrunch AI",
-                    "time": "昨天",
+                    "time": "刚刚",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+                    "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir...."
+                    "desc": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of..."
                 },
                 {
-                    "title": "Google may have paused its work with data labeling startup Mercor",
+                    "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
                     "source": "TechCrunch AI",
-                    "time": "昨天",
+                    "time": "刚刚",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+                    "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
                 },
                 {
-                    "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-                    "source": "TechCrunch AI",
-                    "time": "昨天",
+                    "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+                    "source": "量子位",
+                    "time": "9小时前",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
-                    "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+                    "category": "domestic",
+                    "url": "https://www.qbitai.com/2026/12/517316.html"
                 },
                 {
-                    "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+                    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
                     "source": "量子位",
-                    "time": "昨天",
+                    "time": "8小时前",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516849.html"
+                    "url": "https://www.qbitai.com/2026/12/517350.html"
                 },
                 {
-                    "title": "OpenAI证明π与e代数独立，只用21页",
+                    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
                     "source": "量子位",
-                    "time": "昨天",
+                    "time": "8小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/516837.html"
+                    "url": "https://www.qbitai.com/2026/12/517336.html"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】ArcheOne-3D: Grounding Any 3D Object in the Wild",
-                    "desc": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance a...",
+                    "title": "【arXiv】AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+                    "desc": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic p...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19038v1"
+                    "url": "http://arxiv.org/abs/2612.22959v1"
                 },
                 {
-                    "title": "【arXiv】SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-                    "desc": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex...",
+                    "title": "【arXiv】Silent Completion: What Language Models Do with Unstated Physical Premises",
+                    "desc": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key s...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19037v1"
+                    "url": "http://arxiv.org/abs/2612.22952v1"
                 },
                 {
-                    "title": "【arXiv】PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-                    "desc": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-pur...",
+                    "title": "【arXiv】Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+                    "desc": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19034v1"
+                    "url": "http://arxiv.org/abs/2612.22951v1"
                 },
                 {
-                    "title": "【arXiv】Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-                    "desc": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement doe...",
+                    "title": "【arXiv】Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+                    "desc": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D ob...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19031v1"
+                    "url": "http://arxiv.org/abs/2612.22942v1"
                 },
                 {
-                    "title": "【arXiv】EigenMark : Robust and Undetectable Image Watermarking",
-                    "desc": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content...",
+                    "title": "【arXiv】The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+                    "desc": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, sel...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19030v1"
+                    "url": "http://arxiv.org/abs/2612.22939v1"
                 },
                 {
-                    "title": "【arXiv】True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PI",
-                    "desc": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input repr...",
+                    "title": "【arXiv】BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+                    "desc": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "22小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.19027v1"
+                    "url": "http://arxiv.org/abs/2612.22935v1"
                 }
             ]
         },
@@ -274,59 +274,58 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Fraud prevention as a catalyst for growth",
-                    "time": "4天前",
+                    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+                    "time": "7小时前",
                     "emoji": "🔥",
-                    "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+                    "url": "https://www.qbitai.com/2026/12/517377.html"
                 },
                 {
                     "rank": 2,
-                    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-                    "time": "3天前",
+                    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Ins",
+                    "time": "4小时前",
                     "emoji": "💡",
-                    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+                    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
                 },
                 {
                     "rank": 3,
-                    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
-                    "time": "2天前",
+                    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+                    "time": "4天前",
                     "emoji": "🎬",
-                    "url": "https://www.qbitai.com/2026/12/516705.html"
+                    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
                 },
                 {
                     "rank": 4,
-                    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecu",
-                    "time": "2天前",
+                    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+                    "time": "3小时前",
                     "emoji": "🔍",
-                    "url": "http://arxiv.org/abs/2612.19022v1"
+                    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
                 },
                 {
                     "rank": 5,
-                    "title": "Researchers found that video games like Tetris can hinder AI cyberatta",
-                    "time": "20小时前",
+                    "title": "AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单",
+                    "time": "13小时前",
                     "emoji": "⚖️",
-                    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+                    "url": "https://www.qbitai.com/2026/12/517293.html"
                 },
                 {
                     "rank": 6,
-                    "title": "2026年度AI十大趋势发布｜量子位智库",
-                    "time": "20小时前",
-                    "emoji": "🎵",
-                    "url": "https://www.qbitai.com/2026/12/516918.html"
-                },
-                {
-                    "rank": 7,
-                    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-                    "time": "13小时前",
-                    "emoji": "📝",
-                    "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 }
             ]
         },
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": []
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+                    "time": "9小时前",
+                    "emoji": "🔥",
+                    "url": "https://www.qbitai.com/2026/12/517316.html"
+                }
+            ]
         },
         "policy": {
             "title": "政策法规",
@@ -366,75 +365,75 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+504,752",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+498,954",
+                    "stars": "+500,318",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,245",
+                    "stars": "+460,270",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 4,
+                    "rank": 3,
                     "name": "EbookFoundation/free-programming-books",
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+403,763",
+                    "stars": "+403,827",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
-                    "rank": 5,
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,142",
+                    "stars": "+396,238",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 6,
+                    "rank": 5,
                     "name": "nilbuild/developer-roadmap",
                     "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+373,811",
+                    "stars": "+373,866",
                     "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
-                    "rank": 7,
+                    "rank": 6,
                     "name": "mattpocock/skills",
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+346,764",
+                    "stars": "+348,009",
                     "url": "https://github.com/mattpocock/skills"
                 },
                 {
+                    "rank": 7,
+                    "name": "affaan-m/ECC",
+                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+                    "lang": "JavaScript",
+                    "langClass": "lang-javascript",
+                    "stars": "+323,312",
+                    "url": "https://github.com/affaan-m/ECC"
+                },
+                {
                     "rank": 8,
-                    "name": "awesome-selfhosted/awesome-selfhosted",
-                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-                    "lang": "Unknown",
-                    "langClass": "lang-python",
-                    "stars": "+346,100",
-                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+                    "name": "deepseek-ai/deepseek-harness",
+                    "desc": "DeepSeek Harness: Everything is a Plugin.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+295,518",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness"
                 }
             ]
         }
@@ -443,72 +442,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ ",
+            "title": "The Download: AI clones of doctors and not-quite-b",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Google may have paused its work with data labeling",
+            "title": "Doctors are getting paid $500 an hour to create AI",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+            "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Done obsessing over Spotify Wrapped? Meet the copy",
+            "title": "Tesla gets green light to sell its assisted drivin",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/"
+            "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+            "title": "GM’s CEO succession plans are being shaped by AI, ",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516849.html"
+            "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "OpenAI证明π与e代数独立，只用21页",
+            "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516837.html"
+            "url": "https://www.qbitai.com/2026/12/517316.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+            "title": "AI taught robots to think. Now they need to learn ",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516815.html"
+            "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+            "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516751.html"
+            "url": "https://www.qbitai.com/2026/12/517350.html"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+            "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/516739.html"
+            "url": "https://www.qbitai.com/2026/12/517336.html"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "The EV transition is coming. What happens to gas s",
+            "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/"
+            "url": "https://www.qbitai.com/2026/12/517377.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "Roundtables: What’s Working, What’s Changing, What",
+            "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/"
+            "url": "https://www.qbitai.com/2026/12/517395.html"
         }
     ],
     "aiTools": [
@@ -559,134 +558,170 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Vision",
+            "text": "Download",
             "size": "large"
         },
         {
-            "text": "Download",
-            "size": "medium"
-        },
-        {
-            "text": "Models",
-            "size": "medium"
-        },
-        {
-            "text": "MEET2027",
-            "size": "medium"
-        },
-        {
             "text": "The",
-            "size": "small"
+            "size": "medium"
+        },
+        {
+            "text": "Model",
+            "size": "medium"
+        },
+        {
+            "text": "We",
+            "size": "medium"
         },
         {
             "text": "IVF",
             "size": "small"
         },
         {
-            "text": "However",
+            "text": "Nvidia",
             "size": "small"
         },
         {
-            "text": "VLMs",
+            "text": "Agentic",
             "size": "small"
         },
         {
-            "text": "Multi",
+            "text": "Self",
             "size": "small"
         },
         {
-            "text": "Agent",
+            "text": "Training",
             "size": "small"
         },
         {
-            "text": "Language",
+            "text": "&#",
             "size": "small"
         },
         {
-            "text": "Claude",
+            "text": "world",
             "size": "small"
         },
         {
-            "text": "We",
+            "text": "Doctors",
             "size": "small"
         },
         {
-            "text": "models",
+            "text": "today",
+            "size": "small"
+        },
+        {
+            "text": "Tesla",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir."
-        },
-        {
-            "title": "Google may have paused its work with data labeling startup Mercor",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The news is ostensibly unrelated to accusations about Mercor's business in China."
-        },
-        {
-            "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats t"
-        },
-        {
-            "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。"
-        },
-        {
-            "title": "OpenAI证明π与e代数独立，只用21页",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。"
-        },
-        {
-            "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "“AI时代的奈飞正在冉冉升起”"
-        },
-        {
-            "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+            "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "数学家已验证"
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+            "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe"
+        },
+        {
+            "title": "Tesla gets green light to sell its assisted driving software across the EU",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "奥特曼：OpenAI彻底回来了"
+            "snippet": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of"
         },
         {
-            "title": "The EV transition is coming. What happens to gas stations?",
+            "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly"
+        },
+        {
+            "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "刚官宣超亿元融资就交卷"
+        },
+        {
+            "title": "AI taught robots to think. Now they need to learn to move.",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving "
+            "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semanti"
         },
         {
-            "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI "
+            "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": ""
         },
         {
-            "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,”"
+            "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "真机闭环决策迈入亚秒级"
         },
         {
-            "title": "Fraud prevention as a catalyst for growth",
+            "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financ"
+            "snippet": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。"
+        },
+        {
+            "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "世界模型不必二选一，群核开始批量生产机器人训练教材。"
+        },
+        {
+            "title": "国产超节点，“旗舰”来了！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "单柜192卡全互连"
+        },
+        {
+            "title": "Claude now lets you create widgets on iOS and Android",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your devi"
+        },
+        {
+            "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing a"
+        },
+        {
+            "title": "The Download: An AI doomsday forecast and the end of gas stations",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues"
+        },
+        {
+            "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "商汤SenseNova 6.9 Flash"
+        },
+        {
+            "title": "The Download: Teaching robots to move and the AI clone economy",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
             "title": "Four not-quite-breakthroughs that will shape 2027",
@@ -701,28 +736,16 @@ var siteData = {
             "snippet": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, tri"
         },
         {
-            "title": "The Download: An AI doomsday forecast and the end of gas stations",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "Qwen-SVG离大谱，连声音都能Coding了",
+            "title": "MetLife confirms data breach after November cyberattack",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "纯代码Coding出有声视频"
+            "snippet": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacke"
         },
         {
-            "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "机器人必须及时应对变化"
-        },
-        {
-            "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+            "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
+            "snippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
         },
         {
             "title": "Why dim software factories are the way forward",
@@ -731,70 +754,46 @@ var siteData = {
             "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and"
         },
         {
-            "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+            "title": "Nvidia reportedly pauses AI chip shipments to China",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding,"
+            "snippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips un"
         },
         {
-            "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how we"
-        },
-        {
-            "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and"
-        },
-        {
-            "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, co"
-        },
-        {
-            "title": "EigenMark : Robust and Undetectable Image Watermarking",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can "
-        },
-        {
-            "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the develop"
-        },
-        {
-            "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them i"
-        },
-        {
-            "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the ran"
-        },
-        {
-            "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+            "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. "
+            "snippet": "The retailer is also waiving delivery fees for Prime members on orders over $25 in most markets through the end of the y"
         },
         {
-            "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+            "title": "We might be easier to clone than we think",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
+        },
+        {
+            "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and co"
+        },
+        {
+            "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver"
+        },
+        {
+            "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology t"
+            "snippet": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must crea"
+        },
+        {
+            "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation "
         }
     ]
 }
