@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-19 02:59:22
+ * 生成时间: 2026-12-20 02:44:26
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "重磅 · 应用",
-            "title": "Thinking Machines launches its real-time AI model in limited preview",
-            "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI mod",
+            "tag": "头条 · 大模型",
+            "title": "What Colossal didn’t say about its dire wolves",
+            "summary": "The dire wolf story is coming apart.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-            "summary": "还能兼容92号汽油",
-            "source": "量子位",
+            "tag": "行业 · 动态",
+            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+            "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.qbitai.com/2026/12/517852.html"
+            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-            "summary": "跨本体跨任务零样本泛化",
-            "source": "量子位",
+            "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+            "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harde",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/517829.html"
+            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-            "summary": "24小时AI自主科研系统，完全开源",
-            "source": "量子位",
+            "tag": "重磅 · 应用",
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removi",
+            "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summarie",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/517821.html"
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         }
     ],
     "quickNews": [
         {
-            "time": "02:59",
-            "text": "Thinking Machines launches its real-time AI model in limited",
+            "time": "02:44",
+            "text": "What Colossal didn’t say about its dire wolves",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
         },
         {
-            "time": "02:59",
-            "text": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+            "time": "02:44",
+            "text": "a16z star Martin Casado on why we shouldn’t fear an AI secur",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517852.html"
+            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         },
         {
-            "time": "02:59",
-            "text": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+            "time": "02:44",
+            "text": "Sequoia’s returns hold up, most of its peers do not, UC’s po",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517829.html"
+            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
         },
         {
-            "time": "02:59",
-            "text": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+            "time": "02:44",
+            "text": "EFF calls on Google to let everyone turn off AI in Search, l",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517821.html"
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         },
         {
-            "time": "02:59",
-            "text": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+            "time": "02:44",
+            "text": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517805.html"
+            "url": "https://www.qbitai.com/2026/12/517993.html"
         },
         {
-            "time": "02:59",
-            "text": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+            "time": "02:44",
+            "text": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517786.html"
+            "url": "https://www.qbitai.com/2026/12/517995.html"
         },
         {
-            "time": "02:59",
-            "text": "Longevity seekers are usually the bad guys. One couple wants",
+            "time": "02:44",
+            "text": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+            "url": "https://www.qbitai.com/2026/12/517989.html"
         },
         {
-            "time": "02:59",
-            "text": "The Download: AI’s year in 10 charts and China’s grip on rar",
+            "time": "02:44",
+            "text": "创造奇迹！腾势Z量产电车纽北圈速第一",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+            "url": "https://www.qbitai.com/2026/12/517984.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-                    "source": "量子位",
+                    "title": "What Colossal didn’t say about its dire wolves",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517852.html",
+                    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "还能兼容92号汽油..."
+                    "desc": "The dire wolf story is coming apart...."
                 },
                 {
-                    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-                    "source": "量子位",
+                    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517829.html"
+                    "category": "domestic",
+                    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
                 },
                 {
-                    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-                    "source": "量子位",
+                    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517805.html"
+                    "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
                 },
                 {
-                    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+                    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517786.html"
+                    "url": "https://www.qbitai.com/2026/12/517993.html"
                 },
                 {
-                    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-                    "source": "arXiv",
+                    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
-                    "category": "domestic",
-                    "url": "http://arxiv.org/abs/2612.29448v1"
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/517989.html"
                 }
             ]
         },
@@ -206,7 +206,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29450v1"
@@ -217,7 +217,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29449v1"
@@ -228,7 +228,7 @@ var siteData = {
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29448v1"
@@ -239,7 +239,7 @@ var siteData = {
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29447v1"
@@ -250,7 +250,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29444v1"
@@ -261,7 +261,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.29445v1"
@@ -274,45 +274,45 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Thinking Machines launches its real-time AI model in limited preview",
+                    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an",
                     "time": "昨天",
                     "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
-                },
-                {
-                    "rank": 2,
-                    "title": "These 10 charts show what changed in AI in 2026",
-                    "time": "昨天",
-                    "emoji": "💡",
-                    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-                },
-                {
-                    "rank": 3,
-                    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-                    "time": "昨天",
-                    "emoji": "🎬",
-                    "url": "http://arxiv.org/abs/2612.29435v1"
-                },
-                {
-                    "rank": 4,
-                    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
-                    "time": "昨天",
-                    "emoji": "🔍",
-                    "url": "http://arxiv.org/abs/2612.29424v1"
-                },
-                {
-                    "rank": 5,
-                    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an",
-                    "time": "4小时前",
-                    "emoji": "⚖️",
                     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
                 },
                 {
-                    "rank": 6,
+                    "rank": 2,
                     "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-                    "time": "13小时前",
-                    "emoji": "🎵",
+                    "time": "昨天",
+                    "emoji": "💡",
                     "url": "https://www.qbitai.com/2026/12/517972.html"
+                },
+                {
+                    "rank": 3,
+                    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘",
+                    "time": "6小时前",
+                    "emoji": "🎬",
+                    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+                },
+                {
+                    "rank": 4,
+                    "title": "These 10 charts show what changed in AI in 2026",
+                    "time": "2天前",
+                    "emoji": "🔍",
+                    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+                },
+                {
+                    "rank": 5,
+                    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+                    "time": "2天前",
+                    "emoji": "⚖️",
+                    "url": "http://arxiv.org/abs/2612.29435v1"
+                },
+                {
+                    "rank": 6,
+                    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
+                    "time": "2天前",
+                    "emoji": "🎵",
+                    "url": "http://arxiv.org/abs/2612.29424v1"
                 }
             ]
         },
@@ -322,24 +322,17 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise",
+                    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocal",
                     "time": "昨天",
                     "emoji": "🔥",
-                    "url": "http://arxiv.org/abs/2612.29448v1"
+                    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
                 },
                 {
                     "rank": 2,
-                    "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more",
-                    "time": "7小时前",
+                    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise",
+                    "time": "2天前",
                     "emoji": "💰",
-                    "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/"
-                },
-                {
-                    "rank": 3,
-                    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocal",
-                    "time": "3小时前",
-                    "emoji": "🏭",
-                    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+                    "url": "http://arxiv.org/abs/2612.29448v1"
                 }
             ]
         },
@@ -381,39 +374,39 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
+                    "name": "public-apis/public-apis",
+                    "desc": "A collective list of free APIs",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+505,538",
+                    "url": "https://github.com/public-apis/public-apis"
+                },
+                {
+                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+504,041",
+                    "stars": "+504,865",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 2,
+                    "rank": 3,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,349",
+                    "stars": "+460,399",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 3,
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,412",
+                    "stars": "+396,475",
                     "url": "https://github.com/openclaw/openclaw"
-                },
-                {
-                    "rank": 4,
-                    "name": "nilbuild/developer-roadmap",
-                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+374,082",
-                    "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
                     "rank": 5,
@@ -421,7 +414,7 @@ var siteData = {
                     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
                     "lang": "Shell",
                     "langClass": "lang-bash",
-                    "stars": "+352,120",
+                    "stars": "+353,117",
                     "url": "https://github.com/mattpocock/skills"
                 },
                 {
@@ -430,17 +423,17 @@ var siteData = {
                     "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
                     "lang": "Unknown",
                     "langClass": "lang-python",
-                    "stars": "+347,537",
+                    "stars": "+347,845",
                     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
                     "rank": 7,
-                    "name": "obra/superpowers",
-                    "desc": "An agentic skills framework & software development methodology that works.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+340,484",
-                    "url": "https://github.com/obra/superpowers"
+                    "name": "vinta/awesome-python",
+                    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+341,118",
+                    "url": "https://github.com/vinta/awesome-python"
                 },
                 {
                     "rank": 8,
@@ -448,7 +441,7 @@ var siteData = {
                     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
                     "lang": "JavaScript",
                     "langClass": "lang-javascript",
-                    "stars": "+324,741",
+                    "stars": "+325,190",
                     "url": "https://github.com/affaan-m/ECC"
                 }
             ]
@@ -458,72 +451,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "Thinking Machines launches its real-time AI model ",
+            "title": "What Colossal didn’t say about its dire wolves",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+            "title": "a16z star Martin Casado on why we shouldn’t fear a",
             "heat": "110.3万热度",
-            "url": "https://www.qbitai.com/2026/12/517852.html"
+            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+            "title": "Sequoia’s returns hold up, most of its peers do no",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/517829.html"
+            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+            "title": "EFF calls on Google to let everyone turn off AI in",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517821.html"
+            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+            "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517805.html"
+            "url": "https://www.qbitai.com/2026/12/517993.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+            "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517786.html"
+            "url": "https://www.qbitai.com/2026/12/517995.html"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "Longevity seekers are usually the bad guys. One co",
+            "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+            "url": "https://www.qbitai.com/2026/12/517989.html"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "The Download: AI’s year in 10 charts and China’s g",
+            "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/"
+            "url": "https://www.qbitai.com/2026/12/517984.html"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "Why is the world so worried about China’s control ",
+            "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+            "url": "https://www.qbitai.com/2026/12/517972.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "These 10 charts show what changed in AI in 2026",
+            "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+            "url": "https://www.qbitai.com/2026/12/517873.html"
         }
     ],
     "aiTools": [
@@ -614,58 +607,154 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "Thinking",
+            "text": "Martin",
             "size": "small"
         },
         {
-            "text": "Machines",
+            "text": "Casado",
+            "size": "small"
+        },
+        {
+            "text": "Google",
             "size": "small"
         },
         {
             "text": "Longevity",
             "size": "small"
-        },
-        {
-            "text": "One",
-            "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "Thinking Machines launches its real-time AI model in limited preview",
+            "title": "What Colossal didn’t say about its dire wolves",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The dire wolf story is coming apart."
+        },
+        {
+            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his lis"
+        },
+        {
+            "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
+        },
+        {
+            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin"
+            "snippet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi"
         },
         {
-            "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+            "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "还能兼容92号汽油"
+            "snippet": "从预测结构到设计功能，生命科学迎来关键跃迁"
         },
         {
-            "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "跨本体跨任务零样本泛化"
-        },
-        {
-            "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+            "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "24小时AI自主科研系统，完全开源"
+            "snippet": "未来数学论文的价值更多体现在叙事上"
         },
         {
-            "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+            "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "国产算力生态迎来新变量"
+            "snippet": "编程成本暴降30%"
         },
         {
-            "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+            "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "威云创达以空间智能与异构算力底座支撑物理AI落地"
+            "snippet": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
+        },
+        {
+            "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "大Bench理论是对的"
+        },
+        {
+            "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": ""
+        },
+        {
+            "title": "对话陈安妮：搞破产了都要做仿生Agent",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Livo要做仿生大脑。"
+        },
+        {
+            "title": "The Download: Changing Hollywood’s longevity narrative",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Why people aren’t always on board with longevity research",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because"
+        },
+        {
+            "title": "The shocking methane math of the data center boom",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that c"
+        },
+        {
+            "title": "The best gadgets to make traveling easier this holiday season",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and a"
+        },
+        {
+            "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+        },
+        {
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the"
+        },
+        {
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Anthropic said, \"We expect this approach to be unpopular.\""
+        },
+        {
+            "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "NYC passed a separate ban on December 12."
+        },
+        {
+            "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "Bots have taken over the internet. The data confirms it",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots n"
+        },
+        {
+            "title": "Modernizing enterprise infrastructure for AI",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged"
         },
         {
             "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -714,102 +803,6 @@ var siteData = {
             "category": "AI资讯",
             "tag": "paper",
             "snippet": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA),"
-        },
-        {
-            "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of th"
-        },
-        {
-            "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausibl"
-        },
-        {
-            "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Mode",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone coopera"
-        },
-        {
-            "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. Howev"
-        },
-        {
-            "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes fro"
-        },
-        {
-            "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-s"
-        },
-        {
-            "title": "Joint Discrete Diffusion",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently w"
-        },
-        {
-            "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bi"
-        },
-        {
-            "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, in"
-        },
-        {
-            "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthes"
-        },
-        {
-            "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO t"
-        },
-        {
-            "title": "Cybersecurity leaders are not alright",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend a"
-        },
-        {
-            "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduli"
-        },
-        {
-            "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities"
-        },
-        {
-            "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers p"
-        },
-        {
-            "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
         }
     ]
 }
