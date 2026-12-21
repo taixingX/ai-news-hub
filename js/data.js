@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-20 02:44:26
+ * 生成时间: 2026-12-21 02:59:59
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "What Colossal didn’t say about its dire wolves",
-            "summary": "The dire wolf story is coming apart.",
+            "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+            "summary": "NYC passed a separate ban on December 12.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+            "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
         },
         {
-            "tag": "行业 · 动态",
-            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-            "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI",
+            "tag": "重磅 · 应用",
+            "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused a",
+            "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of a",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-            "summary": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harde",
+            "tag": "独家 · 研究",
+            "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitor",
+            "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
         },
         {
-            "tag": "重磅 · 应用",
-            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removi",
-            "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summarie",
-            "source": "TechCrunch AI",
+            "tag": "头条 · 大模型",
+            "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+            "summary": "想成为死前发财的游戏界梵高。",
+            "source": "量子位",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            "url": "https://www.qbitai.com/2026/12/518011.html"
         }
     ],
     "quickNews": [
         {
-            "time": "02:44",
-            "text": "What Colossal didn’t say about its dire wolves",
+            "time": "02:59",
+            "text": "Kathy Hochul’s veto looks like good news for NYC surveillanc",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+            "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
         },
         {
-            "time": "02:44",
-            "text": "a16z star Martin Casado on why we shouldn’t fear an AI secur",
+            "time": "02:59",
+            "text": "FAA whistleblower says AI rollout is leaving air traffic con",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
         },
         {
-            "time": "02:44",
-            "text": "Sequoia’s returns hold up, most of its peers do not, UC’s po",
+            "time": "02:59",
+            "text": "Is Anthropic restricting AI research for safety — or to ‘kne",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
         },
         {
-            "time": "02:44",
-            "text": "EFF calls on Google to let everyone turn off AI in Search, l",
+            "time": "02:59",
+            "text": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            "url": "https://www.qbitai.com/2026/12/518011.html"
         },
         {
-            "time": "02:44",
-            "text": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+            "time": "02:59",
+            "text": "Timothée Chalamet closes SNL with a plea for AI guardrails",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517993.html"
+            "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
-            "time": "02:44",
-            "text": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+            "time": "02:59",
+            "text": "TechCrunch Mobility: From a beer run to a driverless truck b",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517995.html"
+            "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
         },
         {
-            "time": "02:44",
-            "text": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+            "time": "02:59",
+            "text": "The underrated pleasures of an internet radio",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517989.html"
+            "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
         },
         {
-            "time": "02:44",
-            "text": "创造奇迹！腾势Z量产电车纽北圈速第一",
+            "time": "02:59",
+            "text": "‘Dune’ director says ‘there’s no AI in the film’",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/517984.html"
+            "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "What Colossal didn’t say about its dire wolves",
+                    "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+                    "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "The dire wolf story is coming apart...."
+                    "desc": "NYC passed a separate ban on December 12...."
                 },
                 {
-                    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-                    "source": "TechCrunch AI",
+                    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
-                    "category": "domestic",
-                    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/518011.html"
                 },
                 {
-                    "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
+                    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
                     "source": "TechCrunch AI",
-                    "time": "昨天",
+                    "time": "9小时前",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+                    "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
                 },
                 {
-                    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-                    "source": "量子位",
-                    "time": "昨天",
+                    "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+                    "source": "TechCrunch AI",
+                    "time": "9小时前",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517993.html"
+                    "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
                 },
                 {
-                    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-                    "source": "量子位",
-                    "time": "昨天",
+                    "title": "The underrated pleasures of an internet radio",
+                    "source": "TechCrunch AI",
+                    "time": "8小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/517989.html"
+                    "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】On Post-Hoc Dimensionality Reduction of Text Embeddings",
-                    "desc": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However,...",
+                    "title": "【arXiv】Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation an",
+                    "desc": "Do programmers who use AI assistants submit solutions that are more alike? Programmers reuse templates, so a similarity measure can respond to the aut...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29450v1"
+                    "url": "http://arxiv.org/abs/2612.30028v1"
                 },
                 {
-                    "title": "【arXiv】AMoMo: The Future as a Query for World Motion Models",
-                    "desc": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB imag...",
+                    "title": "【arXiv】pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthes",
+                    "desc": "Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheimer's disease. However, repeated...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29449v1"
+                    "url": "http://arxiv.org/abs/2612.30026v1"
                 },
                 {
-                    "title": "【arXiv】RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-                    "desc": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models...",
+                    "title": "【arXiv】Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+                    "desc": "Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images? We test 15 combinations of vision-language classifier...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29448v1"
+                    "url": "http://arxiv.org/abs/2612.30024v1"
                 },
                 {
-                    "title": "【arXiv】Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-                    "desc": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades ...",
+                    "title": "【arXiv】FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detect",
+                    "desc": "Do AI-generated image detectors remain reliable on recent uploads? A fixed DDA detector flags 3.4% of Flickr photographs uploaded in 2018 and 6.5% in ...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29447v1"
+                    "url": "http://arxiv.org/abs/2612.30021v1"
                 },
                 {
-                    "title": "【arXiv】Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-                    "desc": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate outpu...",
+                    "title": "【arXiv】KNIT: Recovering the Passage That Top-k Truncation Cuts",
+                    "desc": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29444v1"
+                    "url": "http://arxiv.org/abs/2612.30020v1"
                 },
                 {
-                    "title": "【arXiv】OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video G",
-                    "desc": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge bec...",
+                    "title": "【arXiv】AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation",
+                    "desc": "In zero-shot goal navigation, incomplete observations can leave an agent uncertain whether it has found the intended target, risking premature stoppin...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
                     "time": "2天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.29445v1"
+                    "url": "http://arxiv.org/abs/2612.30018v1"
                 }
             ]
         },
@@ -274,67 +274,44 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an",
+                    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘",
                     "time": "昨天",
                     "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-                },
-                {
-                    "rank": 2,
-                    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-                    "time": "昨天",
-                    "emoji": "💡",
-                    "url": "https://www.qbitai.com/2026/12/517972.html"
-                },
-                {
-                    "rank": 3,
-                    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘",
-                    "time": "6小时前",
-                    "emoji": "🎬",
                     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
                 },
                 {
-                    "rank": 4,
+                    "rank": 2,
                     "title": "These 10 charts show what changed in AI in 2026",
-                    "time": "2天前",
-                    "emoji": "🔍",
+                    "time": "3天前",
+                    "emoji": "💡",
                     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
                 },
                 {
+                    "rank": 3,
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
+                },
+                {
+                    "rank": 4,
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
+                },
+                {
                     "rank": 5,
-                    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-                    "time": "2天前",
-                    "emoji": "⚖️",
-                    "url": "http://arxiv.org/abs/2612.29435v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 6,
-                    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editin",
-                    "time": "2天前",
-                    "emoji": "🎵",
-                    "url": "http://arxiv.org/abs/2612.29424v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 }
             ]
         },
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": [
-                {
-                    "rank": 1,
-                    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocal",
-                    "time": "昨天",
-                    "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
-                },
-                {
-                    "rank": 2,
-                    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise",
-                    "time": "2天前",
-                    "emoji": "💰",
-                    "url": "http://arxiv.org/abs/2612.29448v1"
-                }
-            ]
+            "items": []
         },
         "policy": {
             "title": "政策法规",
@@ -374,21 +351,21 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+505,538",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+504,865",
+                    "stars": "+505,756",
                     "url": "https://github.com/morluto/rea"
+                },
+                {
+                    "rank": 2,
+                    "name": "public-apis/public-apis",
+                    "desc": "A collective list of free APIs",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+505,684",
+                    "url": "https://github.com/public-apis/public-apis"
                 },
                 {
                     "rank": 3,
@@ -396,7 +373,7 @@ var siteData = {
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,399",
+                    "stars": "+460,428",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
@@ -405,44 +382,44 @@ var siteData = {
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,475",
+                    "stars": "+396,533",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
                     "rank": 5,
-                    "name": "mattpocock/skills",
-                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+353,117",
-                    "url": "https://github.com/mattpocock/skills"
-                },
-                {
-                    "rank": 6,
                     "name": "awesome-selfhosted/awesome-selfhosted",
                     "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
                     "lang": "Unknown",
                     "langClass": "lang-python",
-                    "stars": "+347,845",
+                    "stars": "+348,227",
                     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
                 },
                 {
-                    "rank": 7,
+                    "rank": 6,
                     "name": "vinta/awesome-python",
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+341,118",
+                    "stars": "+341,360",
                     "url": "https://github.com/vinta/awesome-python"
                 },
                 {
-                    "rank": 8,
+                    "rank": 7,
                     "name": "affaan-m/ECC",
                     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
                     "lang": "JavaScript",
                     "langClass": "lang-javascript",
-                    "stars": "+325,190",
+                    "stars": "+325,812",
                     "url": "https://github.com/affaan-m/ECC"
+                },
+                {
+                    "rank": 8,
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+274,917",
+                    "url": "https://github.com/NousResearch/hermes-agent"
                 }
             ]
         }
@@ -451,72 +428,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "What Colossal didn’t say about its dire wolves",
+            "title": "Kathy Hochul’s veto looks like good news for NYC s",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/"
+            "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "a16z star Martin Casado on why we shouldn’t fear a",
+            "title": "FAA whistleblower says AI rollout is leaving air t",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+            "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Sequoia’s returns hold up, most of its peers do no",
+            "title": "Is Anthropic restricting AI research for safety — ",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/"
+            "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "EFF calls on Google to let everyone turn off AI in",
+            "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+            "url": "https://www.qbitai.com/2026/12/518011.html"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+            "title": "Timothée Chalamet closes SNL with a plea for AI gu",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517993.html"
+            "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+            "title": "TechCrunch Mobility: From a beer run to a driverle",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517995.html"
+            "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+            "title": "The underrated pleasures of an internet radio",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517989.html"
+            "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+            "title": "‘Dune’ director says ‘there’s no AI in the film’",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517984.html"
+            "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+            "title": "US Senate passes new chip export controls",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517972.html"
+            "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+            "title": "The Download: The internet’s bot takeover and intr",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/517873.html"
+            "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/"
         }
     ],
     "aiTools": [
@@ -575,150 +552,60 @@ var siteData = {
             "size": "medium"
         },
         {
-            "text": "Video",
+            "text": "Image",
             "size": "medium"
         },
         {
-            "text": "Models",
+            "text": "Learning",
             "size": "medium"
-        },
-        {
-            "text": "world",
-            "size": "small"
         },
         {
             "text": "&#",
             "size": "small"
         },
         {
-            "text": "models",
+            "text": "One",
             "size": "small"
         },
         {
-            "text": "Text",
+            "text": "These",
             "size": "small"
         },
         {
-            "text": "World",
+            "text": "PET",
             "size": "small"
         },
         {
-            "text": "its",
+            "text": "Medical",
             "size": "small"
         },
         {
-            "text": "Martin",
+            "text": "LLM",
             "size": "small"
         },
         {
-            "text": "Casado",
+            "text": "Scene",
             "size": "small"
         },
         {
-            "text": "Google",
+            "text": "world",
             "size": "small"
         },
         {
-            "text": "Longevity",
+            "text": "NYC",
+            "size": "small"
+        },
+        {
+            "text": "Anthropic",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "What Colossal didn’t say about its dire wolves",
+            "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "The dire wolf story is coming apart."
-        },
-        {
-            "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his lis"
-        },
-        {
-            "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds."
-        },
-        {
-            "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bi"
-        },
-        {
-            "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "从预测结构到设计功能，生命科学迎来关键跃迁"
-        },
-        {
-            "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "未来数学论文的价值更多体现在叙事上"
-        },
-        {
-            "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "编程成本暴降30%"
-        },
-        {
-            "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
-        },
-        {
-            "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "大Bench理论是对的"
-        },
-        {
-            "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": ""
-        },
-        {
-            "title": "对话陈安妮：搞破产了都要做仿生Agent",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Livo要做仿生大脑。"
-        },
-        {
-            "title": "The Download: Changing Hollywood’s longevity narrative",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "Why people aren’t always on board with longevity research",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because"
-        },
-        {
-            "title": "The shocking methane math of the data center boom",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that c"
-        },
-        {
-            "title": "The best gadgets to make traveling easier this holiday season",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and a"
-        },
-        {
-            "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store."
+            "snippet": "NYC passed a separate ban on December 12."
         },
         {
             "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -733,10 +620,40 @@ var siteData = {
             "snippet": "Anthropic said, \"We expect this approach to be unpopular.\""
         },
         {
-            "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+            "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "NYC passed a separate ban on December 12."
+            "snippet": "想成为死前发财的游戏界梵高。"
+        },
+        {
+            "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+        },
+        {
+            "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is p"
+        },
+        {
+            "title": "The underrated pleasures of an internet radio",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations world"
+        },
+        {
+            "title": "‘Dune’ director says ‘there’s no AI in the film’",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "\"If it replaces human creativity, then there's a problem.\""
+        },
+        {
+            "title": "US Senate passes new chip export controls",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The House could take up the bill on Monday."
         },
         {
             "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
@@ -781,28 +698,88 @@ var siteData = {
             "snippet": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve"
         },
         {
-            "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification,"
+            "title": "The Download: Changing Hollywood’s longevity narrative",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "AMoMo: The Future as a Query for World Motion Models",
+            "title": "Why people aren’t always on board with longevity research",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because"
+        },
+        {
+            "title": "The shocking methane math of the data center boom",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that c"
+        },
+        {
+            "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Co",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Do programmers who use AI assistants submit solutions that are more alike? Programmers reuse templates, so a similarity "
+        },
+        {
+            "title": "pvDiT: A Plasma-Guided Vertex-Level Diffusion Transformer for Longitudinal Tau PET Synthesis",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Longitudinal tau positron emission tomography (PET) enables the assessment of regional changes in tau burden in Alzheime"
+        },
+        {
+            "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Can lossy image compression weaken a backdoor while preserving accuracy on clean medical images? We test 15 combinations"
+        },
+        {
+            "title": "FutureBench: Temporal Generalization and Encoding Sensitivity in AI-Generated Image Detection",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Do AI-generated image detectors remain reliable on recent uploads? A fixed DDA detector flags 3.4% of Flickr photographs"
+        },
+        {
+            "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a mu"
+        },
+        {
+            "title": "AnchorPoint: Approach, Verify, and Commit for Zero-Shot Goal Navigation",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "In zero-shot goal navigation, incomplete observations can leave an agent uncertain whether it has found the intended tar"
+        },
+        {
+            "title": "StreamRefine: Learning When to Stop by Occasionally Continuing in Medical Image Translation",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "3D medical image translation synthesizes a target modality while preserving patient anatomy. Iterative refinement can im"
+        },
+        {
+            "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "The capability of a large language model (LLM) agent depends jointly on its policy and its harness, the executable runti"
+        },
+        {
+            "title": "Beyond Scene Geometry: Benchmarking and Enhancing Embodied Metric Reasoning",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Understanding a 3D scene alone does not tell an embodied agent what it can safely do. Such judgments require interpretin"
+        },
+        {
+            "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
             "category": "政策法规",
             "tag": "policy",
-            "snippet": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D"
+            "snippet": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives "
         },
         {
-            "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extendin"
-        },
-        {
-            "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA),"
+            "title": "RipScape: A Multi-scene Rip Current Dataset with Diverse Environmental Conditions and Scene-invarian",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Rip currents are strong and narrow offshore currents, characterized by darker water, fewer breaking waves and visually a"
         }
     ]
 }
