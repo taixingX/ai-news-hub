@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-22 04:45:37
+ * 生成时间: 2026-12-23 03:56:41
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "头条 · 突破",
-            "title": "A Graded Delegation Architecture for Agentic Commerce",
-            "summary": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. D",
-            "source": "arXiv",
+            "tag": "头条 · 大模型",
+            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i",
+            "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creat",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "http://arxiv.org/abs/2612.31368v1"
+            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         },
         {
-            "tag": "重磅 · 应用",
-            "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
-            "summary": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric ",
-            "source": "arXiv",
+            "tag": "独家 · 研究",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like th",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "http://arxiv.org/abs/2612.33114v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
         },
         {
-            "tag": "政策 · 法规",
-            "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems",
-            "summary": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose ener",
-            "source": "arXiv",
+            "tag": "独家 · 研究",
+            "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of ",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "http://arxiv.org/abs/2612.33108v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
         },
         {
-            "tag": "头条 · 突破",
-            "title": "Linguistic Continual Learning for Video Anomaly Detection",
-            "summary": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distrib",
-            "source": "arXiv",
+            "tag": "独家 · 研究",
+            "title": "The six worst technologies of 2026",
+            "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and m",
+            "source": "MIT Tech Review",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "http://arxiv.org/abs/2612.33103v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
         }
     ],
     "quickNews": [
         {
-            "time": "04:45",
-            "text": "A Graded Delegation Architecture for Agentic Commerce",
+            "time": "03:56",
+            "text": "Microsoft CEO blasts AI labs for creating a cybersecurity cr",
             "hot": true,
-            "url": "http://arxiv.org/abs/2612.31368v1"
+            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         },
         {
-            "time": "04:45",
-            "text": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything wit",
+            "time": "03:56",
+            "text": "Why biologists sense an AI reckoning ahead",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33114v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
         },
         {
-            "time": "04:45",
-            "text": "Stochastic Constraint Sampling for Energy-Based Constraint S",
+            "time": "03:56",
+            "text": "The Download: AI’s hidden methane problem and our hunt for y",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33108v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
         },
         {
-            "time": "04:45",
-            "text": "Linguistic Continual Learning for Video Anomaly Detection",
+            "time": "03:56",
+            "text": "The six worst technologies of 2026",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33103v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
         },
         {
-            "time": "04:45",
-            "text": "DNPMorph: Direct Noise-Path Optimization for Smooth and Cons",
+            "time": "03:56",
+            "text": "AI agents are asking questions about their consciousness",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33102v1"
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
-            "time": "04:45",
-            "text": "ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds f",
+            "time": "03:56",
+            "text": "SpaceX recovered Starship and its booster together for the f",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33100v1"
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
-            "time": "04:45",
-            "text": "Frontier vision-language models match specialised models on ",
+            "time": "03:56",
+            "text": "Friend’s AI pendant now does errands — for a whopping $999 a",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33094v1"
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-            "time": "04:45",
-            "text": "Before, After, and Four Years On: How ChatGPT Changed Global",
+            "time": "03:56",
+            "text": "Longevity seekers are usually the bad guys. One couple wants",
             "hot": false,
-            "url": "http://arxiv.org/abs/2612.33093v1"
+            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs",
-                    "source": "arXiv",
+                    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "http://arxiv.org/abs/2612.33100v1",
+                    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Robot policies need varied indoor worlds for training and unfamiliar layouts for testing. For a kitchen retrieval task, ..."
+                    "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, ..."
                 },
                 {
-                    "title": "Frontier vision-language models match specialised models on chest X-rays and loc",
-                    "source": "arXiv",
-                    "time": "昨天",
+                    "title": "SpaceX recovered Starship and its booster together for the first time",
+                    "source": "TechCrunch AI",
+                    "time": "7小时前",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "http://arxiv.org/abs/2612.33094v1"
+                    "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
                 },
                 {
-                    "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT C",
-                    "source": "arXiv",
-                    "time": "昨天",
+                    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+                    "source": "TechCrunch AI",
+                    "time": "6小时前",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "http://arxiv.org/abs/2612.33093v1"
+                    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
                 },
                 {
-                    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-                    "source": "TechCrunch AI",
-                    "time": "9小时前",
+                    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+                    "source": "量子位",
+                    "time": "4小时前",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+                    "url": "https://www.qbitai.com/2026/12/518892.html"
                 },
                 {
-                    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic d",
-                    "source": "TechCrunch AI",
-                    "time": "8小时前",
+                    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+                    "source": "量子位",
+                    "time": "3小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+                    "url": "https://www.qbitai.com/2026/12/518900.html"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】A Graded Delegation Architecture for Agentic Commerce",
-                    "desc": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that differ widely in financial exposur...",
+                    "title": "【arXiv】DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
+                    "desc": "Collecting real driving data is costly. Video models offer an alternative by generating driving scenes from text and layouts, yet they control these l...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.31368v1"
+                    "url": "http://arxiv.org/abs/2612.36641v1"
                 },
                 {
-                    "title": "【arXiv】AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
-                    "desc": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitatio...",
+                    "title": "【arXiv】Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+                    "desc": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs) can estimate material proper...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.33114v1"
+                    "url": "http://arxiv.org/abs/2612.36639v1"
                 },
                 {
-                    "title": "【arXiv】Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-St",
-                    "desc": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number of violated constraints. Unde...",
+                    "title": "【arXiv】Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+                    "desc": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effectiveness hinges on choosing appr...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.33108v1"
+                    "url": "http://arxiv.org/abs/2612.36638v1"
                 },
                 {
-                    "title": "【arXiv】Linguistic Continual Learning for Video Anomaly Detection",
-                    "desc": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distributions, limiting their ability to continually adap...",
+                    "title": "【arXiv】Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitu",
+                    "desc": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowbal...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.33103v1"
+                    "url": "http://arxiv.org/abs/2612.36631v1"
                 },
                 {
-                    "title": "【arXiv】DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-                    "desc": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a signi...",
+                    "title": "【arXiv】DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search ",
+                    "desc": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physical outcomes. Placement and ro...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.33102v1"
+                    "url": "http://arxiv.org/abs/2612.36630v1"
                 },
                 {
-                    "title": "【arXiv】ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs",
-                    "desc": "Robot policies need varied indoor worlds for training and unfamiliar layouts for testing. For a kitchen retrieval task, each new layout must still hav...",
+                    "title": "【arXiv】OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting",
+                    "desc": "Radiance fields are a data modality where an object is stored as a function of space. Recent encoders read that function directly to perform classific...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "18小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.33100v1"
+                    "url": "http://arxiv.org/abs/2612.36625v1"
                 }
             ]
         },
@@ -274,24 +274,24 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
-                    "time": "昨天",
+                    "title": "AI agents are asking questions about their consciousness",
+                    "time": "7小时前",
                     "emoji": "🔥",
-                    "url": "http://arxiv.org/abs/2612.33114v1"
+                    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
                 },
                 {
                     "rank": 2,
-                    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-                    "time": "7小时前",
+                    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+                    "time": "15小时前",
                     "emoji": "💡",
-                    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/"
+                    "url": "https://www.qbitai.com/2026/12/518852.html"
                 },
                 {
                     "rank": 3,
-                    "title": "These 10 charts show what changed in AI in 2026",
-                    "time": "4天前",
+                    "title": "Have your Muse talk to my Muse, and we’ll get something on the calenda",
+                    "time": "12小时前",
                     "emoji": "🎬",
-                    "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+                    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
                 },
                 {
                     "rank": 4,
@@ -357,7 +357,7 @@ var siteData = {
                     "desc": "Master programming by recreating your favorite technologies from scratch.",
                     "lang": "Markdown",
                     "langClass": "lang-python",
-                    "stars": "+570,418",
+                    "stars": "+570,602",
                     "url": "https://github.com/codecrafters-io/build-your-own-x"
                 },
                 {
@@ -366,62 +366,62 @@ var siteData = {
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+506,977",
+                    "stars": "+508,050",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
                     "rank": 3,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+505,849",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 4,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,464",
+                    "stars": "+460,507",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 5,
-                    "name": "EbookFoundation/free-programming-books",
-                    "desc": ":books: Freely available programming books",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+404,128",
-                    "url": "https://github.com/EbookFoundation/free-programming-books"
-                },
-                {
-                    "rank": 6,
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,584",
+                    "stars": "+396,638",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 7,
+                    "rank": 5,
                     "name": "nilbuild/developer-roadmap",
                     "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+374,272",
+                    "stars": "+374,399",
                     "url": "https://github.com/nilbuild/developer-roadmap"
                 },
                 {
+                    "rank": 6,
+                    "name": "vinta/awesome-python",
+                    "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+341,855",
+                    "url": "https://github.com/vinta/awesome-python"
+                },
+                {
+                    "rank": 7,
+                    "name": "affaan-m/ECC",
+                    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+                    "lang": "JavaScript",
+                    "langClass": "lang-javascript",
+                    "stars": "+326,967",
+                    "url": "https://github.com/affaan-m/ECC"
+                },
+                {
                     "rank": 8,
-                    "name": "mattpocock/skills",
-                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+354,806",
-                    "url": "https://github.com/mattpocock/skills"
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+275,546",
+                    "url": "https://github.com/NousResearch/hermes-agent"
                 }
             ]
         }
@@ -430,72 +430,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "A Graded Delegation Architecture for Agentic Comme",
+            "title": "Microsoft CEO blasts AI labs for creating a cybers",
             "heat": "120.0万热度",
-            "url": "http://arxiv.org/abs/2612.31368v1"
+            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of An",
+            "title": "Why biologists sense an AI reckoning ahead",
             "heat": "110.3万热度",
-            "url": "http://arxiv.org/abs/2612.33114v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Stochastic Constraint Sampling for Energy-Based Co",
+            "title": "The Download: AI’s hidden methane problem and our ",
             "heat": "100.6万热度",
-            "url": "http://arxiv.org/abs/2612.33108v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "Linguistic Continual Learning for Video Anomaly De",
+            "title": "The six worst technologies of 2026",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33103v1"
+            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "DNPMorph: Direct Noise-Path Optimization for Smoot",
+            "title": "AI agents are asking questions about their conscio",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33102v1"
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "ScenePress: Fast, Low-Cost, Simulation-Ready Indoo",
+            "title": "SpaceX recovered Starship and its booster together",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33100v1"
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "Frontier vision-language models match specialised ",
+            "title": "Friend’s AI pendant now does errands — for a whopp",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33094v1"
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "Before, After, and Four Years On: How ChatGPT Chan",
+            "title": "Longevity seekers are usually the bad guys. One co",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33093v1"
+            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "Breaking the High-Frequency Transmission Bottlenec",
+            "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33088v1"
+            "url": "https://www.qbitai.com/2026/12/518892.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Re",
+            "title": "The Download: Changing Hollywood’s longevity narra",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.33087v1"
+            "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
         }
     ],
     "aiTools": [
@@ -546,47 +546,39 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Download",
+            "text": "The",
             "size": "large"
         },
         {
-            "text": "The",
+            "text": "Download",
             "size": "medium"
         },
         {
-            "text": "Google",
+            "text": "RGB",
             "size": "medium"
         },
         {
-            "text": "OpenAI",
+            "text": "Technology",
             "size": "medium"
         },
         {
-            "text": "GPT",
+            "text": "LLM",
             "size": "small"
         },
         {
-            "text": "One",
+            "text": "Muse",
             "size": "small"
         },
         {
-            "text": "models",
+            "text": "Guided",
             "size": "small"
         },
         {
-            "text": "Constraint",
+            "text": "Meta",
             "size": "small"
         },
         {
-            "text": "Video",
-            "size": "small"
-        },
-        {
-            "text": "Claude",
-            "size": "small"
-        },
-        {
-            "text": "Recursive",
+            "text": "their",
             "size": "small"
         },
         {
@@ -594,110 +586,28 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "world",
+            "text": "MIT",
             "size": "small"
         },
         {
-            "text": "Segmentation",
+            "text": "Review",
+            "size": "small"
+        },
+        {
+            "text": "SpaceX",
+            "size": "small"
+        },
+        {
+            "text": "Starship",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "A Graded Delegation Architecture for Agentic Commerce",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Consumer agentic commerce places an autonomous agent between a person and an irreversible payment. Deployments that diff"
-        },
-        {
-            "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each in"
-        },
-        {
-            "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analys",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Constraint Satisfaction Problems (CSPs) can be formulated as discrete Energy-Based Models whose energy equals the number"
-        },
-        {
-            "title": "Linguistic Continual Learning for Video Anomaly Detection",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Existing video anomaly detection (VAD) methods are predominantly developed under static data distributions, limiting the"
-        },
-        {
-            "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of "
-        },
-        {
-            "title": "ScenePress: Fast, Low-Cost, Simulation-Ready Indoor Worlds from Lightweight LLMs",
+            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Robot policies need varied indoor worlds for training and unfamiliar layouts for testing. For a kitchen retrieval task, "
-        },
-        {
-            "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics an"
-        },
-        {
-            "title": "Before, After, and Four Years On: How ChatGPT Changed Global and Sri Lankan IT Careers (2022-2026)",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Four years after ChatGPT launched in November 2022, debate over IT careers still swings between mass job-loss warnings a"
-        },
-        {
-            "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Despite its strong generalization, SAM3 struggles with fine-grained boundaries in complex scenes, particularly for camou"
-        },
-        {
-            "title": "DiagMIL: Uncertainty-Gated Coarse-to-Fine Multi-Resolution MIL for WSI Diagnosis",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Most advances in whole-slide image (WSI) classification have followed the multiple instance learning (MIL), with multi-r"
-        },
-        {
-            "title": "How Much Is Inferred? Measuring Lexically-Grounded Inferential Distance in Datasets and Models",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "While much prior work involving the textual entailment relation between pairs of texts focuses on recognizing its existe"
-        },
-        {
-            "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-t",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Optical convolutional neural networks (OCNNs) have attracted considerable attention due to their advantages in parallel "
-        },
-        {
-            "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimizat",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardw"
-        },
-        {
-            "title": "EvUBody: Resolving Kinematic Ambiguity in Event-Assisted Joint Upper-Body and Hand Reconstruction",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Extracting precise human manipulation trajectories from video is critical for scaling embodied robot learning. While spa"
-        },
-        {
-            "title": "VERDICT: Unleashing Cross-Method Complementarity for Spatio-Temporal Video Grounding through Debate",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Spatio-temporal video grounding (STVG) aims to localize the spatio-temporal tube in a video according to a given natural"
-        },
-        {
-            "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Pricing will remain the same for both models."
+            "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, "
         },
         {
             "title": "Why biologists sense an AI reckoning ahead",
@@ -706,46 +616,34 @@ var siteData = {
             "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
         },
         {
-            "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's officia"
+            "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices o"
+            "title": "The six worst technologies of 2026",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  Th"
         },
         {
-            "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems m"
-        },
-        {
-            "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+            "title": "AI agents are asking questions about their consciousness",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the tech"
+            "snippet": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade "
         },
         {
-            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+            "title": "SpaceX recovered Starship and its booster together for the first time",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, "
+            "snippet": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itsel"
         },
         {
-            "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+            "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel."
-        },
-        {
-            "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "圣诞额度最高翻倍"
+            "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model"
         },
         {
             "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
@@ -754,34 +652,136 @@ var siteData = {
             "snippet": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to reca"
         },
         {
-            "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+            "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "目标将入轨成本打下99%"
+        },
+        {
+            "title": "The Download: Changing Hollywood’s longevity narrative",
             "category": "AI研究",
             "tag": "research",
             "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
         },
         {
-            "title": "Why is the world so worried about China’s control of rare earths?",
+            "title": "Why people aren’t always on board with longevity research",
             "category": "AI研究",
             "tag": "research",
-            "snippet": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the wa"
+            "snippet": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because"
         },
         {
-            "title": "These 10 charts show what changed in AI in 2026",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve"
+            "title": "The shocking methane math of the data center boom",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that c"
         },
         {
-            "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+            "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。"
+            "snippet": "“已经一年没手写代码了”"
         },
         {
-            "title": "魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车",
+            "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "座舱和辅助驾驶，各配一套VLA"
+            "snippet": "Token 用得起，也用得放心"
+        },
+        {
+            "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "本来只是查个小漏洞，结果一路追到了1996年"
+        },
+        {
+            "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+        },
+        {
+            "title": "5系报价跌破23万？！宝马降价降出热搜了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "宝马紧急回应"
+        },
+        {
+            "title": "腾势Z9S预售，迪迪虾也要上车了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "纯电续航1100km"
+        },
+        {
+            "title": "DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Collecting real driving data is costly. Video models offer an alternative by generating driving scenes from text and lay"
+        },
+        {
+            "title": "Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs"
+        },
+        {
+            "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effecti"
+        },
+        {
+            "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of"
+        },
+        {
+            "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Techno",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physi"
+        },
+        {
+            "title": "OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Radiance fields are a data modality where an object is stored as a function of space. Recent encoders read that function"
+        },
+        {
+            "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. We pr"
+        },
+        {
+            "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? P"
+        },
+        {
+            "title": "TopTree: Generating 3D Tree Models from Aerial Images",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "We present TopTree, a method for the approximate 3D reconstruction of trees from a single top-down RGB image of urban an"
+        },
+        {
+            "title": "CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "RGB-X semantic segmentation addresses the limitation of RGB-only methods under adverse conditions by incorporating compl"
+        },
+        {
+            "title": "GeneMorphGen: Gene Expression-Aware Reference-Guided Conditional Generation for 3D Neuron Morphology",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Neuronal morphology is closely linked to transcriptomic identity, yet existing generative models for 3D neuron synthesis"
+        },
+        {
+            "title": "What Do Named Embedding Scores Measure? A Framework for Validating Their Interpretation in Psycholog",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Psychometrics measures people from their responses but usually describes the materials they respond to by experts' codes"
         }
     ]
 }
