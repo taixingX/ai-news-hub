@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-23 03:56:41
+ * 生成时间: 2026-12-24 03:59:44
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i",
-            "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creat",
+            "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+            "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premiu",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "Why biologists sense an AI reckoning ahead",
-            "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like th",
-            "source": "MIT Tech Review",
+            "tag": "重磅 · 应用",
+            "title": "AI agents are asking questions about their consciousness",
+            "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when t",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-            "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of ",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "SpaceX recovered Starship and its booster together for the first time",
+            "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and ",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "The six worst technologies of 2026",
-            "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and m",
-            "source": "MIT Tech Review",
+            "tag": "头条 · 大模型",
+            "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+            "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+            "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
         }
     ],
     "quickNews": [
         {
-            "time": "03:56",
-            "text": "Microsoft CEO blasts AI labs for creating a cybersecurity cr",
+            "time": "03:59",
+            "text": "Friend’s AI pendant now does errands — for a whopping $999 a",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-            "time": "03:56",
-            "text": "Why biologists sense an AI reckoning ahead",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
-        },
-        {
-            "time": "03:56",
-            "text": "The Download: AI’s hidden methane problem and our hunt for y",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
-        },
-        {
-            "time": "03:56",
-            "text": "The six worst technologies of 2026",
-            "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
-        },
-        {
-            "time": "03:56",
+            "time": "03:59",
             "text": "AI agents are asking questions about their consciousness",
             "hot": false,
             "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
-            "time": "03:56",
+            "time": "03:59",
             "text": "SpaceX recovered Starship and its booster together for the f",
             "hot": false,
             "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
-            "time": "03:56",
-            "text": "Friend’s AI pendant now does errands — for a whopping $999 a",
+            "time": "03:59",
+            "text": "Uber and WeRide expand self-driving vehicle partnership to L",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+            "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
         },
         {
-            "time": "03:56",
-            "text": "Longevity seekers are usually the bad guys. One couple wants",
+            "time": "03:59",
+            "text": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+            "url": "https://www.qbitai.com/2026/12/518900.html"
+        },
+        {
+            "time": "03:59",
+            "text": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+            "hot": false,
+            "url": "https://www.qbitai.com/2026/12/518892.html"
+        },
+        {
+            "time": "03:59",
+            "text": "The Download: The year’s worst tech and biology’s AI reckoni",
+            "hot": false,
+            "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+        },
+        {
+            "time": "03:59",
+            "text": "AI in science: 5 existential questions, answered",
+            "hot": false,
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
         }
     ],
     "sections": {
@@ -127,22 +127,22 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing i",
+                    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+                    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, ..."
+                    "desc": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model..."
                 },
                 {
                     "title": "SpaceX recovered Starship and its booster together for the first time",
                     "source": "TechCrunch AI",
-                    "time": "7小时前",
+                    "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
@@ -150,34 +150,34 @@ var siteData = {
                     "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
                 },
                 {
-                    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+                    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
                     "source": "TechCrunch AI",
-                    "time": "6小时前",
+                    "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-                },
-                {
-                    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-                    "source": "量子位",
-                    "time": "4小时前",
-                    "views": "50.21K",
-                    "comments": "180",
-                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/518892.html"
+                    "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
                 },
                 {
                     "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
                     "source": "量子位",
-                    "time": "3小时前",
+                    "time": "昨天",
+                    "views": "50.21K",
+                    "comments": "180",
+                    "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
+                    "category": "gpt",
+                    "url": "https://www.qbitai.com/2026/12/518900.html"
+                },
+                {
+                    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+                    "source": "量子位",
+                    "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/518900.html"
+                    "url": "https://www.qbitai.com/2026/12/518892.html"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
-                    "desc": "Collecting real driving data is costly. Video models offer an alternative by generating driving scenes from text and layouts, yet they control these l...",
+                    "title": "【arXiv】Automated 2D/3D Fluoroscopic Registration for Joint Kinematics Using Fluoroscopic-to-DRR T",
+                    "desc": "The effectiveness of 2D/3D model-image registration in X-ray imaging depends on the quality of fluoroscopic images acquired from single- or dual-plane...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36641v1"
+                    "url": "http://arxiv.org/abs/2612.38864v1"
                 },
                 {
-                    "title": "【arXiv】Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
-                    "desc": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs) can estimate material proper...",
+                    "title": "【arXiv】The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+                    "desc": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, re...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36639v1"
+                    "url": "http://arxiv.org/abs/2612.38860v1"
                 },
                 {
-                    "title": "【arXiv】Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
-                    "desc": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effectiveness hinges on choosing appr...",
+                    "title": "【arXiv】EvQuorum: Turning Detector Disagreement into Evidence for Event-Based Temporal Action Dete",
+                    "desc": "Event cameras record brightness changes with microsecond resolution and a wide dynamic range, which makes them well suited to detecting actions. Yet t...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36638v1"
+                    "url": "http://arxiv.org/abs/2612.38857v1"
                 },
                 {
-                    "title": "【arXiv】Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitu",
-                    "desc": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowbal...",
+                    "title": "【arXiv】SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity ",
+                    "desc": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. S...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36631v1"
+                    "url": "http://arxiv.org/abs/2612.38845v1"
                 },
                 {
-                    "title": "【arXiv】DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search ",
-                    "desc": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physical outcomes. Placement and ro...",
+                    "title": "【arXiv】DG-BevGAN: Domain-Generalized BEV Image Synthesis via Multi-Task Adversarial Learning",
+                    "desc": "Bird Eye View (BEV) representations are widely used in autonomous driving for perception and driver assistance. While homography-based surround-view s...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36630v1"
+                    "url": "http://arxiv.org/abs/2612.38838v1"
                 },
                 {
-                    "title": "【arXiv】OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting",
-                    "desc": "Radiance fields are a data modality where an object is stored as a function of space. Recent encoders read that function directly to perform classific...",
+                    "title": "【arXiv】The Style-Authorship Trade-off: Stopping Contrastive Content-Robust Authorship learning be",
+                    "desc": "While contrastive authorship learning teaches effective style representations, there is a misalignment between style and authorship. Prior work freque...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "18小时前",
+                    "time": "16小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.36625v1"
+                    "url": "http://arxiv.org/abs/2612.38836v1"
                 }
             ]
         },
@@ -275,28 +275,30 @@ var siteData = {
                 {
                     "rank": 1,
                     "title": "AI agents are asking questions about their consciousness",
-                    "time": "7小时前",
+                    "time": "昨天",
                     "emoji": "🔥",
                     "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
                 },
                 {
                     "rank": 2,
-                    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-                    "time": "15小时前",
+                    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+                    "time": "9小时前",
                     "emoji": "💡",
-                    "url": "https://www.qbitai.com/2026/12/518852.html"
+                    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
                 },
                 {
                     "rank": 3,
-                    "title": "Have your Muse talk to my Muse, and we’ll get something on the calenda",
-                    "time": "12小时前",
+                    "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+                    "time": "17小时前",
                     "emoji": "🎬",
-                    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+                    "url": "https://www.qbitai.com/2026/12/519067.html"
                 },
                 {
                     "rank": 4,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in Decemb",
+                    "time": "11小时前",
+                    "emoji": "🔍",
+                    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
                 },
                 {
                     "rank": 5,
@@ -313,7 +315,29 @@ var siteData = {
         "industry": {
             "title": "行业动态",
             "icon": "📊",
-            "items": []
+            "items": [
+                {
+                    "rank": 1,
+                    "title": "Tesla delivers its first Cybercab to a private customer",
+                    "time": "8小时前",
+                    "emoji": "🔥",
+                    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+                },
+                {
+                    "rank": 2,
+                    "title": "See the data behind our investigation of deaths at the border",
+                    "time": "10小时前",
+                    "emoji": "💰",
+                    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+                },
+                {
+                    "rank": 3,
+                    "title": "Federal surveillance video could reveal the truth about border deaths.",
+                    "time": "10小时前",
+                    "emoji": "🏭",
+                    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+                }
+            ]
         },
         "policy": {
             "title": "政策法规",
@@ -353,48 +377,48 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "codecrafters-io/build-your-own-x",
-                    "desc": "Master programming by recreating your favorite technologies from scratch.",
-                    "lang": "Markdown",
-                    "langClass": "lang-python",
-                    "stars": "+570,602",
-                    "url": "https://github.com/codecrafters-io/build-your-own-x"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+508,050",
+                    "stars": "+509,089",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,507",
+                    "stars": "+460,510",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 4,
+                    "rank": 3,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,638",
+                    "stars": "+396,689",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
+                    "rank": 4,
+                    "name": "mattpocock/skills",
+                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+                    "lang": "Shell",
+                    "langClass": "lang-bash",
+                    "stars": "+356,341",
+                    "url": "https://github.com/mattpocock/skills"
+                },
+                {
                     "rank": 5,
-                    "name": "nilbuild/developer-roadmap",
-                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+374,399",
-                    "url": "https://github.com/nilbuild/developer-roadmap"
+                    "name": "obra/superpowers",
+                    "desc": "An agentic skills framework & software development methodology that works.",
+                    "lang": "Shell",
+                    "langClass": "lang-bash",
+                    "stars": "+342,967",
+                    "url": "https://github.com/obra/superpowers"
                 },
                 {
                     "rank": 6,
@@ -402,7 +426,7 @@ var siteData = {
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+341,855",
+                    "stars": "+342,028",
                     "url": "https://github.com/vinta/awesome-python"
                 },
                 {
@@ -411,17 +435,17 @@ var siteData = {
                     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
                     "lang": "JavaScript",
                     "langClass": "lang-javascript",
-                    "stars": "+326,967",
+                    "stars": "+327,539",
                     "url": "https://github.com/affaan-m/ECC"
                 },
                 {
                     "rank": 8,
-                    "name": "NousResearch/hermes-agent",
-                    "desc": "The agent that grows with you",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+275,546",
-                    "url": "https://github.com/NousResearch/hermes-agent"
+                    "name": "deepseek-ai/deepseek-harness",
+                    "desc": "DeepSeek Harness: Everything is a Plugin.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+299,405",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness"
                 }
             ]
         }
@@ -430,72 +454,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "Microsoft CEO blasts AI labs for creating a cybers",
+            "title": "Friend’s AI pendant now does errands — for a whopp",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Why biologists sense an AI reckoning ahead",
+            "title": "AI agents are asking questions about their conscio",
             "heat": "110.3万热度",
-            "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "The Download: AI’s hidden methane problem and our ",
+            "title": "SpaceX recovered Starship and its booster together",
             "heat": "100.6万热度",
-            "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "The six worst technologies of 2026",
+            "title": "Uber and WeRide expand self-driving vehicle partne",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
+            "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "AI agents are asking questions about their conscio",
+            "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+            "url": "https://www.qbitai.com/2026/12/518900.html"
         },
         {
             "rank": 6,
-            "top3": false,
-            "title": "SpaceX recovered Starship and its booster together",
-            "heat": "",
-            "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"
-        },
-        {
-            "rank": 7,
-            "top3": false,
-            "title": "Friend’s AI pendant now does errands — for a whopp",
-            "heat": "",
-            "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-        },
-        {
-            "rank": 8,
-            "top3": false,
-            "title": "Longevity seekers are usually the bad guys. One co",
-            "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
-        },
-        {
-            "rank": 9,
             "top3": false,
             "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
             "heat": "",
             "url": "https://www.qbitai.com/2026/12/518892.html"
         },
         {
+            "rank": 7,
+            "top3": false,
+            "title": "The Download: The year’s worst tech and biology’s ",
+            "heat": "",
+            "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+        },
+        {
+            "rank": 8,
+            "top3": false,
+            "title": "AI in science: 5 existential questions, answered",
+            "heat": "",
+            "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+        },
+        {
+            "rank": 9,
+            "top3": false,
+            "title": "MIT Technology Review’s most popular stories of 20",
+            "heat": "",
+            "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+        },
+        {
             "rank": 10,
             "top3": false,
-            "title": "The Download: Changing Hollywood’s longevity narra",
+            "title": "Inside Anthropic, AI agents run the show and human",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+            "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
         }
     ],
     "aiTools": [
@@ -554,43 +578,35 @@ var siteData = {
             "size": "medium"
         },
         {
-            "text": "RGB",
-            "size": "medium"
-        },
-        {
-            "text": "Technology",
-            "size": "medium"
-        },
-        {
             "text": "LLM",
-            "size": "small"
+            "size": "medium"
         },
         {
-            "text": "Muse",
-            "size": "small"
-        },
-        {
-            "text": "Guided",
-            "size": "small"
-        },
-        {
-            "text": "Meta",
-            "size": "small"
-        },
-        {
-            "text": "their",
-            "size": "small"
+            "text": "first",
+            "size": "medium"
         },
         {
             "text": "&#",
             "size": "small"
         },
         {
-            "text": "MIT",
+            "text": "Anthropic",
             "size": "small"
         },
         {
-            "text": "Review",
+            "text": "FlexIK",
+            "size": "small"
+        },
+        {
+            "text": "its",
+            "size": "small"
+        },
+        {
+            "text": "We",
+            "size": "small"
+        },
+        {
+            "text": "model",
             "size": "small"
         },
         {
@@ -600,32 +616,22 @@ var siteData = {
         {
             "text": "Starship",
             "size": "small"
+        },
+        {
+            "text": "Uber",
+            "size": "small"
+        },
+        {
+            "text": "WeRide",
+            "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+            "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, "
-        },
-        {
-            "title": "Why biologists sense an AI reckoning ahead",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
-        },
-        {
-            "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "The six worst technologies of 2026",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  Th"
+            "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model"
         },
         {
             "title": "AI agents are asking questions about their consciousness",
@@ -640,40 +646,10 @@ var siteData = {
             "snippet": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itsel"
         },
         {
-            "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+            "title": "Uber and WeRide expand self-driving vehicle partnership to London",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model"
-        },
-        {
-            "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to reca"
-        },
-        {
-            "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "目标将入轨成本打下99%"
-        },
-        {
-            "title": "The Download: Changing Hollywood’s longevity narrative",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "Why people aren’t always on board with longevity research",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because"
-        },
-        {
-            "title": "The shocking methane math of the data center boom",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that c"
+            "snippet": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
         },
         {
             "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
@@ -682,106 +658,154 @@ var siteData = {
             "snippet": "“已经一年没手写代码了”"
         },
         {
-            "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+            "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Token 用得起，也用得放心"
+            "snippet": "目标将入轨成本打下99%"
         },
         {
-            "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+            "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "AI in science: 5 existential questions, answered",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fi"
+        },
+        {
+            "title": "MIT Technology Review’s most popular stories of 2026",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovatio"
+        },
+        {
+            "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to cat"
+        },
+        {
+            "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "本来只是查个小漏洞，结果一路追到了1996年"
+            "snippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
         },
         {
-            "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+            "title": "Tesla delivers its first Cybercab to a private customer",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a privat"
+        },
+        {
+            "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal gove",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+            "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
         },
         {
-            "title": "5系报价跌破23万？！宝马降价降出热搜了",
+            "title": "Why biologists sense an AI reckoning ahead",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox fir"
+        },
+        {
+            "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "宝马紧急回应"
+            "snippet": "虚拟细胞研发的新药正式进入人体试验阶段。"
         },
         {
-            "title": "腾势Z9S预售，迪迪虾也要上车了",
+            "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "纯电续航1100km"
+            "snippet": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会"
         },
         {
-            "title": "DriveReGen: Generating Driving Scenes as Gaussians in Reconstruction Space",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Collecting real driving data is costly. Video models offer an alternative by generating driving scenes from text and lay"
-        },
-        {
-            "title": "Simulate, Critique, Refine: VLM-Guided Physical Property Estimation for 3D Assets",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Assigning plausible physical properties to 3D assets is essential for realistic simulation. Vision-language models (VLMs"
-        },
-        {
-            "title": "Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Ternary quantization restricts weights to {-1, 0, +1}, achieving up to 16x theoretical memory reduction, but its effecti"
-        },
-        {
-            "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+            "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of"
+            "snippet": "李开复2027最新AI认知分享。"
         },
         {
-            "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Techno",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Technology mapping typically relies on synthesis-stage area and delay estimates, which do not consistently predict physi"
-        },
-        {
-            "title": "OneField: A Shared Embedding Space for NeRFs and 3D Gaussian Splatting",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Radiance fields are a data modality where an object is stored as a function of space. Recent encoders read that function"
-        },
-        {
-            "title": "FoVDet3D: Multi-Camera 3D Object Detection from UAVs without a Fixed 3D Output Region",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "In oblique aerial images, vehicles can remain visible well beyond the boundaries of a detector's 3D output region. We pr"
-        },
-        {
-            "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+            "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? P"
+            "snippet": ""
         },
         {
-            "title": "TopTree: Generating 3D Tree Models from Aerial Images",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "We present TopTree, a method for the approximate 3D reconstruction of trees from a single top-down RGB image of urban an"
+            "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
         },
         {
-            "title": "CMM-Adapter: Cross-Modal Mixture of Adapters for RGB-X Semantic Segmentation",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "RGB-X semantic segmentation addresses the limitation of RGB-only methods under adverse conditions by incorporating compl"
+            "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
         },
         {
-            "title": "GeneMorphGen: Gene Expression-Aware Reference-Guided Conditional Generation for 3D Neuron Morphology",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Neuronal morphology is closely linked to transcriptomic identity, yet existing generative models for 3D neuron synthesis"
+            "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
         },
         {
-            "title": "What Do Named Embedding Scores Measure? A Framework for Validating Their Interpretation in Psycholog",
+            "title": "This astrophysicist’s techniques could reveal the very first stars",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic."
+        },
+        {
+            "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathemat",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Evaluating large language models (LLMs) on frontier scientific research requires moving beyond known-answer tests withou"
+        },
+        {
+            "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visu"
+        },
+        {
+            "title": "FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "We present FlexIK, an inverse kinematics library that solves for joint states across the whole body to best match observ"
+        },
+        {
+            "title": "Resilient Human-AI Systems: A Mathematical Framework for Shared Fallback, Resource Allocation, and C",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "AI can raise output while leaving organizations dependent on shared services and workers with fewer chances to practise "
+        },
+        {
+            "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and "
+        },
+        {
+            "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agen",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. T"
+        },
+        {
+            "title": "Text-Only Self-Training for Arabic Dialect Speech Synthesis: Where an ASR Verifier Helps and Where I",
             "category": "AI资讯",
             "tag": "paper",
-            "snippet": "Psychometrics measures people from their responses but usually describes the materials they respond to by experts' codes"
+            "snippet": "Open text-to-speech (TTS) models now accept Arabic dialect tags, but their output is still often hard to understand. We "
         }
     ]
 }
