@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-26 03:44:36
+ * 生成时间: 2026-12-27 03:17:18
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -9,94 +9,94 @@
 var siteData = {
     "carouselSlides": [
         {
-            "tag": "重磅 · 应用",
-            "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-            "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, bu",
+            "tag": "头条 · 大模型",
+            "title": "A look back at the European unicorns of 2026",
+            "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-            "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+            "tag": "独家 · 研究",
+            "title": "2026 was the year AI pace-quitting became a thing",
+            "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping ",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Why tech made us feel insane this year",
-            "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as A",
-            "source": "TechCrunch AI",
+            "title": "Claude被发现偷删训练数据！A社也承认了",
+            "summary": "Claude此前就被质疑故意搞砸AI研究",
+            "source": "量子位",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+            "url": "https://www.qbitai.com/2026/12/519593.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-            "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual pre",
-            "source": "TechCrunch AI",
+            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+            "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+            "source": "量子位",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+            "url": "https://www.qbitai.com/2026/12/519541.html"
         }
     ],
     "quickNews": [
         {
-            "time": "03:44",
-            "text": "In defense of OpenAI’s anti-capitalist poet AI agents",
+            "time": "03:17",
+            "text": "A look back at the European unicorns of 2026",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
         },
         {
-            "time": "03:44",
-            "text": "Maven Pet tracks your dog’s vitals so you can chew them over",
+            "time": "03:17",
+            "text": "2026 was the year AI pace-quitting became a thing",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
         },
         {
-            "time": "03:44",
-            "text": "Why tech made us feel insane this year",
+            "time": "03:17",
+            "text": "Claude被发现偷删训练数据！A社也承认了",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+            "url": "https://www.qbitai.com/2026/12/519593.html"
         },
         {
-            "time": "03:44",
-            "text": "Roblox to pay $75M to settle Texas child safety lawsuit",
+            "time": "03:17",
+            "text": "GPT-6.3 Astra视频压缩算法，被逆向了！",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+            "url": "https://www.qbitai.com/2026/12/519541.html"
         },
         {
-            "time": "03:44",
-            "text": "Popular to-do app Things now works with ChatGPT and Claude",
+            "time": "03:17",
+            "text": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            "url": "https://www.qbitai.com/2026/12/519504.html"
         },
         {
-            "time": "03:44",
-            "text": "Dutch court bans sale of Meta ‘pervert glasses,’ citing publ",
+            "time": "03:17",
+            "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+            "url": "https://www.qbitai.com/2026/12/519501.html"
         },
         {
-            "time": "03:44",
-            "text": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+            "time": "03:17",
+            "text": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519374.html"
+            "url": "https://www.qbitai.com/2026/12/519486.html"
         },
         {
-            "time": "03:44",
-            "text": "AI is giving people an extreme case of future shock",
+            "time": "03:17",
+            "text": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
             "hot": false,
-            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+            "url": "https://www.qbitai.com/2026/12/519467.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+                    "title": "A look back at the European unicorns of 2026",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+                    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "Maven Pet turns your pet's collar into a Fitbit with a chatbot...."
+                    "desc": "57 new unicorns were born out of Europe in 2026 — more than one a week...."
                 },
                 {
-                    "title": "Why tech made us feel insane this year",
-                    "source": "TechCrunch AI",
+                    "title": "Claude被发现偷删训练数据！A社也承认了",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+                    "url": "https://www.qbitai.com/2026/12/519593.html"
                 },
                 {
-                    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-                    "source": "TechCrunch AI",
+                    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+                    "url": "https://www.qbitai.com/2026/12/519541.html"
                 },
                 {
-                    "title": "Popular to-do app Things now works with ChatGPT and Claude",
-                    "source": "TechCrunch AI",
+                    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+                    "url": "https://www.qbitai.com/2026/12/519504.html"
                 },
                 {
-                    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-                    "source": "TechCrunch AI",
+                    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+                    "source": "量子位",
                     "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+                    "url": "https://www.qbitai.com/2026/12/519501.html"
                 }
             ]
         },
@@ -206,7 +206,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41457v1"
@@ -217,7 +217,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41456v1"
@@ -228,7 +228,7 @@ var siteData = {
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41455v1"
@@ -239,7 +239,7 @@ var siteData = {
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41454v1"
@@ -250,7 +250,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41453v1"
@@ -261,7 +261,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "昨天",
+                    "time": "2天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41450v1"
@@ -275,23 +275,23 @@ var siteData = {
                 {
                     "rank": 1,
                     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-                    "time": "昨天",
+                    "time": "2天前",
                     "emoji": "🔥",
                     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
                 },
                 {
                     "rank": 2,
                     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-                    "time": "昨天",
+                    "time": "2天前",
                     "emoji": "💡",
                     "url": "http://arxiv.org/abs/2612.41450v1"
                 },
                 {
                     "rank": 3,
-                    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-                    "time": "21小时前",
+                    "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+                    "time": "20小时前",
                     "emoji": "🎬",
-                    "url": "https://www.qbitai.com/2026/12/519436.html"
+                    "url": "https://www.qbitai.com/2026/12/519644.html"
                 },
                 {
                     "rank": 4,
@@ -316,23 +316,16 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "Tesla delivers its first Cybercab to a private customer",
-                    "time": "2天前",
-                    "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-                },
-                {
-                    "rank": 2,
                     "title": "See the data behind our investigation of deaths at the border",
-                    "time": "2天前",
-                    "emoji": "💰",
+                    "time": "3天前",
+                    "emoji": "🔥",
                     "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "title": "Federal surveillance video could reveal the truth about border deaths.",
-                    "time": "2天前",
-                    "emoji": "🏭",
+                    "time": "3天前",
+                    "emoji": "💰",
                     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
                 }
             ]
@@ -379,71 +372,71 @@ var siteData = {
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+510,913",
+                    "stars": "+511,817",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
                     "rank": 2,
-                    "name": "public-apis/public-apis",
-                    "desc": "A collective list of free APIs",
-                    "lang": "Python",
-                    "langClass": "lang-python",
-                    "stars": "+506,345",
-                    "url": "https://github.com/public-apis/public-apis"
-                },
-                {
-                    "rank": 3,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,577",
+                    "stars": "+460,610",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 4,
+                    "rank": 3,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,815",
+                    "stars": "+396,877",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 5,
-                    "name": "nilbuild/developer-roadmap",
-                    "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+374,586",
-                    "url": "https://github.com/nilbuild/developer-roadmap"
-                },
-                {
-                    "rank": 6,
-                    "name": "awesome-selfhosted/awesome-selfhosted",
-                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
-                    "lang": "Unknown",
-                    "langClass": "lang-python",
-                    "stars": "+349,844",
-                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
-                },
-                {
-                    "rank": 7,
-                    "name": "obra/superpowers",
-                    "desc": "An agentic skills framework & software development methodology that works.",
-                    "lang": "Shell",
-                    "langClass": "lang-bash",
-                    "stars": "+343,757",
-                    "url": "https://github.com/obra/superpowers"
-                },
-                {
-                    "rank": 8,
+                    "rank": 4,
                     "name": "vinta/awesome-python",
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+342,457",
+                    "stars": "+342,689",
                     "url": "https://github.com/vinta/awesome-python"
+                },
+                {
+                    "rank": 5,
+                    "name": "deepseek-ai/deepseek-harness",
+                    "desc": "DeepSeek Harness: Everything is a Plugin.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+300,787",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness"
+                },
+                {
+                    "rank": 6,
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+276,480",
+                    "url": "https://github.com/NousResearch/hermes-agent"
+                },
+                {
+                    "rank": 7,
+                    "name": "anomalyco/opencode",
+                    "desc": "The open source coding agent.",
+                    "lang": "Rust",
+                    "langClass": "lang-rust",
+                    "stars": "+236,646",
+                    "url": "https://github.com/anomalyco/opencode"
+                },
+                {
+                    "rank": 8,
+                    "name": "firecrawl/firecrawl",
+                    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+                    "lang": "TypeScript",
+                    "langClass": "lang-typescript",
+                    "stars": "+224,342",
+                    "url": "https://github.com/firecrawl/firecrawl"
                 }
             ]
         }
@@ -452,72 +445,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "In defense of OpenAI’s anti-capitalist poet AI age",
+            "title": "A look back at the European unicorns of 2026",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "Maven Pet tracks your dog’s vitals so you can chew",
+            "title": "2026 was the year AI pace-quitting became a thing",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/"
+            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Why tech made us feel insane this year",
+            "title": "Claude被发现偷删训练数据！A社也承认了",
             "heat": "100.6万热度",
-            "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+            "url": "https://www.qbitai.com/2026/12/519593.html"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "Roblox to pay $75M to settle Texas child safety la",
+            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"
+            "url": "https://www.qbitai.com/2026/12/519541.html"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "Popular to-do app Things now works with ChatGPT an",
+            "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+            "url": "https://www.qbitai.com/2026/12/519504.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "Dutch court bans sale of Meta ‘pervert glasses,’ c",
+            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
             "heat": "",
-            "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+            "url": "https://www.qbitai.com/2026/12/519501.html"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+            "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519374.html"
+            "url": "https://www.qbitai.com/2026/12/519486.html"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "AI is giving people an extreme case of future shoc",
+            "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+            "url": "https://www.qbitai.com/2026/12/519467.html"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "Rethinking Scene Graphs in the Foundation Model Er",
+            "title": "罕见，马斯克刚收购了一家德国公司",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.41457v1"
+            "url": "https://www.qbitai.com/2026/12/519455.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "One Native MLLM to Unify Streaming Spatial Reasoni",
+            "title": "Tiny trackers are unlocking the lives of insects",
             "heat": "",
-            "url": "http://arxiv.org/abs/2612.41456v1"
+            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
         }
     ],
     "aiTools": [
@@ -568,27 +561,35 @@ var siteData = {
             "size": "large"
         },
         {
-            "text": "Models",
+            "text": "Startup",
             "size": "large"
+        },
+        {
+            "text": "Battlefield",
+            "size": "medium"
         },
         {
             "text": "models",
             "size": "medium"
         },
         {
-            "text": "World",
-            "size": "medium"
-        },
-        {
-            "text": "Streaming",
-            "size": "medium"
-        },
-        {
             "text": "Download",
-            "size": "small"
+            "size": "medium"
         },
         {
             "text": "The",
+            "size": "small"
+        },
+        {
+            "text": "World",
+            "size": "small"
+        },
+        {
+            "text": "Streaming",
+            "size": "small"
+        },
+        {
+            "text": "Models",
             "size": "small"
         },
         {
@@ -614,17 +615,135 @@ var siteData = {
         {
             "text": "LLM",
             "size": "small"
-        },
-        {
-            "text": "over",
-            "size": "small"
-        },
-        {
-            "text": "Maven",
-            "size": "small"
         }
     ],
     "searchData": [
+        {
+            "title": "A look back at the European unicorns of 2026",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "57 new unicorns were born out of Europe in 2026 — more than one a week."
+        },
+        {
+            "title": "2026 was the year AI pace-quitting became a thing",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr"
+        },
+        {
+            "title": "Claude被发现偷删训练数据！A社也承认了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Claude此前就被质疑故意搞砸AI研究"
+        },
+        {
+            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "6.3 Astra薅羊毛，薅了个寂寞"
+        },
+        {
+            "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "产业AI走向去中心化"
+        },
+        {
+            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": ""
+        },
+        {
+            "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Adam之父也差点丢饭碗"
+        },
+        {
+            "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "脏数据清洗、网页开发一句话搞定"
+        },
+        {
+            "title": "罕见，马斯克刚收购了一家德国公司",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "“需要制造制造机器的机器”"
+        },
+        {
+            "title": "Tiny trackers are unlocking the lives of insects",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They sta"
+        },
+        {
+            "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us"
+        },
+        {
+            "title": "It’s a tough time for influencers",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "There’s been a sharp downturn in the financial prospects for most influencers."
+        },
+        {
+            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h"
+        },
+        {
+            "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "AI in science: 5 existential questions, answered",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fi"
+        },
+        {
+            "title": "MIT Technology Review’s most popular stories of 2026",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovatio"
+        },
+        {
+            "title": "The problem with crop-based jet fuel",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to pow"
+        },
+        {
+            "title": "See the data behind our investigation of deaths at the border",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches th"
+        },
+        {
+            "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investig"
+        },
+        {
+            "title": "The Download: Science’s existential AI crisis and the right to know",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
+        },
+        {
+            "title": "This astrophysicist’s techniques could reveal the very first stars",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic."
+        },
         {
             "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
             "category": "AI应用",
@@ -642,30 +761,6 @@ var siteData = {
             "category": "大模型动态",
             "tag": "llm",
             "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu"
-        },
-        {
-            "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriat"
-        },
-        {
-            "title": "Popular to-do app Things now works with ChatGPT and Claude",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things"
-        },
-        {
-            "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordi"
-        },
-        {
-            "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "方言也没问题"
         },
         {
             "title": "AI is giving people an extreme case of future shock",
@@ -702,108 +797,6 @@ var siteData = {
             "category": "政策法规",
             "tag": "policy",
             "snippet": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so thei"
-        },
-        {
-            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats "
-        },
-        {
-            "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks"
-        },
-        {
-            "title": "Strongly Language-Centric Causal World Models",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effec"
-        },
-        {
-            "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-            "category": "政策法规",
-            "tag": "policy",
-            "snippet": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactiv"
-        },
-        {
-            "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plaus"
-        },
-        {
-            "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrange"
-        },
-        {
-            "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcem"
-        },
-        {
-            "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and th"
-        },
-        {
-            "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, w"
-        },
-        {
-            "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly"
-        },
-        {
-            "title": "2026 was the year AI pace-quitting became a thing",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr"
-        },
-        {
-            "title": "A look back at the European unicorns of 2026",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "57 new unicorns were born out of Europe in 2026 — more than one a week."
-        },
-        {
-            "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "AI in science: 5 existential questions, answered",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fi"
-        },
-        {
-            "title": "MIT Technology Review’s most popular stories of 2026",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovatio"
-        },
-        {
-            "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "产业AI走向去中心化"
-        },
-        {
-            "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal gove",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
         }
     ]
 }
