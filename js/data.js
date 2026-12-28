@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-27 03:17:18
+ * 生成时间: 2026-12-28 03:48:31
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "A look back at the European unicorns of 2026",
-            "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+            "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, No",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
         },
         {
-            "tag": "独家 · 研究",
-            "title": "2026 was the year AI pace-quitting became a thing",
-            "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping ",
+            "tag": "头条 · 大模型",
+            "title": "It’s a tough time for influencers",
+            "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "Claude被发现偷删训练数据！A社也承认了",
-            "summary": "Claude此前就被质疑故意搞砸AI研究",
+            "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+            "summary": "终极目标是亲手下架Claude Code",
             "source": "量子位",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/519593.html"
+            "url": "https://www.qbitai.com/2026/12/519770.html"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-            "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+            "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+            "summary": "张量的欧几里得几何",
             "source": "量子位",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/519541.html"
+            "url": "https://www.qbitai.com/2026/12/519757.html"
         }
     ],
     "quickNews": [
         {
-            "time": "03:17",
-            "text": "A look back at the European unicorns of 2026",
+            "time": "03:48",
+            "text": "North Korean crypto hacks are reportedly powered by AI and s",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
         },
         {
-            "time": "03:17",
-            "text": "2026 was the year AI pace-quitting became a thing",
+            "time": "03:48",
+            "text": "It’s a tough time for influencers",
             "hot": false,
-            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
         },
         {
-            "time": "03:17",
-            "text": "Claude被发现偷删训练数据！A社也承认了",
+            "time": "03:48",
+            "text": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519593.html"
+            "url": "https://www.qbitai.com/2026/12/519770.html"
         },
         {
-            "time": "03:17",
-            "text": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+            "time": "03:48",
+            "text": "原来OpenAI找到了数学猜想的万能钥匙！",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519541.html"
+            "url": "https://www.qbitai.com/2026/12/519757.html"
         },
         {
-            "time": "03:17",
-            "text": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+            "time": "03:48",
+            "text": "旧时代密码告危，量子计算创业投资已经抢起来了",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519504.html"
+            "url": "https://www.qbitai.com/2026/12/519737.html"
         },
         {
-            "time": "03:17",
-            "text": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+            "time": "03:48",
+            "text": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519501.html"
+            "url": "https://www.qbitai.com/2026/12/519715.html"
         },
         {
-            "time": "03:17",
-            "text": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+            "time": "03:48",
+            "text": "OpenAI要办学校了，年薪270万招六边形校长",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519486.html"
+            "url": "https://www.qbitai.com/2026/12/519708.html"
         },
         {
-            "time": "03:17",
-            "text": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+            "time": "03:48",
+            "text": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519467.html"
+            "url": "https://www.qbitai.com/2026/12/519693.html"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "A look back at the European unicorns of 2026",
+                    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+                    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "57 new unicorns were born out of Europe in 2026 — more than one a week...."
+                    "desc": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h..."
                 },
                 {
-                    "title": "Claude被发现偷删训练数据！A社也承认了",
-                    "source": "量子位",
+                    "title": "It’s a tough time for influencers",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519593.html"
+                    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
                 },
                 {
-                    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+                    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519541.html"
+                    "url": "https://www.qbitai.com/2026/12/519770.html"
                 },
                 {
-                    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+                    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519504.html"
+                    "url": "https://www.qbitai.com/2026/12/519757.html"
                 },
                 {
-                    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+                    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
                     "source": "量子位",
                     "time": "昨天",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519501.html"
+                    "category": "domestic",
+                    "url": "https://www.qbitai.com/2026/12/519737.html"
                 }
             ]
         },
@@ -206,7 +206,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41457v1"
@@ -217,7 +217,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41456v1"
@@ -228,7 +228,7 @@ var siteData = {
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41455v1"
@@ -239,7 +239,7 @@ var siteData = {
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41454v1"
@@ -250,7 +250,7 @@ var siteData = {
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41453v1"
@@ -261,7 +261,7 @@ var siteData = {
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "2天前",
+                    "time": "3天前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
                     "url": "http://arxiv.org/abs/2612.41450v1"
@@ -274,29 +274,31 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-                    "time": "2天前",
+                    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+                    "time": "昨天",
                     "emoji": "🔥",
-                    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+                    "url": "https://www.qbitai.com/2026/12/519715.html"
                 },
                 {
                     "rank": 2,
-                    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-                    "time": "2天前",
-                    "emoji": "💡",
-                    "url": "http://arxiv.org/abs/2612.41450v1"
-                },
-                {
-                    "rank": 3,
                     "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-                    "time": "20小时前",
-                    "emoji": "🎬",
+                    "time": "昨天",
+                    "emoji": "💡",
                     "url": "https://www.qbitai.com/2026/12/519644.html"
                 },
                 {
+                    "rank": 3,
+                    "title": "Tired of doomscrolling? Try these apps instead",
+                    "time": "5小时前",
+                    "emoji": "🎬",
+                    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+                },
+                {
                     "rank": 4,
-                    "title": "AI应用资讯持续更新中...",
-                    "time": "今天"
+                    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+                    "time": "3天前",
+                    "emoji": "🔍",
+                    "url": "http://arxiv.org/abs/2612.41450v1"
                 },
                 {
                     "rank": 5,
@@ -316,16 +318,23 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "See the data behind our investigation of deaths at the border",
-                    "time": "3天前",
+                    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+                    "time": "昨天",
                     "emoji": "🔥",
-                    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+                    "url": "https://www.qbitai.com/2026/12/519737.html"
                 },
                 {
                     "rank": 2,
-                    "title": "Federal surveillance video could reveal the truth about border deaths.",
-                    "time": "3天前",
+                    "title": "See the data behind our investigation of deaths at the border",
+                    "time": "4天前",
                     "emoji": "💰",
+                    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+                },
+                {
+                    "rank": 3,
+                    "title": "Federal surveillance video could reveal the truth about border deaths.",
+                    "time": "4天前",
+                    "emoji": "🏭",
                     "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
                 }
             ]
@@ -372,71 +381,71 @@ var siteData = {
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+511,817",
+                    "stars": "+512,883",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
                     "rank": 2,
-                    "name": "freeCodeCamp/freeCodeCamp",
-                    "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+460,610",
-                    "url": "https://github.com/freeCodeCamp/freeCodeCamp"
+                    "name": "public-apis/public-apis",
+                    "desc": "A collective list of free APIs",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+506,694",
+                    "url": "https://github.com/public-apis/public-apis"
                 },
                 {
                     "rank": 3,
+                    "name": "EbookFoundation/free-programming-books",
+                    "desc": ":books: Freely available programming books",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+404,469",
+                    "url": "https://github.com/EbookFoundation/free-programming-books"
+                },
+                {
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+396,877",
+                    "stars": "+396,940",
                     "url": "https://github.com/openclaw/openclaw"
                 },
                 {
-                    "rank": 4,
+                    "rank": 5,
+                    "name": "mattpocock/skills",
+                    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+                    "lang": "Shell",
+                    "langClass": "lang-bash",
+                    "stars": "+358,706",
+                    "url": "https://github.com/mattpocock/skills"
+                },
+                {
+                    "rank": 6,
+                    "name": "awesome-selfhosted/awesome-selfhosted",
+                    "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+                    "lang": "Unknown",
+                    "langClass": "lang-python",
+                    "stars": "+350,604",
+                    "url": "https://github.com/awesome-selfhosted/awesome-selfhosted"
+                },
+                {
+                    "rank": 7,
                     "name": "vinta/awesome-python",
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+342,689",
+                    "stars": "+342,942",
                     "url": "https://github.com/vinta/awesome-python"
                 },
                 {
-                    "rank": 5,
-                    "name": "deepseek-ai/deepseek-harness",
-                    "desc": "DeepSeek Harness: Everything is a Plugin.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+300,787",
-                    "url": "https://github.com/deepseek-ai/deepseek-harness"
-                },
-                {
-                    "rank": 6,
+                    "rank": 8,
                     "name": "NousResearch/hermes-agent",
                     "desc": "The agent that grows with you",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+276,480",
+                    "stars": "+276,731",
                     "url": "https://github.com/NousResearch/hermes-agent"
-                },
-                {
-                    "rank": 7,
-                    "name": "anomalyco/opencode",
-                    "desc": "The open source coding agent.",
-                    "lang": "Rust",
-                    "langClass": "lang-rust",
-                    "stars": "+236,646",
-                    "url": "https://github.com/anomalyco/opencode"
-                },
-                {
-                    "rank": 8,
-                    "name": "firecrawl/firecrawl",
-                    "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+224,342",
-                    "url": "https://github.com/firecrawl/firecrawl"
                 }
             ]
         }
@@ -445,72 +454,72 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "A look back at the European unicorns of 2026",
+            "title": "North Korean crypto hacks are reportedly powered b",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/"
+            "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "2026 was the year AI pace-quitting became a thing",
+            "title": "It’s a tough time for influencers",
             "heat": "110.3万热度",
-            "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+            "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "Claude被发现偷删训练数据！A社也承认了",
+            "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/519593.html"
+            "url": "https://www.qbitai.com/2026/12/519770.html"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+            "title": "原来OpenAI找到了数学猜想的万能钥匙！",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519541.html"
+            "url": "https://www.qbitai.com/2026/12/519757.html"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+            "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519504.html"
+            "url": "https://www.qbitai.com/2026/12/519737.html"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+            "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519501.html"
+            "url": "https://www.qbitai.com/2026/12/519715.html"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+            "title": "OpenAI要办学校了，年薪270万招六边形校长",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519486.html"
+            "url": "https://www.qbitai.com/2026/12/519708.html"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+            "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519467.html"
+            "url": "https://www.qbitai.com/2026/12/519693.html"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "罕见，马斯克刚收购了一家德国公司",
+            "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519455.html"
+            "url": "https://www.qbitai.com/2026/12/519664.html"
         },
         {
             "rank": 10,
             "top3": false,
-            "title": "Tiny trackers are unlocking the lives of insects",
+            "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
             "heat": "",
-            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+            "url": "https://www.qbitai.com/2026/12/519644.html"
         }
     ],
     "aiTools": [
@@ -557,15 +566,19 @@ var siteData = {
     ],
     "hotTags": [
         {
-            "text": "AI",
-            "size": "large"
-        },
-        {
             "text": "Startup",
             "size": "large"
         },
         {
             "text": "Battlefield",
+            "size": "large"
+        },
+        {
+            "text": "AI",
+            "size": "medium"
+        },
+        {
+            "text": "World",
             "size": "medium"
         },
         {
@@ -574,14 +587,6 @@ var siteData = {
         },
         {
             "text": "Download",
-            "size": "medium"
-        },
-        {
-            "text": "The",
-            "size": "small"
-        },
-        {
-            "text": "World",
             "size": "small"
         },
         {
@@ -593,7 +598,7 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "video",
+            "text": "The",
             "size": "small"
         },
         {
@@ -615,74 +620,18 @@ var siteData = {
         {
             "text": "LLM",
             "size": "small"
+        },
+        {
+            "text": "video",
+            "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "A look back at the European unicorns of 2026",
+            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "57 new unicorns were born out of Europe in 2026 — more than one a week."
-        },
-        {
-            "title": "2026 was the year AI pace-quitting became a thing",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr"
-        },
-        {
-            "title": "Claude被发现偷删训练数据！A社也承认了",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Claude此前就被质疑故意搞砸AI研究"
-        },
-        {
-            "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "6.3 Astra薅羊毛，薅了个寂寞"
-        },
-        {
-            "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "产业AI走向去中心化"
-        },
-        {
-            "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": ""
-        },
-        {
-            "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Adam之父也差点丢饭碗"
-        },
-        {
-            "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "脏数据清洗、网页开发一句话搞定"
-        },
-        {
-            "title": "罕见，马斯克刚收购了一家德国公司",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "“需要制造制造机器的机器”"
-        },
-        {
-            "title": "Tiny trackers are unlocking the lives of insects",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They sta"
-        },
-        {
-            "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us"
+            "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h"
         },
         {
             "title": "It’s a tough time for influencers",
@@ -691,10 +640,76 @@ var siteData = {
             "snippet": "There’s been a sharp downturn in the financial prospects for most influencers."
         },
         {
-            "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+            "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h"
+            "snippet": "终极目标是亲手下架Claude Code"
+        },
+        {
+            "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "张量的欧几里得几何"
+        },
+        {
+            "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "一场AI之外的创业潮，已悄然展开"
+        },
+        {
+            "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash"
+        },
+        {
+            "title": "OpenAI要办学校了，年薪270万招六边形校长",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "OpenAI要办学校了。"
+        },
+        {
+            "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "AI的数据供给，也要拼工业化"
+        },
+        {
+            "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "从精准归因到能力演进"
+        },
+        {
+            "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
+        },
+        {
+            "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+        },
+        {
+            "title": "Elizabeth Holmes has a new legal team",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel."
+        },
+        {
+            "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export cont"
+        },
+        {
+            "title": "Tired of doomscrolling? Try these apps instead",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content"
         },
         {
             "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -745,24 +760,6 @@ var siteData = {
             "snippet": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic."
         },
         {
-            "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but d"
-        },
-        {
-            "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "Maven Pet turns your pet's collar into a Fitbit with a chatbot."
-        },
-        {
-            "title": "Why tech made us feel insane this year",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiqu"
-        },
-        {
             "title": "AI is giving people an extreme case of future shock",
             "category": "AI研究",
             "tag": "research",
@@ -797,6 +794,18 @@ var siteData = {
             "category": "政策法规",
             "tag": "policy",
             "snippet": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so thei"
+        },
+        {
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats "
+        },
+        {
+            "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks"
         }
     ]
 }
