@@ -1,7 +1,7 @@
 /**
  * =======================================
  * AI全球资讯 - 数据文件（自动生成）
- * 生成时间: 2026-12-30 04:01:26
+ * 生成时间: 2026-12-31 04:13:07
  * 请勿手动编辑此文件，内容由 fetch_news.py 自动生成
  * =======================================
  */
@@ -10,93 +10,93 @@ var siteData = {
     "carouselSlides": [
         {
             "tag": "头条 · 大模型",
-            "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-            "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating constru",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI offic",
+            "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
             "source": "TechCrunch AI",
             "time": "昨天",
             "views": "100.0K",
             "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
-            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         },
         {
-            "tag": "重磅 · 应用",
-            "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-            "summary": "教机器人新本领，只需三步",
-            "source": "量子位",
+            "tag": "头条 · 大模型",
+            "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+            "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonom",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "85.3K",
             "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
-            "url": "https://www.qbitai.com/2026/12/519999.html"
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
         },
         {
             "tag": "头条 · 大模型",
-            "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-            "summary": "“Agent一天，地上一年”",
-            "source": "量子位",
+            "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+            "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics bu",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "70.6K",
             "bg": "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
-            "url": "https://www.qbitai.com/2026/12/519988.html"
+            "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         },
         {
-            "tag": "头条 · 大模型",
-            "title": "刚刚，中国第一家年销百万的新势力诞生了",
-            "summary": "在慢行业里做确定的事",
-            "source": "量子位",
+            "tag": "行业 · 动态",
+            "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+            "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largel",
+            "source": "TechCrunch AI",
             "time": "昨天",
             "views": "55.9K",
             "bg": "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
-            "url": "https://www.qbitai.com/2026/12/519965.html"
+            "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
         }
     ],
     "quickNews": [
         {
-            "time": "04:01",
-            "text": "AI’s gift to workers in 2027 could be more security holes to",
+            "time": "04:13",
+            "text": "Meta has been selling a sunny story about AI, but in private",
             "hot": true,
-            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         },
         {
-            "time": "04:01",
-            "text": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+            "time": "04:13",
+            "text": "We dug, we pestered, we published: our favorite scoops of 20",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519999.html"
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
         },
         {
-            "time": "04:01",
-            "text": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+            "time": "04:13",
+            "text": "XPeng CEO says humanoid robots could become more profitable ",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519988.html"
+            "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         },
         {
-            "time": "04:01",
-            "text": "刚刚，中国第一家年销百万的新势力诞生了",
+            "time": "04:13",
+            "text": "SpaceX made Future Ventures’ investors a lot of money. Now t",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519965.html"
+            "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
         },
         {
-            "time": "04:01",
-            "text": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+            "time": "04:13",
+            "text": "How will we know when we’ve found life beyond Earth?",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519961.html"
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
         },
         {
-            "time": "04:01",
-            "text": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+            "time": "04:13",
+            "text": "Four predictions for cybersecurity in 2027",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519952.html"
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
         },
         {
-            "time": "04:01",
-            "text": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+            "time": "04:13",
+            "text": "Is Kalshi stacked against the little guy?",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519945.html"
+            "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
         },
         {
-            "time": "04:01",
-            "text": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+            "time": "04:13",
+            "text": "AI is giving people an extreme case of future shock",
             "hot": false,
-            "url": "https://www.qbitai.com/2026/12/519915.html"
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         }
     ],
     "sections": {
@@ -127,57 +127,57 @@ var siteData = {
             ],
             "items": [
                 {
-                    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+                    "title": "Meta has been selling a sunny story about AI, but in private, its chief AI offic",
                     "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "80.0K",
                     "comments": "300",
                     "bg": "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
                     "category": "gpt",
-                    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+                    "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
                     "featured": true,
                     "tag": "重磅",
-                    "desc": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote..."
+                    "desc": "If you think anything is private anymore, ask Alexandr Wang how his day is going...."
                 },
                 {
-                    "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-                    "source": "量子位",
+                    "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "70.7K",
                     "comments": "260",
                     "bg": "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519988.html"
+                    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
                 },
                 {
-                    "title": "刚刚，中国第一家年销百万的新势力诞生了",
-                    "source": "量子位",
+                    "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "60.14K",
                     "comments": "220",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519965.html"
+                    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
                 },
                 {
-                    "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
-                    "source": "量子位",
+                    "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+                    "source": "TechCrunch AI",
                     "time": "昨天",
                     "views": "50.21K",
                     "comments": "180",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519952.html"
+                    "category": "domestic",
+                    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
                 },
                 {
-                    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-                    "source": "量子位",
-                    "time": "昨天",
+                    "title": "Is Kalshi stacked against the little guy?",
+                    "source": "TechCrunch AI",
+                    "time": "9小时前",
                     "views": "40.28K",
                     "comments": "140",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
-                    "category": "gpt",
-                    "url": "https://www.qbitai.com/2026/12/519945.html"
+                    "category": "domestic",
+                    "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
                 }
             ]
         },
@@ -201,70 +201,70 @@ var siteData = {
             "layout": "list",
             "items": [
                 {
-                    "title": "【arXiv】DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-R",
-                    "desc": "Panoramic images and videos have two distinctive geometric properties under equirectangular projection (ERP). Horizontal periodicity connects the left...",
+                    "title": "【arXiv】AI Agents Replacing Human Players: Application in Game Balancing",
+                    "desc": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #fccb90 0%, #d57eeb 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46459v1"
+                    "url": "http://arxiv.org/abs/2612.48927v1"
                 },
                 {
-                    "title": "【arXiv】MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing",
-                    "desc": "Video Individual Counting (VIC) aims to count the total number of unique pedestrians appearing in a video. Existing VIC datasets, however, rely on pho...",
+                    "title": "【arXiv】Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+                    "desc": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating, agents must decide what infor...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46454v1"
+                    "url": "http://arxiv.org/abs/2612.48925v1"
                 },
                 {
-                    "title": "【arXiv】Obstacle Shape Optimization with Differentiable Voronoi Mesher",
-                    "desc": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, discrete system assembly, spar...",
+                    "title": "【arXiv】ECHO-TRUST: Cross-Fitted Intervention-Aware Evidence Routing for Robust Breast Ultrasound ",
+                    "desc": "Breast ultrasound recognition relies on visual cues across multiple spatial scales whose reliability shifts markedly under acquisition-related perturb...",
                     "tag": "技术报告",
                     "tagClass": "tag-blue",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #f5576c 0%, #ff6a88 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46453v1"
+                    "url": "http://arxiv.org/abs/2612.48923v1"
                 },
                 {
-                    "title": "【arXiv】AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering",
-                    "desc": "Extracting alpha mattes is a common task in anime production and editing. Existing methods typically estimate alpha directly using large networks, ove...",
+                    "title": "【arXiv】SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized S",
+                    "desc": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. S...",
                     "tag": "基准测试",
                     "tagClass": "tag-red",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #43e97b 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46445v1"
+                    "url": "http://arxiv.org/abs/2612.48917v1"
                 },
                 {
-                    "title": "【arXiv】RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
-                    "desc": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the target verifies in parallel. R...",
+                    "title": "【arXiv】EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+                    "desc": "When an agent solves a task after an edit to its harness, would it have succeeded anyway? We independently retest 63 apparent fixes on OfficeQA. In 23...",
                     "tag": "论文解读",
                     "tagClass": "tag-purple",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46444v1"
+                    "url": "http://arxiv.org/abs/2612.48915v1"
                 },
                 {
-                    "title": "【arXiv】Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generation",
-                    "desc": "Animating crowds requires tools that allow designers to specify collective behavior quickly when given different scene layouts. Natural language is a ...",
+                    "title": "【arXiv】PAMPA: Photos And Multilingual Polygon Annotations",
+                    "desc": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geo...",
                     "tag": "学术会议",
                     "tagClass": "tag-orange",
                     "source": "arXiv",
-                    "time": "16小时前",
+                    "time": "10小时前",
                     "bg": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
                     "category": "paper",
-                    "url": "http://arxiv.org/abs/2612.46439v1"
+                    "url": "http://arxiv.org/abs/2612.48898v1"
                 }
             ]
         },
@@ -274,45 +274,39 @@ var siteData = {
             "items": [
                 {
                     "rank": 1,
-                    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-                    "time": "昨天",
-                    "emoji": "🔥",
-                    "url": "https://www.qbitai.com/2026/12/519999.html"
-                },
-                {
-                    "rank": 2,
-                    "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-                    "time": "昨天",
-                    "emoji": "💡",
-                    "url": "https://www.qbitai.com/2026/12/519961.html"
-                },
-                {
-                    "rank": 3,
                     "title": "What’s next in space for 2027",
-                    "time": "昨天",
-                    "emoji": "🎬",
+                    "time": "2天前",
+                    "emoji": "🔥",
                     "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/"
                 },
                 {
+                    "rank": 2,
+                    "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+                    "time": "10小时前",
+                    "emoji": "💡",
+                    "url": "http://arxiv.org/abs/2612.48927v1"
+                },
+                {
+                    "rank": 3,
+                    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+                    "time": "10小时前",
+                    "emoji": "🎬",
+                    "url": "http://arxiv.org/abs/2612.48898v1"
+                },
+                {
                     "rank": 4,
-                    "title": "AniRefine: Anime Matting as Contour Estimation and Analytic Coverage R",
-                    "time": "16小时前",
-                    "emoji": "🔍",
-                    "url": "http://arxiv.org/abs/2612.46445v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 5,
-                    "title": "Query-Based Flow Matching for Text-Guided Crowd Velocity Field Generat",
-                    "time": "16小时前",
-                    "emoji": "⚖️",
-                    "url": "http://arxiv.org/abs/2612.46439v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 },
                 {
                     "rank": 6,
-                    "title": "Continual Self-Improvement for Personal Agents",
-                    "time": "16小时前",
-                    "emoji": "🎵",
-                    "url": "http://arxiv.org/abs/2612.46397v1"
+                    "title": "AI应用资讯持续更新中...",
+                    "time": "今天"
                 }
             ]
         },
@@ -323,37 +317,23 @@ var siteData = {
                 {
                     "rank": 1,
                     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want m",
-                    "time": "8小时前",
+                    "time": "昨天",
                     "emoji": "🔥",
                     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
                 },
                 {
                     "rank": 2,
-                    "title": "See the data behind our investigation of deaths at the border",
-                    "time": "6天前",
+                    "title": "Is Kalshi stacked against the little guy?",
+                    "time": "9小时前",
                     "emoji": "💰",
-                    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+                    "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
                 },
                 {
                     "rank": 3,
-                    "title": "Federal surveillance video could reveal the truth about border deaths.",
-                    "time": "6天前",
+                    "title": "Here are the climate highs and lows of 2026",
+                    "time": "18小时前",
                     "emoji": "🏭",
-                    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-                },
-                {
-                    "rank": 4,
-                    "title": "AI will get cheaper to use, and pricier to build, in 2027",
-                    "time": "12小时前",
-                    "emoji": "🌏",
-                    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
-                },
-                {
-                    "rank": 5,
-                    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-                    "time": "11小时前",
-                    "emoji": "📉",
-                    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+                    "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/"
                 }
             ]
         },
@@ -395,48 +375,48 @@ var siteData = {
             "projects": [
                 {
                     "rank": 1,
-                    "name": "codecrafters-io/build-your-own-x",
-                    "desc": "Master programming by recreating your favorite technologies from scratch.",
-                    "lang": "Markdown",
-                    "langClass": "lang-python",
-                    "stars": "+572,123",
-                    "url": "https://github.com/codecrafters-io/build-your-own-x"
-                },
-                {
-                    "rank": 2,
                     "name": "morluto/rea",
                     "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+515,889",
+                    "stars": "+517,412",
                     "url": "https://github.com/morluto/rea"
                 },
                 {
-                    "rank": 3,
+                    "rank": 2,
                     "name": "freeCodeCamp/freeCodeCamp",
                     "desc": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+460,716",
+                    "stars": "+460,736",
                     "url": "https://github.com/freeCodeCamp/freeCodeCamp"
                 },
                 {
-                    "rank": 4,
+                    "rank": 3,
                     "name": "EbookFoundation/free-programming-books",
                     "desc": ":books: Freely available programming books",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+404,578",
+                    "stars": "+404,616",
                     "url": "https://github.com/EbookFoundation/free-programming-books"
                 },
                 {
-                    "rank": 5,
+                    "rank": 4,
                     "name": "openclaw/openclaw",
                     "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
                     "lang": "TypeScript",
                     "langClass": "lang-typescript",
-                    "stars": "+397,064",
+                    "stars": "+397,157",
                     "url": "https://github.com/openclaw/openclaw"
+                },
+                {
+                    "rank": 5,
+                    "name": "obra/superpowers",
+                    "desc": "An agentic skills framework & software development methodology that works.",
+                    "lang": "Shell",
+                    "langClass": "lang-bash",
+                    "stars": "+346,224",
+                    "url": "https://github.com/obra/superpowers"
                 },
                 {
                     "rank": 6,
@@ -444,7 +424,7 @@ var siteData = {
                     "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
                     "lang": "Python",
                     "langClass": "lang-python",
-                    "stars": "+343,468",
+                    "stars": "+343,707",
                     "url": "https://github.com/vinta/awesome-python"
                 },
                 {
@@ -453,17 +433,17 @@ var siteData = {
                     "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
                     "lang": "JavaScript",
                     "langClass": "lang-javascript",
-                    "stars": "+331,811",
+                    "stars": "+332,321",
                     "url": "https://github.com/affaan-m/ECC"
                 },
                 {
                     "rank": 8,
-                    "name": "deepseek-ai/deepseek-harness",
-                    "desc": "DeepSeek Harness: Everything is a Plugin.",
-                    "lang": "TypeScript",
-                    "langClass": "lang-typescript",
-                    "stars": "+302,477",
-                    "url": "https://github.com/deepseek-ai/deepseek-harness"
+                    "name": "NousResearch/hermes-agent",
+                    "desc": "The agent that grows with you",
+                    "lang": "Python",
+                    "langClass": "lang-python",
+                    "stars": "+278,324",
+                    "url": "https://github.com/NousResearch/hermes-agent"
                 }
             ]
         }
@@ -472,65 +452,65 @@ var siteData = {
         {
             "rank": 1,
             "top3": true,
-            "title": "AI’s gift to workers in 2027 could be more securit",
+            "title": "Meta has been selling a sunny story about AI, but ",
             "heat": "120.0万热度",
-            "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
         },
         {
             "rank": 2,
             "top3": true,
-            "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+            "title": "We dug, we pestered, we published: our favorite sc",
             "heat": "110.3万热度",
-            "url": "https://www.qbitai.com/2026/12/519999.html"
+            "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
         },
         {
             "rank": 3,
             "top3": true,
-            "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+            "title": "XPeng CEO says humanoid robots could become more p",
             "heat": "100.6万热度",
-            "url": "https://www.qbitai.com/2026/12/519988.html"
+            "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
         },
         {
             "rank": 4,
             "top3": false,
-            "title": "刚刚，中国第一家年销百万的新势力诞生了",
+            "title": "SpaceX made Future Ventures’ investors a lot of mo",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519965.html"
+            "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/"
         },
         {
             "rank": 5,
             "top3": false,
-            "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+            "title": "How will we know when we’ve found life beyond Eart",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519961.html"
+            "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
         },
         {
             "rank": 6,
             "top3": false,
-            "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+            "title": "Four predictions for cybersecurity in 2027",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519952.html"
+            "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
         },
         {
             "rank": 7,
             "top3": false,
-            "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+            "title": "Is Kalshi stacked against the little guy?",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519945.html"
+            "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/"
         },
         {
             "rank": 8,
             "top3": false,
-            "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+            "title": "AI is giving people an extreme case of future shoc",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519915.html"
+            "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
         },
         {
             "rank": 9,
             "top3": false,
-            "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+            "title": "Tiny trackers are unlocking the lives of insects",
             "heat": "",
-            "url": "https://www.qbitai.com/2026/12/519897.html"
+            "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
         },
         {
             "rank": 10,
@@ -584,39 +564,35 @@ var siteData = {
     ],
     "hotTags": [
         {
-            "text": "Startup",
+            "text": "Review",
             "size": "large"
+        },
+        {
+            "text": "City",
+            "size": "large"
+        },
+        {
+            "text": "Here",
+            "size": "medium"
+        },
+        {
+            "text": "Startup",
+            "size": "medium"
         },
         {
             "text": "Battlefield",
-            "size": "large"
-        },
-        {
-            "text": "AI",
             "size": "medium"
         },
         {
-            "text": "more",
-            "size": "medium"
-        },
-        {
-            "text": "The",
-            "size": "medium"
-        },
-        {
-            "text": "TechCrunch",
+            "text": "Reconstruction",
             "size": "small"
         },
         {
-            "text": "While",
+            "text": "Language",
             "size": "small"
         },
         {
-            "text": "Video",
-            "size": "small"
-        },
-        {
-            "text": "Existing",
+            "text": "Vision",
             "size": "small"
         },
         {
@@ -624,134 +600,36 @@ var siteData = {
             "size": "small"
         },
         {
-            "text": "II",
+            "text": "AI",
             "size": "small"
         },
         {
-            "text": "Here",
+            "text": "its",
             "size": "small"
         },
         {
-            "text": "could",
+            "text": "We",
             "size": "small"
         },
         {
-            "text": "SpaceX",
+            "text": "XPeng",
             "size": "small"
         },
         {
-            "text": "Future",
+            "text": "CEO",
+            "size": "small"
+        },
+        {
+            "text": "TechCrunch",
             "size": "small"
         }
     ],
     "searchData": [
         {
-            "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote"
-        },
-        {
-            "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "教机器人新本领，只需三步"
-        },
-        {
-            "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "“Agent一天，地上一年”"
-        },
-        {
-            "title": "刚刚，中国第一家年销百万的新势力诞生了",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "在慢行业里做确定的事"
-        },
-        {
-            "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": ""
-        },
-        {
-            "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "工业仿真迎来Scaling新维度"
-        },
-        {
-            "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "巨头集体拉闸"
-        },
-        {
-            "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "成本节省率最高达66.5%"
-        },
-        {
-            "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。"
-        },
-        {
-            "title": "This invisible light could make indoor air safer",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Befo"
-        },
-        {
-            "title": "What’s next in space for 2027",
-            "category": "AI应用",
-            "tag": "application",
-            "snippet": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launc"
-        },
-        {
-            "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. "
-        },
-        {
-            "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate m"
-        },
-        {
-            "title": "The problem with crop-based jet fuel",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to pow"
-        },
-        {
-            "title": "See the data behind our investigation of deaths at the border",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches th"
-        },
-        {
-            "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t",
-            "category": "行业动态",
-            "tag": "industry",
-            "snippet": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investig"
-        },
-        {
-            "title": "The Download: Science’s existential AI crisis and the right to know",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going o"
-        },
-        {
-            "title": "AI is giving people an extreme case of future shock",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, "
+            "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
         },
         {
             "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -760,28 +638,16 @@ var siteData = {
             "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur"
         },
         {
-            "title": "Tiny trackers are unlocking the lives of insects",
-            "category": "AI研究",
-            "tag": "research",
-            "snippet": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They sta"
-        },
-        {
-            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a differe",
+            "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+            "snippet": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate m"
         },
         {
-            "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "OpenAI又把编程门槛打下来了！"
-        },
-        {
-            "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
-            "category": "大模型动态",
-            "tag": "llm",
-            "snippet": "国产算力快速适配"
+            "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. "
         },
         {
             "title": "How will we know when we’ve found life beyond Earth?",
@@ -796,34 +662,148 @@ var siteData = {
             "snippet": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberat"
         },
         {
-            "title": "DCR-360: Geometry-Aware and Transferable Correction for Compressed Omnidirectional Super-Resolution",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Panoramic images and videos have two distinctive geometric properties under equirectangular projection (ERP). Horizontal"
+            "title": "Is Kalshi stacked against the little guy?",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge."
         },
         {
-            "title": "MotionVIC: Privacy-Enhanced Video Individual Counting with Edge and Motion Vector Sensing",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "Video Individual Counting (VIC) aims to count the total number of unique pedestrians appearing in a video. Existing VIC "
+            "title": "AI is giving people an extreme case of future shock",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, "
         },
         {
-            "title": "Obstacle Shape Optimization with Differentiable Voronoi Mesher",
-            "category": "AI资讯",
-            "tag": "paper",
-            "snippet": "We present a fully differentiable framework for obstacle shape optimization in fluid flow, integrating mesh generation, "
+            "title": "Tiny trackers are unlocking the lives of insects",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They sta"
         },
         {
-            "title": "AniRefine: Anime Matting as Contour Estimation and Analytic Coverage Rendering",
+            "title": "This invisible light could make indoor air safer",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Befo"
+        },
+        {
+            "title": "What’s next in space for 2027",
             "category": "AI应用",
             "tag": "application",
-            "snippet": "Extracting alpha mattes is a common task in anime production and editing. Existing methods typically estimate alpha dire"
+            "snippet": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launc"
         },
         {
-            "title": "RelaySpec: Adapting Frozen Speculative Drafters With Linear Maps",
+            "title": "The problem with crop-based jet fuel",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to pow"
+        },
+        {
+            "title": "Job titles of the future: Neural implant trainer",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a cl"
+        },
+        {
+            "title": "Here are the climate highs and lows of 2026",
+            "category": "行业动态",
+            "tag": "industry",
+            "snippet": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly"
+        },
+        {
+            "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+            "category": "政策法规",
+            "tag": "policy",
+            "snippet": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technolo"
+        },
+        {
+            "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
             "category": "大模型动态",
             "tag": "llm",
-            "snippet": "Speculative decoding accelerates autoregressive LLM inference by using a lightweight drafter to propose tokens that the "
+            "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 2"
+        },
+        {
+            "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "While both have plenty to offer, there are differences that could make one a better fit than the other for you."
+        },
+        {
+            "title": "How to get the AI pop-ups in your Google Docs to go away",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+        },
+        {
+            "title": "The worst hacks, breaches, and cyberattacks of 2026",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here ar"
+        },
+        {
+            "title": "Geothermal promises to start reshaping the grid in 2027",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Geothermal power made big strides in the past year, setting it up for a big 2027."
+        },
+        {
+            "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge d"
+        },
+        {
+            "title": "What Must an Agent Remember to Undo Its Work?",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "An agent can execute every edit correctly and still lack the information to undo one. A formula and a fixed number can d"
+        },
+        {
+            "title": "Cross-Statistic Conditional Feature Transport and Uncertainty-Marginalized Fusion for Incomplete Ret",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Retinal optical coherence tomography (OCT) classifiers frequently face incomplete spatial observations. Missing regions "
+        },
+        {
+            "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "In this paper we present Review-based Understanding & Mining of Online Reputation (RUMOR), a collaborative platform for "
+        },
+        {
+            "title": "ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "Vision-language systems for emotion are typically built and evaluated on the assumption that an image evokes the same fe"
+        },
+        {
+            "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+            "category": "AI研究",
+            "tag": "research",
+            "snippet": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a uni"
+        },
+        {
+            "title": "What Improves a Native Vector Illustration Generator? An Empirical Study of a Set-Flow Model Develop",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "We present DreamDraw v40, an open text-to-vector generator that produces layered, editable colour SVG illustrations nati"
+        },
+        {
+            "title": "CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction",
+            "category": "AI资讯",
+            "tag": "paper",
+            "snippet": "Feed-forward Gaussian Splatting enables efficient surface reconstruction from sparse views, yet the geometry of its pred"
+        },
+        {
+            "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+            "category": "AI应用",
+            "tag": "application",
+            "snippet": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an"
+        },
+        {
+            "title": "Learning What to Keep: Online Semantic Retention for Long-Horizon LLM Contexts",
+            "category": "大模型动态",
+            "tag": "llm",
+            "snippet": "Long-horizon LLM agents continually accumulate interaction history, but active context is finite: to continue operating,"
         }
     ]
 }
